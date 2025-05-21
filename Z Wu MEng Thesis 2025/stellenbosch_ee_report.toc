@@ -49,32 +49,32 @@
 \contentsline {subsubsection}{Variation of Pivoting Angles}{51}{subsubsection*.44}%
 \contentsline {subsubsection}{Variation of Rotating Speed}{54}{subsubsection*.52}%
 \contentsline {subsubsection}{Variation of Moving Speed}{55}{subsubsection*.55}%
-\contentsline {section}{\numberline {4.3}Hardware Development}{56}{section.4.3}%
+\contentsline {section}{\numberline {4.3}Prototype Development}{56}{section.4.3}%
 \contentsline {subsection}{\numberline {4.3.1}Mechanical Design}{56}{subsection.4.3.1}%
-\contentsline {subsection}{\numberline {4.3.2}Electrical Design}{56}{subsection.4.3.2}%
-\contentsline {subsection}{\numberline {4.3.3}Programming and Integration}{56}{subsection.4.3.3}%
-\contentsline {section}{\numberline {4.4}Testing Results}{56}{section.4.4}%
-\contentsline {subsection}{\numberline {4.4.1}Static Environment}{56}{subsection.4.4.1}%
-\contentsline {subsection}{\numberline {4.4.2}Results Comparison}{56}{subsection.4.4.2}%
-\contentsline {section}{\numberline {4.5}Summary}{56}{section.4.5}%
-\contentsline {chapter}{\numberline {5}Mapping and Exploration}{57}{chapter.5}%
-\contentsline {section}{\numberline {5.1}2D SLAM Algorithms}{57}{section.5.1}%
-\contentsline {section}{\numberline {5.2}3D SLAM Algorithms}{60}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Autonomous Exploration}{62}{section.5.3}%
-\contentsline {subsection}{\numberline {5.3.1}Frontier-Based Exploration}{62}{subsection.5.3.1}%
-\contentsline {subsubsection}{Frontier Detection}{63}{subsubsection*.65}%
-\contentsline {subsubsection}{Goal Selection}{63}{subsubsection*.66}%
-\contentsline {subsubsection}{Navigation Execution}{65}{subsubsection*.68}%
-\contentsline {subsubsection}{Iterative Exploration}{65}{subsubsection*.69}%
-\contentsline {subsection}{\numberline {5.3.2}Other Exploration Algorithms}{65}{subsection.5.3.2}%
-\contentsline {section}{\numberline {5.4}Testing Results}{66}{section.5.4}%
-\contentsline {subsection}{\numberline {5.4.1}2D Mapping Test}{67}{subsection.5.4.1}%
-\contentsline {subsection}{\numberline {5.4.2}3D Mapping Test}{69}{subsection.5.4.2}%
-\contentsline {subsection}{\numberline {5.4.3}Frontier-based Exploration Test}{70}{subsection.5.4.3}%
-\contentsline {section}{\numberline {5.5}Summary}{72}{section.5.5}%
-\contentsline {chapter}{\numberline {6}Feature Inspection}{73}{chapter.6}%
-\contentsline {chapter}{\numberline {7}Discussion}{74}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Conclusion}{75}{chapter.8}%
-\contentsline {chapter}{Bibliography}{76}{chapter*.78}%
-\contentsline {chapter}{\numberline {A}Project Planning Schedule}{85}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Outcomes Compliance}{86}{appendix.B}%
+\contentsline {subsection}{\numberline {4.3.2}Electrical Design}{58}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}Programming and Integration}{58}{subsection.4.3.3}%
+\contentsline {section}{\numberline {4.4}Testing Results}{58}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Static Environment}{58}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Results Comparison}{58}{subsection.4.4.2}%
+\contentsline {section}{\numberline {4.5}Summary}{58}{section.4.5}%
+\contentsline {chapter}{\numberline {5}Mapping and Exploration}{59}{chapter.5}%
+\contentsline {section}{\numberline {5.1}2D SLAM Algorithms}{59}{section.5.1}%
+\contentsline {section}{\numberline {5.2}3D SLAM Algorithms}{62}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Autonomous Exploration}{64}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Frontier-Based Exploration}{64}{subsection.5.3.1}%
+\contentsline {subsubsection}{Frontier Detection}{65}{subsubsection*.66}%
+\contentsline {subsubsection}{Goal Selection}{65}{subsubsection*.67}%
+\contentsline {subsubsection}{Navigation Execution}{67}{subsubsection*.69}%
+\contentsline {subsubsection}{Iterative Exploration}{67}{subsubsection*.70}%
+\contentsline {subsection}{\numberline {5.3.2}Other Exploration Algorithms}{67}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}Testing Results}{68}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}2D Mapping Test}{69}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}3D Mapping Test}{71}{subsection.5.4.2}%
+\contentsline {subsection}{\numberline {5.4.3}Frontier-based Exploration Test}{72}{subsection.5.4.3}%
+\contentsline {section}{\numberline {5.5}Summary}{74}{section.5.5}%
+\contentsline {chapter}{\numberline {6}Feature Inspection}{75}{chapter.6}%
+\contentsline {chapter}{\numberline {7}Discussion}{76}{chapter.7}%
+\contentsline {chapter}{\numberline {8}Conclusion}{77}{chapter.8}%
+\contentsline {chapter}{Bibliography}{78}{chapter*.79}%
+\contentsline {chapter}{\numberline {A}Project Planning Schedule}{87}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Outcomes Compliance}{88}{appendix.B}%
