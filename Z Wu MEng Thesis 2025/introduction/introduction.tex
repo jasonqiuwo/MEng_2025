@@ -1,0 +1,65 @@
+\graphicspath{{introduction/fig/}}
+
+\chapter{Introduction}
+\label{chap:introduction}
+
+Underground environments, such as tunnels, mines, and caves, present significant challenges for human operation due to poor visibility, structural instability, and confined spaces \cite{NandaReview}. Ensuring the safety and the ability to navigate within such environments requires continuous inspection, which is a traditionally labor-intensive, time-consuming, and dangerous task. Autonomous robotic systems \cite{Lsch2018DesignOA} offer a promising solution by enabling remote inspection and real-time environmental monitoring while minimizing risk to human workers. With recent advances in SLAM \cite{TAHERI2021104032}, sensor fusion \cite{Xiong2024LiDARInertialVF, Sun2024ALI, Santos2024AnEO}, these robust mobile platforms \cite{MontanoOlivan2024FromUM} are being deployed underground more frequently to map complex areas, monitor hazards, and support various maintenance operations. Figure \ref{fig:introimg} shows a typical underground mining environment with an operating vehicle. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{introduction/fig/Digging-Deeper-Exploring-the-Fascinating-World-of-Underground-Mining-and-Exploration.jpg}
+    \caption{Typically underground environment with operating vehicle in the tunnel \cite{GYAIntroImage}.}
+    \label{fig:introimg}
+\end{figure}
+
+\section{Background and Motivation}
+
+In fields such as mining, construction, and infrastructure maintenance, routine inspections are essential to ensure these spaces remain safe for human activity. These inspections often involve identifying structural faults, surface defects, or environmental hazards \cite{Zhang2024ResearchOT}. Traditionally, trained personnel conduct these assessments using visual inspection methods and handheld tools. While this can be effective, it becomes increasingly limited and risky in areas that are hard to reach or unsafe for direct human access.
+
+Underground environments are often dark, cramped, and unstable, making inspections physically demanding and potentially hazardous \cite{Cacciuttolo2023LowCostST}. Workers are exposed to dangers such as falling debris, uneven ground, and sudden structural failures. These risks highlight the need to minimize human exposure and instead leverage automation to handle such tasks. Reducing the reliance on manual inspections can significantly enhance both worker safety and operational efficiency.
+
+Beyond safety, there is an increasing demand for greater efficiency in underground operations \cite{Bende2024ASO}. Manual inspections are often time-consuming and can disrupt workflows, particularly in large or complex environments. Human-collected data tends to be disjointed and low in resolution due to limitations in access, time, and consistency. In contrast, robotic systems can perform inspections more rapidly and reliably, capturing continuous, high-resolution data. These systems excel in confined or hazardous areas and enable real-time data collection and processing, leading to faster decision-making and reduced operational downtime.
+
+Recent developments in robotics and computer vision have made it increasingly feasible to deploy autonomous robots in underground environments. Equipped with sensors such as cameras, LiDAR, and depth sensors, these robots can navigate through confined spaces, construct maps, detect changes in surroundings, and identify potential hazards \cite{Slashchov2020DevelopmentOD}. Initiatives like the DARPA Subterranean Challenge have accelerated innovation in this field, encouraging the development of fully autonomous systems capable of mapping, exploration, and target detection in GPS-denied, cluttered underground spaces \cite{Tranzatto2022CERBERUSAL, TAHERI2021104032}.
+
+Although progress has been made in navigation and mapping, fewer systems focus on detecting surface-level hazards such as holes or structural damage. Integrating RGB-D cameras with convolutional neural networks like YOLO \cite{Terven2023ACR} opens up new possibilities for real-time object detection and depth analysis. When fused with LiDAR data and odometry, these technologies can localize and track surface hazards in 3D space, bridging an important gap in current underground robotic capabilities.
+
+\section{Aims and Objectives}
+
+This research aimed to design a reliable autonomous robotic system capable of operating in GPS-denied underground environments. Through the integration of multiple sensors and algorithms, the robot was equipped to perform autonomous exploration, mapping, and inspection of features like blast holes and artifacts. The end goal was to combine these functions into a deployable solution that reduces the need for human presence in challenging underground conditions. Some key objectives include:
+
+\begin{itemize}
+    \item \textbf{Mapping}: Implement 2D and 3D mapping capabilities using SLAM techniques, incorporating LiDAR, RGB-D data, and a rotating 2D LiDAR to approximate 3D perception.
+
+    \item \textbf{Autonomous Exploration}: Develop frontier-based algorithms to allow the robot to navigate unknown environments without existing maps.
+
+    \item \textbf{Inspection and Localization}: Use computer vision and depth analysis to detect, localize, and log features of interest, such as blast holes and artifacts, to the robot’s frame and global reference.
+
+    \item \textbf{System Integration and Validation}: Unify mapping, exploration, and inspection modules into a single system, and validate its performance through testing in indoor environments.
+\end{itemize}
+    
+
+\section{Scope and Limitations}
+
+This research focuses on developing an autonomous robotic system for mapping and inspecting underground spaces, particularly identifying features such as blast holes and various artifacts. It is designed to operate in confined, GPS-denied environments using a combination of low-cost LiDAR and RGB-D sensors for localization, mapping, and feature detection. The robot aimed to function with minimal human supervision and deliver information to support safety and operational planning.
+
+However, there are several limitations to the current implementation. Due to constraints on the site access, physical testing was not conducted in actual underground environments. Instead, tests were performed in indoor lab spaces and open outdoor areas such as parking lots and fields, which do not fully replicate the complex conditions found underground. As a result, the system was not evaluated under low-light conditions or on rough, uneven terrain, which would affect robot performance in real underground scenarios. Wheel slippage is also common in underground environments \cite{Corke2008}, and it could negatively impact localization and mapping accuracy, but this behavior was not thoroughly tested.
+
+In terms of sensing capabilities, the platform initially relied on a minimal sensor setup due to budget limitations. The absence of an Inertial Measurement Unit (IMU) during early testing made the system more vulnerable to drift, especially during rapid turns or repeated back-and-forth movements. Although an IMU has recently been integrated into the system, it is still under development and has not yet been incorporated into the mapping pipeline. Additionally, because of limited financial resources, a low-cost rotating 2D LiDAR setup was custom-built as a substitute for an expensive 3D LiDAR. While this approach offers a basic approximation of 3D structure, it may not provide the same level of detail or accuracy as dedicated industrial 3D sensors.
+
+The system also faced initial computational challenges. During the early stages, a single Central Processing Unit (CPU) was responsible for running all major processes, including SLAM, exploration, mapping, and vision-based inspection, which frequently led to performance bottlenecks. As the project progressed, a second CPU was added to distribute the computational load, significantly improving processing capability and overall system responsiveness. Nonetheless, this hardware constraint was alleviated with a recent development by adding more CPU power.
+
+\section{Thesis Layout}
+
+This thesis begins with an introduction to the background, objectives, and limitations of this research. Then, chapter 2 presents a review of the relevant literature, focusing on the general mining background, as well as the existing research and robotic systems developed for underground mapping and inspection. Chapter 3 describes the overall methodology, including system design, hardware setup, and software architecture used for the project. 
+
+Chapter 4 discusses the development of a rotating 2D LiDAR system, including both simulation and real-world testing to evaluate and verify its performance. Chapter 5 focuses on the implementation of the 2D mapping and exploration algorithms used to autonomously navigate and build a map of the environment. Chapter 6 covers the development of the feature extraction algorithms and the detection system, and how these elements are integrated with the 3D mapping framework. 
+
+Chapter 7 discusses the overall results, key findings, and recommendations for improving the system. Finally, Chapter 8 concludes the thesis and outlines potential directions for future work. Figure \ref{fig:thesislayout} provides a visual summary of the thesis structure.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{introduction/fig/flowchart.png}
+    \caption{Layout of the thesis.}
+    \label{fig:thesislayout}
+\end{figure}
