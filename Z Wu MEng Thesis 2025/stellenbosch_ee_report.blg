@@ -11,7 +11,7 @@ Reallocating 'wiz_functions' (item size: 4) to 6000 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
 Database file #1: mybib.bib
 Warning--entry type for "Horner2016" isn't style-file defined
---line 985 of file mybib.bib
+--line 1969 of file mybib.bib
 Warning--I didn't find a database entry for "undersafetyimg"
 -- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
 -- http://www.michaelshell.org/tex/ieeetran/bibtex/
