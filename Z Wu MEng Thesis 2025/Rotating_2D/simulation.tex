@@ -22,6 +22,7 @@ The primary objective of the simulation phase was to evaluate how different phys
 This simulation also served as a validation step for the physical design. Through modeling with a simulated 2D LiDAR in MATLAB, we could visualize how the LiDAR's inclination angle and scanning dynamics influence coverage and density before committing to hardware implementation. The resulting insights directly informed design choices such as the mounting angle, acceptable speed limits, and system calibration strategies.
 
 \subsection{Kinematic Model}
+\label{kinematics}
 
 A mathematical model was developed to translate the 2D LiDAR scanned points from their local reference frame into the system's reference frame, which is in 3D. To accurately reconstruct 3D point clouds from a rotating 2D LiDAR, each scan point must be transformed from the LiDAR’s local coordinate frame to the global frame of the robot. The transformation involves a sequence of rotations and translations that account for the LiDAR’s mounting orientation, its rotation about the platform, and any motion of the robot itself. Figure \ref{fig:transformation} illustrates both the side and top views of the system, showing how each frame relates to the others.
 
@@ -251,15 +252,13 @@ The mechanical design of the low-cost rotating 2D LiDAR system followed a struct
 
 \subsection{Mechanical Design}
 
-The mechanical design of the rotating 2D LiDAR system was carefully developed to balance modularity, reliability, and ease of prototyping. The system provides two degrees of freedom, the continuous rotation about the $z$-axis and a tilting mechanism from 0 to 30 degrees about the $y$-axis. One of the most critical components is a FIT0493 DC motor rated at 360 RPM, selected for its high torque output and comes with encoder feedback to measure the rotating angle \(alpha\). Simulation results indicated that an optimal LiDAR scanning speed of around 120 RPM would provide a balance between scan density and timing, which informed the need for a gear reduction system. A 2.5:1 pulley ratio, using a 16-tooth driver pulley and 40-tooth driven pulley, was implemented to reduce speed and increase torque, allowing the motor to rotate a platform weighing approximately 1.5 kg smoothly and consistently.
+The mechanical design of the rotating 2D LiDAR system was carefully developed to balance modularity, reliability, and ease of prototyping. The system provides two degrees of freedom, the continuous rotation about the $z$-axis and a tilting mechanism from 0 to 30 degrees about the $y$-axis. One of the most critical components is a FIT0493 DC motor rated at 360 RPM, selected for its high torque output and comes with encoder feedback to measure the rotating angle \(\alpha\). Simulation results indicated that an optimal LiDAR scanning speed of around 120 RPM would provide a balance between scan density and timing, which informed the need for a gear reduction system. A 2.5:1 pulley ratio, using a 16-tooth driver pulley and 40-tooth driven pulley, was implemented to reduce speed and increase torque, allowing the motor to rotate a platform weighing approximately 1.5 kg smoothly and consistently.
 
 The selection of mechanical components was made with careful consideration of how each element interacts within the system. For instance, the pulley sizes were selected not only to achieve the necessary speed reduction but also to match standard shaft diameters and belt lengths available in the market. The 12 mm aluminum shaft was chosen based on its strength and compatibility with off-the-shelf bearings capable of supporting the expected rotational loads. The bearing selection itself depended on the speed of the motor and the final rotational speed of the platform, ensuring smooth rotation and sufficient stability. This design process involving the consideration of motor speed, pulley size, shaft diameter, and bearing specifications, were structured to align closely with performance requirements while ensuring that components could be easily sourced and assembled.
 
-In addition to the main rotational motor, the system includes a smaller N20 DC motor, which is responsible for adjusting the tilt angle of the LiDAR platform. This motor drives a custom-built lead screw mechanism, translating rotary motion into linear displacement to pivot the LiDAR between 0 and 30 dergees. The N20 motor was chosen for its compact size, low power consumption, and sufficient torque to handle the light mechanical load of tilting the LiDAR assembly. It is equipped with a relative encoder to track the tilt angle \(phi\), which is crucial for accurately transforming scan data into 3D coordinates. Controlled via PWM through a motor driver, the N20 motor enables dynamic adjustment of the LiDAR’s scanning angle, providing added flexibility for different mapping scenarios. Like other mechanical components, its mounting brackets and housing were 3D printed to ensure alignment and easy integration during the prototyping phase.
+In addition to the main rotational motor, the system includes a smaller N20 DC motor, which is responsible for adjusting the tilt angle of the LiDAR platform. This motor drives a custom-built lead screw mechanism, translating rotary motion into linear displacement to pivot the LiDAR between 0 and 30 dergees. The N20 motor was chosen for its compact size, low power consumption, and sufficient torque to handle the light mechanical load of tilting the LiDAR assembly. It is equipped with a relative encoder to track the tilt angle \(\phi\), which is crucial for accurately transforming scan data into 3D coordinates. Controlled via PWM through a motor driver, the N20 motor enables dynamic adjustment of the LiDAR’s scanning angle, providing added flexibility for different mapping scenarios. Like other mechanical components, its mounting brackets and housing were 3D printed to ensure alignment and easy integration during the prototyping phase.
 
 To enable continuous 360-degree rotation without tangling the LiDAR's data and power cables, a slip ring was integrated into the system. The slip ring allows electrical signals to pass through a rotating interface, ensuring uninterrupted power and communication between the rotating LiDAR unit and the stationary components of the system. To accommodate the slip ring, the previously mentioned 12 mm aluminum shaft was chosen to be hollow. This hollow shaft allows the LiDAR's wires and others including the encoder wires for the N20 motor to be routed cleanly through the shaft and into the slip ring, reducing the risk of interference.
-
-To support the prototype development for testing, all of the supporting and structural parts such as motor brackets, the rotating platform, the LiDAR holder, and bearing holders were initially 3D printed using PLA, as shown in Figure \ref{fig:lidarfinalcompare}. This allowed for fast iteration during the prototyping phase and ensured proper fitment and functionality before committing to more permanent manufacturing methods. Once validated, these parts can be CNC-machined for improved strength and long-term reliability. This hybrid approach of prototyping with additive manufacturing and transitioning to precision-machined components supports both flexibility and scalability, making the mechanical design robust enough for real-world applications while remaining adaptable for future enhancements. 
 
 \begin{figure}[H]
     \centering
@@ -269,52 +268,73 @@ To support the prototype development for testing, all of the supporting and stru
     \begin{minipage}[b]{0.45\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/fullbodyactual.jpeg}
     \end{minipage}
-    \caption{Final design of the LiDAR system.}
+    \caption{Final prototype design of the LiDAR system.}
     \label{fig:lidarfinalcompare}
 \end{figure}
 
+The final design of the prototype is shown in Figure \ref{fig:lidarfinalcompare}. In order to support the prototype development for testing, all of the supporting and structural parts such as motor brackets, the rotating platform, the LiDAR holder, and bearing holders were initially 3D printed using PLA. This allowed for fast iteration during the prototyping phase and ensured proper fitment and functionality before committing to more permanent manufacturing methods. Once validated, these parts can be CNC machined for improved strength and long-term reliability. This hybrid approach of prototyping with additive manufacturing and transitioning to machined components supports both flexibility and scalability, making the mechanical design robust enough for real-world applications while remaining adaptable for future enhancements. 
+
 \subsection{Electrical Design}
+
+The electrical system of the rotating 2D LiDAR platform was designed to support precise motor control, real-time sensor feedback, and seamless data integration with ROS 2 \cite{ros2cite}. At the center of the system is the Teensy 4.0 microcontroller, chosen for its high processing speed and compatibility with the Micro-ROS framework, enabling fast and reliable communication with the ROS environment. The Teensy is powered via USB from the host computer, while a dedicated 12V power supply unit (PSU) provides power to the motors and LiDAR. The full circuit of the rotating 2D LiDAR system is shown in Figure \ref{fig:lidarEdiag} below.
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[b]{0.6\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/lidarelectrical.png}
+    \end{minipage}
+    \caption{Electrical diagram for the rotating LiDAR system.}
+    \label{fig:lidarEdiag}
+\end{figure}
+
+A dual H-bridge L298N motor driver is used to control both the 12 V FIT0493 motor (for rotation) and the 6 V N20 motor (for tilt adjustment). PWM signals from the Teensy (Pins 17 and 21) are used to modulate motor speeds, while digital control signals (Pins 16 and 22) manage direction. To limit the N20 motor's effective voltage to 6 V, the H-bridge is driven with a 50\% duty cycle PWM, enabling safe operation from the 12 V source. Both motors are equipped with quadrature encoders, providing rotational feedback for angle tracking. The encoder outputs of the FIT0493 motor are connected to Teensy Pins 14 and 15, while the N20 encoder outputs are connected to Pins 19 and 20. All encoder signals are pulled up to 3.3 V, ensuring compatibility with the Teensy's logic levels.
+
+Additionally, an optical sensor was placed along the rotational path to detect a reference ``homing'' position. As the system rotates, the sensor triggers when the LiDAR aligns with a predefined starting point, enabling consistent initialization and rotation tracking. This homing mechanism ensures that each full revolution can be counted and reset accurately, especially useful during testing and for systems that undergo power cycles or reboots.
+
+Power distribution used one of the 12 V deep cycled battery, which feeds both motors and the microcontroller system. The Teensy 4.0 also handles low-voltage logic for encoder signal conditioning. The electrical system was designed with modular connectors and clearly separated power and signal lines to minimize noise and ease debugging during prototyping. Together, the electrical components support a tightly integrated system that delivers precise motion control, angle tracking, both essential for generating the 3D point clouds.
+
 
 \subsection{Programming and Integration}
 
+To enable seamless communication between the embedded hardware and the ROS 2 environment, the system integrates Micro-ROS \cite{microroscite} on the Teensy 4.0 microcontroller. Micro-ROS allows the encoder data from both the rotational and tilt motors to be published over serial in real time, providing continuous updates of the angles \(\alpha\) and \(\phi\) at a high frequency (100 Hz). These values are then subscribed to by a ROS node on the host PC, which also receives LiDAR scan data at 15 Hz. The received LiDAR scans are either being matched with the nearest encoder value using the recorded timestamps or interpolated between the two closest timestamps to estimate the precise orientation at the time of each scan.
 
+Using these angle values, each 2D LiDAR scan is processed by applying a transformation to align it within the global coordinate frame. First, each point is corrected for the fixed tilt angle \(\phi\), simulating the vertical slicing of the environment. Then, the full scan is rotated about the Z-axis using the corresponding rotation angle \(\alpha\) to position it accurately in space, as mentioned in Section \ref{kinematics}. Over time, as the LiDAR continues to rotate, these aligned scans stack to form a complete 3D point cloud. This approach ensures that the generated 3D map reflects the actual orientation and motion of the sensor, rather than assuming a static world or uniform rotation, and is key to producing accurate, detailed reconstructions.
+
+\subsection{Further Advancements}
+
+The mechanical robustness of the prototyped system was recently improved through contributions by Mr Bradley Buchanan and Mr Matthew McDermott, who helped enhance the structural stability of the rotating LiDAR platform. Additional aluminum extrusions were added to reinforce the frame and reduce mechanical flex during operation. These improvements included forming a triangular support structure, as shown in Figure \ref{fig:lidarnewdesign} below, which helped distribute the load more evenly and significantly minimized vibrations during high-speed rotation. This modification resulted in a more stable and reliable scanning platform, improving overall point cloud consistency and system performance during extended testing.
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/FinalDesignLidarSystem.jpeg}
+    \end{minipage}
+    \begin{minipage}[b]{0.36\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/lidarnewreal.jpeg}
+    \end{minipage}
+    \caption{Modified mechanical design of the LiDAR system.}
+    \label{fig:lidarnewdesign}
+\end{figure}
 
 \section{Testing Results}
 
-\subsection{Static Environment}
+\subsection{Transform Broadcasting}
+After matching the LiDAR scans with encoder values, the resulting point clouds suffer from drifts and oscillations due to timestamp mismatch and potential transform error, leading to inaccurate point cloud generation. Furthermore, these oscillations in the LiDAR data were minimized by ensuring that the LiDAR frame of reference is consistently updated relative to the base link of the robot. By broadcasting transforms between the LiDAR frame and the robot's base link, we ensure that the LiDAR is treated as static relative to the robot unless explicitly moved by updated odometry data. The comparison between the scans before and after the broadcast is shown in Figure \ref{fig:lidarscandriftandno}.
 
-\subsection{Results Comparison}
+The transform broadcaster continuously sends the static relationship between the LiDAR and the base link, reinforcing the assumption that the LiDAR position does not change on its own. This helps avoid spurious movements or drift caused by encoder noise or mechanical errors in the LiDAR's rotating mechanism. By treating the LiDAR as static and only updating its position based on the robot odometry, the system ensures that drifts and oscillations in the raw LiDAR data are minimized, resulting in more consistent scan matching and better alignment between consecutive scans.
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[b]{0.4\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/oscillate.png}
+    \end{minipage}
+    \begin{minipage}[b]{0.4\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/2D.png}
+    \end{minipage} 
+    \caption{LiDAR scans before (left) and after (after) transform broadcasting.}
+    \label{fig:lidarscandriftandno}
+\end{figure}
+
+\subsection{Static Testing}
 
 
-
-\section{Summary}
-
-
-% Once the adjusted scan data is calculated, the scan points are converted into 3D coordinates (X, Y, Z). A pivot correction is applied to account for the mechanical inclination of the LiDAR platform. The corrected scan points are then transformed by rotating them according to the interpolated encoder angle. This results in a set of 3D points that represent the LiDAR scan in the correct orientation. These points are published as a PointCloud2 message for visualization in RViz or further processing.
-
-% \begin{figure}[H]
-%     \centering
-%     \begin{minipage}[b]{0.45\textwidth}
-%         \includegraphics[width=\textwidth]{Rotating_2D/fig/oscillate.png}
-%     \end{minipage}
-%     \begin{minipage}[b]{0.45\textwidth}
-%         \includegraphics[width=\textwidth]{Rotating_2D/fig/2D.png}
-%     \end{minipage} 
-%     \caption{LiDAR scans before and after scan matching}
-% \end{figure}
-
-% \subsection{Scan Matching}
-% After fusing the LiDAR scans with encoder values, the resulting point clouds suffer from unknown drifts and oscillations, leading to inaccurate point cloud generation. 
-
-% To overcome this, scan matching is employed to align consecutive scans and correct the drifts. The primary goal is to ensure that LiDAR data from different time steps (or sensor readings) are accurately aligned despite errors in the sensor mechanical system.
-
-% \subsection{Transform Broadcasting}
-% Furthermore, these oscillations in the LiDAR data were minimized by ensuring that the LiDAR frame of reference is consistently updated relative to the base link of the robot. By broadcasting transforms between the LiDAR frame and the robot's base link, we ensure that the LiDAR is treated as static relative to the robot unless explicitly moved by updated odometry data. 
-
-% The transform broadcaster continuously sends the static relationship between the LiDAR and the base link, reinforcing the assumption that the LiDAR position does not change on its own. This helps avoid spurious movements or drift caused by encoder noise or mechanical errors in the LiDAR's rotating mechanism.
-
-% Whenever the robot motion is detected and odometry data is updated, the transform between the base link and the LiDAR frame is recalculated to account for the robot movement. This ensures that any changes in the robot's position or orientation are propagated to the LiDAR correctly, allowing it to accurately perceive its surroundings. 
-
-% By treating the LiDAR as static and only updating its position based on the robot odometry, the system ensures that drifts and oscillations in the raw LiDAR data are minimized, resulting in more consistent scan matching and better alignment between consecutive scans.
-
-% The odometry messages are being published with a combination of pose (position) and twist (velocity) messages. The LiDAR point cloud is then plotted or transformed by the pose messages from odometry. SLAM algorithms and robot localization will be used to ensure loop closure and perform more robust scan matching between consecutive scans. This will create a more detailed point cloud for further analysis and comparison. 

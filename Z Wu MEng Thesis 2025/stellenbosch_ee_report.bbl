@@ -698,6 +698,12 @@ Y.~Zeng, H.~Yu, H.~Dai, S.~Song, M.~Lin, B.~Sun, W.~Jiang, and M.~Q. Meng, ``An
   \url{https://doi.org/10.3390/s18020497}
 \BIBentrySTDinterwordspacing
 
+\bibitem{microroscite}
+K.~Belsare, A.~C. Rodriguez, J.~Hierro, R.~Lange, A.~Malki, J.~M. Losa,
+  F.~Melendez, M.~M. Rodriguez, A.~Nordmann, J.~Staschulat, and J.~von Mendel,
+  \emph{Micro-ROS}.\hskip 1em plus 0.5em minus 0.4em\relax Springer, 2023, pp.
+  3--55.
+
 \bibitem{Huang2023PathPB}
 \BIBentryALTinterwordspacing
 Y.~Huang and C.~Jin, ``Path planning based on improved rrt algorithm,''
