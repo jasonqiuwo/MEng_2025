@@ -1,12 +1,12 @@
 # Fdb version 3
-["bibtex stellenbosch_ee_report"] 1747836173 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1747836179
+["bibtex stellenbosch_ee_report"] 1747906335 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1747907153
   "./IEEEtran.bst" 1747816166 57748 7c8250ecf02814ce6ddc0cdbb63df1dd ""
   "mybib.bib" 1747831897 43226 4c34235a18c592a76edfdca3622e9928 ""
-  "stellenbosch_ee_report.aux" 1747836179 44948 01d601f8ed9f505274f25ddaa6b5b83a "pdflatex"
+  "stellenbosch_ee_report.aux" 1747907153 45985 8fcea8e55da971ebb19c2b90be47b567 "pdflatex"
   (generated)
   "stellenbosch_ee_report.bbl"
   "stellenbosch_ee_report.blg"
-["pdflatex"] 1747836173 "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1747836179
+["pdflatex"] 1747907147 "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1747907153
   "/etc/texmf/web2c/texmf.cnf" 1722846339 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" 1747816166 4586 38a35695a33b3f1f3788dabd8bf150bf ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/caladea/cld_cb3g7n.enc" 1408564761 3303 fd48c49ada53e2716120e30f37b0a143 ""
@@ -309,12 +309,17 @@
   "Rotating_2D/fig/FinalDesignLidarSystem.jpeg" 1747816166 88788 d53e6e0ac45ff0ef8adb638e4519e721 ""
   "Rotating_2D/fig/finallidarcad.jpeg" 1747816166 24164 5bcc3f50896e3e0862d350c7c22eef72 ""
   "Rotating_2D/fig/fullbodyactual.jpeg" 1747816166 187176 dfdc29ab2e0efffe4c938584c0abd92e ""
+  "Rotating_2D/fig/hallwaypts.jpeg" 1747816166 141434 9e1ad941683c9ac68dc4da9559943328 ""
+  "Rotating_2D/fig/hallwayreal.png" 1747904378 602573 56c66d460047279c49d24ce1cb32c306 ""
+  "Rotating_2D/fig/kitchenpts.jpeg" 1747816166 121721 6f10f4988be23f665c727f3d18861681 ""
+  "Rotating_2D/fig/kitchenreal.jpeg" 1747816166 125345 52e8945b301a0a00e4501071e33ef846 ""
   "Rotating_2D/fig/lidarconfig.png" 1747816166 60238 8315f03d5a6ba608a1da78809add2509 ""
   "Rotating_2D/fig/lidarelectrical.png" 1747816166 191316 4777e861efb7c5a1e004b012e8c8ad7c ""
   "Rotating_2D/fig/lidarnewreal.jpeg" 1747816166 64416 e9d15f17e66ec73f4443d4c9436e2455 ""
+  "Rotating_2D/fig/matlab1.jpg" 1747816166 46941 10989b6e49f08d09a81dafe7b83b9390 ""
   "Rotating_2D/fig/oscillate.png" 1747836116 115714 5e1854485aa451fb97131f4d89a87afe ""
   "Rotating_2D/fig/zoomtopts.png" 1747816166 374299 8138ed124e6199e4d60122424259859f ""
-  "Rotating_2D/simulation.tex" 1747836168 32250 e673027f5976d718f618c50c9d4c8472 ""
+  "Rotating_2D/simulation.tex" 1747907147 38682 465773d39942dbacc59d5d476e2ec787 ""
   "appendices/appendices.tex" 1747816166 313 af97af0d04827781c3a87d1df792c1f8 ""
   "conclusion/conclusion.tex" 1747816166 108 ca04aff3fedce254982338b24c45bd16 ""
   "frontmatter/abstract.tex" 1747816166 1083 74ee42bae07dcc235e0f31e70ac437a6 ""
@@ -338,11 +343,11 @@
   "methodology/fig/subtenvironment.png" 1747816166 1261191 6c0a3f9b76ec1ae5a42eba5a74380949 ""
   "methodology/fig/subtwhole.png" 1747816166 153157 58c0daceb3fbc64cbfc98a7c0acdf461 ""
   "methodology/methodology.tex" 1747816166 19861 c4b267af22daf028a25f358e564205b2 ""
-  "stellenbosch_ee_report.aux" 1747836179 44948 01d601f8ed9f505274f25ddaa6b5b83a "pdflatex"
-  "stellenbosch_ee_report.bbl" 1747836173 31947 ce18a0f049b796e0ff2082de6688027b "bibtex stellenbosch_ee_report"
-  "stellenbosch_ee_report.out" 1747836179 9825 94e2e309ed1137c3ef4deb8f9573a9b7 "pdflatex"
+  "stellenbosch_ee_report.aux" 1747907153 45985 8fcea8e55da971ebb19c2b90be47b567 "pdflatex"
+  "stellenbosch_ee_report.bbl" 1747906335 31947 ce18a0f049b796e0ff2082de6688027b "bibtex stellenbosch_ee_report"
+  "stellenbosch_ee_report.out" 1747907153 9915 00bb024ffabba24c7badd4ab9f1cc7ee "pdflatex"
   "stellenbosch_ee_report.tex" 1747816166 4586 38a35695a33b3f1f3788dabd8bf150bf ""
-  "stellenbosch_ee_report.toc" 1747836179 6231 5aca738ea779028fef793e62e605e954 "pdflatex"
+  "stellenbosch_ee_report.toc" 1747907153 6299 18e0a590c97b956f76848ce1f1de3306 "pdflatex"
   (generated)
   "stellenbosch_ee_report.aux"
   "stellenbosch_ee_report.log"

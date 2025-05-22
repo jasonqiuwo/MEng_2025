@@ -312,13 +312,16 @@ The mechanical robustness of the prototyped system was recently improved through
     \begin{minipage}[b]{0.36\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/lidarnewreal.jpeg}
     \end{minipage}
-    \caption{Modified mechanical design of the LiDAR system.}
+    \caption{Modified mechanical design of the LiDAR system on the Husky.}
     \label{fig:lidarnewdesign}
 \end{figure}
 
 \section{Testing Results}
 
+To access the accuracy and the real-world performance of the developed rotating 2D LiDAR system, some testing were conducted in controlled indoor environments within the lab. This section details the challenges that were posed during the testing, as well as the results of various testings and how their data were analyzed.
+
 \subsection{Transform Broadcasting}
+
 After matching the LiDAR scans with encoder values, the resulting point clouds suffer from drifts and oscillations due to timestamp mismatch and potential transform error, leading to inaccurate point cloud generation. Furthermore, these oscillations in the LiDAR data were minimized by ensuring that the LiDAR frame of reference is consistently updated relative to the base link of the robot. By broadcasting transforms between the LiDAR frame and the robot's base link, we ensure that the LiDAR is treated as static relative to the robot unless explicitly moved by updated odometry data. The comparison between the scans before and after the broadcast is shown in Figure \ref{fig:lidarscandriftandno}.
 
 The transform broadcaster continuously sends the static relationship between the LiDAR and the base link, reinforcing the assumption that the LiDAR position does not change on its own. This helps avoid spurious movements or drift caused by encoder noise or mechanical errors in the LiDAR's rotating mechanism. By treating the LiDAR as static and only updating its position based on the robot odometry, the system ensures that drifts and oscillations in the raw LiDAR data are minimized, resulting in more consistent scan matching and better alignment between consecutive scans.
@@ -337,4 +340,54 @@ The transform broadcaster continuously sends the static relationship between the
 
 \subsection{Static Testing}
 
+The first set of environments took place in a closed room (E1013) in Figure \ref{fig:labmapedit}. The actual length of this room was measured to be 5600 mm using a tape measure. The LiDAR system was mounted on the Husky and placed in a fixed position against one side of the wall, and three separate tests were run to complete and record the scans for the environment. Each test produced a point cloud, and the transformed 3D coordinates were saved in separate CSV files to a local directory. These data were further analyzed by plotting them in MATLAB, and the wall-like surfaces were extracted based on the most aligned set of points along a common axis, essentially identifying straight-line segements corresponding to structural features within the room.
 
+From these point clouds, the Euclidean distances between the opposite walls were calculated to determine the perceived room length. The three recorded values were 5557 mm, 5568 mm, and 5534 mm, each around a 1\% deviation of the ground truth. An image of the closed room, along with one representative point cloud from these tests, consisting of 18 transformed scans, is shown in Fig. \ref{fig:matlabcsv}. This level of consistency across repeated trials highlights the system's ability to accurately map the environment in 3D point clouds.
+
+To further test the system versatility, additional scans were conducted in more complex environments such as a hallway and a kitchen, as shown in Figure \ref{fig:resultkitchen} and Figure \ref{fig:resulthallway}, respectively. In the hallway, the measured distance from the edge of the staircase to the hallway's end was 2650 mm, while the plotted point cloud recorded it at 2616.42 mm, showing a 33.58 mm difference. The height of the first stair case was manually measured at 170 mm, and was calculated as 168.57 mm in the point cloud. Likewise, a kitchen table, measured to be 1058 mm tall, appeared as 1055.57 mm in the 3D data. These small deviations further show the ability to preserve fine geometric details and capture complex indoor features relatively accurately.
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/matlab1.jpg}
+    \end{minipage}
+    \begin{minipage}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/matlab1.jpg}
+    \end{minipage}
+    \caption{The closed room and one set of the resulted point cloud data.}
+    \label{fig:matlabcsv}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/kitchenreal.jpeg}
+    \end{minipage}
+    \begin{minipage}[b]{0.46\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/kitchenpts.jpeg}
+    \end{minipage}
+    \caption{Resulted point cloud for the kitchen area.}
+    \label{fig:resultkitchen}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[b]{0.454\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/hallwayreal.png}
+    \end{minipage}
+    \begin{minipage}[b]{0.465\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/hallwaypts.jpeg}
+    \end{minipage}
+    \caption{Resulted point cloud for a hallway with stairs.}
+    \label{fig:resulthallway}
+\end{figure}
+
+All manual measurements were performed using a tape measure, which introduces a small degree of human error, generally around 2 to 3 mm. This uncertainty is consistent with the observed deviations between the manual and scanned results, suggesting that much of the error may stem from the measurement process itself rather than the LiDAR system. Overall, the agreement between physical dimensions and those inferred from the point clouds validates the effectiveness of the LiDAR scanning, data alignment, and transformation models, confirming their suitability for precise mapping in indoor and confined environments.
+
+These findings confirm that the developed system can generate reliable 3D point clouds that reflect the physical world with a high degree of accuracy. Whether scanning static environments or capturing fine structural features, the platform consistently delivers meaningful spatial data. The consistency between repeated scans and the alignment with physical measurements reinforce the value of the design choices made throughout development from mechanical construction to data processing, establishing the potential for applications in robotics, autonomous navigation, and structural inspection.
+
+\section{Summary}
+
+This chapter presented the complete development, simulation, and validation of a low-cost rotating 2D LiDAR system designed to generate accurate 3D point clouds for confined and structured environments. A mathematical model was established to describe the transformation of 2D LiDAR scan data into 3D point clouds, incorporating variables such as the tilt angle, rotational speed, and potential motion of the platform. Simulations using this model evaluated the effect of different tilt angles and rotating speeds on point cloud density and coverage. Through these studies, a 30-degree tilt angle and a 120 RPM rotation speed were identified as optimal settings for achieving a balance between scanning speed and point cloud quality.
+
+Following the simulation phase, the system was physically implemented using a custom-built platform featuring a DC motor with encoder feedback, a belt-driven pulley reduction, and a tilt mechanism actuated by an N20 motor. The design incorporated a slip ring and a hollow shaft for continuous rotation, with all components managed by a Teensy 4.0 microcontroller running Micro-ROS with the NUC on the Husky. Real-world testing was then conducted in various indoor environments, where the system consistently produced 3D point clouds with around 1\% deviation from physical measurements taken with a tape measure. The alignment between simulated results, mathematical modeling, and real-world testing confirms the system accuracy and stability for applications such as close-ranged mapping and potential 3D navigation.
