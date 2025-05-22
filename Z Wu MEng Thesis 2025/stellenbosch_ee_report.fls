@@ -1512,8 +1512,6 @@ INPUT ./Literature/fig/BMMC-Ed-Mining-main-option-4.png
 INPUT Literature/fig/BMMC-Ed-Mining-main-option-4.png
 INPUT ./Literature/fig/BMMC-Ed-Mining-main-option-4.png
 INPUT ./Literature/fig/BMMC-Ed-Mining-main-option-4.png
-INPUT /usr/share/texlive/texmf-dist/fonts/vf/huerta/caladea/Caladea-Bold-tlf-t1.vf
-INPUT /usr/share/texlive/texmf-dist/fonts/tfm/huerta/caladea/Caladea-Bold-tlf-t1--base.tfm
 INPUT ./Literature/fig/different_mobile_robots.png
 INPUT ./Literature/fig/different_mobile_robots.png
 INPUT Literature/fig/different_mobile_robots.png
@@ -1837,6 +1835,11 @@ INPUT ./Mapping/fig/toolbox.png
 INPUT Mapping/fig/toolbox.png
 INPUT ./Mapping/fig/toolbox.png
 INPUT ./Mapping/fig/toolbox.png
+INPUT ./Mapping/fig/subenvironment2.png
+INPUT ./Mapping/fig/subenvironment2.png
+INPUT Mapping/fig/subenvironment2.png
+INPUT ./Mapping/fig/subenvironment2.png
+INPUT ./Mapping/fig/subenvironment2.png
 INPUT ./Mapping/fig/cartographer.png
 INPUT ./Mapping/fig/cartographer.png
 INPUT Mapping/fig/cartographer.png
@@ -1867,8 +1870,6 @@ INPUT ./Mapping/fig/frontierdetected.png
 INPUT Mapping/fig/frontierdetected.png
 INPUT ./Mapping/fig/frontierdetected.png
 INPUT ./Mapping/fig/frontierdetected.png
-INPUT /usr/share/texlive/texmf-dist/fonts/tfm/huerta/caladea/Caladea-Regular-tlf-t1.tfm
-INPUT /usr/share/texlive/texmf-dist/fonts/tfm/huerta/caladea/Caladea-Regular-tlf-t1.tfm
 INPUT ./Mapping/fig/mapmeasures.png
 INPUT ./Mapping/fig/mapmeasures.png
 INPUT Mapping/fig/mapmeasures.png

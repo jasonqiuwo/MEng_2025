@@ -38,6 +38,12 @@ R.~L{\"o}sch, S.~Grehl, M.~D. Donner, C.~Buhl, and B.~Jung, ``Design of an
 H.~Taheri and Z.~C. Xia, ``Slam; definition and evolution,'' \emph{Engineering
   Applications of Artificial Intelligence}, vol.~97, p. 104032, 2021.
 
+\bibitem{liosam2020shan}
+T.~Shan, B.~Englot, D.~Meyers, W.~Wang, C.~Ratti, and R.~Daniela, ``Lio-sam:
+  Tightly-coupled lidar inertial odometry via smoothing and mapping,'' in
+  \emph{IEEE/RSJ International Conference on Intelligent Robots and Systems
+  (IROS)}.\hskip 1em plus 0.5em minus 0.4em\relax IEEE, 2020, pp. 5135--5142.
+
 \bibitem{Xiong2024LiDARInertialVF}
 \BIBentryALTinterwordspacing
 X.~Xiong, Z.~Luo, J.~Ma, S.~Zhu, M.~Xiong, H.~Song, and W.~Xi,
@@ -54,14 +60,6 @@ H.~Sun, J.~Liu, L.~Zhang, and H.~Sun, ``A laser inertial slam system with high
   International Conference on Mechatronics and Automation (ICMA)}, pp.
   1372--1378, 2024. [Online]. Available:
   \url{https://doi.org/10.1109/ICMA61710.2024.10632960}
-\BIBentrySTDinterwordspacing
-
-\bibitem{Santos2024AnEO}
-\BIBentryALTinterwordspacing
-R.~L. Santos, M.~Silva, and R.~Oliveira, ``An extension of orbslam for mobile
-  robot using lidar and monocular camera data for slam without odometry,'' in
-  \emph{International Conference on Enterprise Information Systems}, 2024.
-  [Online]. Available: \url{https://doi.org/10.5220/0012736500003690}
 \BIBentrySTDinterwordspacing
 
 \bibitem{MontanoOlivan2024FromUM}
@@ -602,8 +600,8 @@ A.~Topiwala, P.~Inani, and A.~Kathpal, ``Frontier based exploration for
 
 \bibitem{Horner2016}
 \BIBentryALTinterwordspacing
-J.~Hörner, ``Map-merging for multi-robot system,'' Prague, 2016. [Online].
-  Available: \url{https://is.cuni.cz/webapps/zzp/detail/174125/}
+J.~Hörner, ``Map-merging for multi-robot system,'' 2016. [Online]. Available:
+  \url{https://is.cuni.cz/webapps/zzp/detail/174125/}
 \BIBentrySTDinterwordspacing
 
 \bibitem{Jing2022RecentAO}
@@ -703,6 +701,11 @@ K.~Belsare, A.~C. Rodriguez, J.~Hierro, R.~Lange, A.~Malki, J.~M. Losa,
   F.~Melendez, M.~M. Rodriguez, A.~Nordmann, J.~Staschulat, and J.~von Mendel,
   \emph{Micro-ROS}.\hskip 1em plus 0.5em minus 0.4em\relax Springer, 2023, pp.
   3--55.
+
+\bibitem{cartogoriginal}
+W.~Hess, D.~Kohler, H.~Rapp, and D.~Andor, ``Real-time loop closure in 2d lidar
+  slam,'' in \emph{2016 IEEE International Conference on Robotics and
+  Automation (ICRA)}, 2016, pp. 1271--1278.
 
 \bibitem{Huang2023PathPB}
 \BIBentryALTinterwordspacing

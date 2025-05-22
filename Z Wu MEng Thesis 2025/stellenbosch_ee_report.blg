@@ -8,56 +8,54 @@ Reallocated singl_function (elt_size=4) to 100 items from 50.
 Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
 Reallocated singl_function (elt_size=4) to 100 items from 50.
 Database file #1: mybib.bib
-Warning--entry type for "Horner2016" isn't style-file defined
---line 985 of file mybib.bib
-Warning--I didn't find a database entry for "undersafetyimg"
 -- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
 -- http://www.michaelshell.org/tex/ieeetran/bibtex/
 -- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
 Warning--empty booktitle in Taylor2014RateTC
 Warning--empty author in 2024ComparativeAO
+Warning--empty journal in Horner2016
 Warning--empty booktitle in Gengoccupancygrid
 
 Done.
-You've used 94 entries,
+You've used 95 entries,
             4087 wiz_defined-function locations,
-            1420 strings with 31349 characters,
-and the built_in function-call counts, 63519 in all, are:
-= -- 5079
-> -- 1881
-< -- 333
-+ -- 996
-- -- 401
-* -- 3112
-:= -- 10166
-add.period$ -- 190
-call.type$ -- 94
-change.case$ -- 102
-chr.to.int$ -- 756
-cite$ -- 97
-duplicate$ -- 4632
-empty$ -- 4919
-format.name$ -- 461
-if$ -- 14538
+            1424 strings with 31515 characters,
+and the built_in function-call counts, 65016 in all, are:
+= -- 5184
+> -- 1928
+< -- 353
++ -- 1026
+- -- 408
+* -- 3183
+:= -- 10333
+add.period$ -- 193
+call.type$ -- 95
+change.case$ -- 103
+chr.to.int$ -- 810
+cite$ -- 99
+duplicate$ -- 4728
+empty$ -- 5035
+format.name$ -- 469
+if$ -- 14908
 int.to.chr$ -- 0
-int.to.str$ -- 94
-missing$ -- 909
-newline$ -- 453
-num.names$ -- 93
-pop$ -- 2310
+int.to.str$ -- 95
+missing$ -- 922
+newline$ -- 454
+num.names$ -- 94
+pop$ -- 2343
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 2
-skip$ -- 4833
+skip$ -- 4946
 stack$ -- 0
-substring$ -- 1963
-swap$ -- 3549
-text.length$ -- 81
+substring$ -- 2090
+swap$ -- 3641
+text.length$ -- 83
 text.prefix$ -- 0
 top$ -- 5
-type$ -- 94
-warning$ -- 3
-while$ -- 214
-width$ -- 96
-write$ -- 1062
-(There were 5 warnings)
+type$ -- 95
+warning$ -- 4
+while$ -- 221
+width$ -- 97
+write$ -- 1068
+(There were 4 warnings)
