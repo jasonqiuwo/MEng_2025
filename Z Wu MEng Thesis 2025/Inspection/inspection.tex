@@ -3,4 +3,73 @@
 \chapter{Feature Inspection}
 \label{chap:inspection}
 
-Hello \cite{AbdElwahab2023}.
+
+why do we do these inspections, what are they needed in underground environments, etc.
+
+
+
+
+\section{Hole Detection}
+RGB and depth model used in parallel (from RGB-D camera).
+
+\subsection{Dataset and Training Data}
+different datasets combined 
+taken images from realsense camera
+labelling, annotating, balancing, how they were trained, etc.
+save the trained weights for the detections
+
+\subsection{Overlapping Detection Fusion}
+combine detections from rgb and depth
+favour whichever one with thresholds if only one of them detected holes
+any filters, for noisy depths, lighting, grayscales, etc
+
+
+
+
+
+\section{ArUco Marker Detection}
+different libraries, and the dictionaries used for these markers matter (4x4, 5x5, etc), our test uses 6x6
+
+
+
+
+
+\section{Coordinates Transformation}
+
+\subsection{3D Position Recovery}
+center distances, using camera intrinsics, Pythagoras based on the depths
+camera to robot transforms
+
+\subsection{Odometry Tracking}
+how to track odometry and rotations, etc
+coordinates are calculated acoording to where the robot was started 
+
+
+
+
+\section{Testing and Results}
+
+\subsection{Detection Performance}
+confusion matrix for both rgb and depth
+precision, model biases, certain lights affects depth detections, different colors of the rock faces also matters, etc.
+
+\subsection{Localization Accuracy}
+errors from ground truth, standard deviation 
+compare expected and detected marker coordinates, mention the starting point, etc.
+
+\subsection{Merging Strategies}
+reduce redundancy, cluster points, update constantly 
+other thresholds, etc
+
+\subsection{Outputs and Visualization}
+publish to point cloud messages
+align with 3D map for verification and better Visualization
+saved frames with markers and holes indicated
+saved csv files locally
+potential database in the future for dynamic saving and updates, etc
+
+
+
+
+
+\section{Sumamry}
