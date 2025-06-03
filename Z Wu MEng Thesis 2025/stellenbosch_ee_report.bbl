@@ -409,6 +409,13 @@ C.~Kelly, B.~Wilkinson, A.~Abd-Elrahman, O.~Cordero, and H.~A. Lassiter,
   \url{https://www.mdpi.com/2072-4292/14/17/4220}
 \BIBentrySTDinterwordspacing
 
+\bibitem{Zhang20243DLS}
+\BIBentryALTinterwordspacing
+Y.~Zhang, P.~Shi, and J.~Li, ``3d lidar slam: A survey,'' \emph{The
+  Photogrammetric Record}, vol.~39, pp. 457 -- 517, 2024. [Online]. Available:
+  \url{https://api.semanticscholar.org/CorpusID:269826738}
+\BIBentrySTDinterwordspacing
+
 \bibitem{2Dand3DLiDAR}
 \BIBentryALTinterwordspacing
 RoboSense, ``The intelligent evolution of agv is short of a 3d lidar?'' 2022,
