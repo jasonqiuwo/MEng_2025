@@ -3,27 +3,49 @@
 \chapter{Feature Inspection}
 \label{chap:inspection}
 
- 
-why do we do these inspections, what are they needed in underground environments, etc.
+It has became critical to evaluate the success of drilling and blasting operations by using accurate and efficient inspection after the blasts in underground mining environments. Traditional manual inspection methods are time-consuming, hazardous, and prone to subjectivity. In response to these challenges, the system was designed to detect blast holes and localize the robot within the mine using RGB-D cameras and ArUco markers. The system uses deep learning models trained on custom datasets to identify hole-like structures resembling drilled blastholes and ArUco markers. By calculating the robot’s global position, the robot would be able to localize itself within the unknown environment, which is an essential capability for multi-robot coordination and repeatable mapping in complex environments.
 
-
-
+The detection and localization pipeline was deployed on a robotic platform equipped with an RGB-D camera and tested in a controlled underground-like setting. The man-made rock face used for validation featured manually drilled holes and sticked-on ArUco markers, simulating real-world post-blast surfaces. This chapter details the logic behind the detection and transformation processes, the merging and fusion filterings used to improve the results, and the performance evaluation based on accuracy of the detections made, the precision of the alignment with 3D maps, as well as the improved robustness to processing errors and noise. The results show the system’s ability to perform reliable inspection under constraints that are mostly present in subterranean mining environments.
 
 \section{Hole Detection}
-RGB and depth model used in parallel (from RGB-D camera).
+
+To detect blast holes under varying underground conditions, the system uses two separately trained YOLO models operating in parallel: one for RGB frames and another for depth frames, as shown in Figure \ref{fig:rgbanddepthhole} The RGB model processes the color stream from the RGB-D camera, leveraging texture, contrast, and lighting to identify circular hole patterns. This approach is effective in relatively good conditions or high contrast scenes but the quality can be disadvantaged or reduced to poor visibility, dust, or shadows commonly found in mining tunnels.
+
+To complement the RGB detection pipeline, a separate YOLO model was trained on color-mapped depth images generated from the camera’s depth stream. These depth images encode geometric structure rather than appearance, making them more resilient to lighting variation and low-texture surfaces. By running both models concurrently and later fusing their outputs, the system achieves higher detection reliability, ensuring that true hole features can be identified even when one modality becomes unreliable. This multimodal design provides redundancy and enhances the system’s adaptability to complex and unpredictable field conditions.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{Inspection/fig/hole_rgbanddepth.jpg}
+    \caption{Both RGB and depth detections for a blast hole on the man-made rock face using the RGB-D camera.}
+    \label{fig:rgbanddepthhole}
+\end{figure}
 
 \subsection{Dataset and Training Data}
-different datasets combined 
-taken images from realsense camera
-labelling, annotating, balancing, how they were trained, etc.
-save the trained weights for the detections
+
+The images used for training the hole detection models was gathered from multiple sources, with most of the images being captured using an Intel RealSense RGB-D camera. Data collection took place in both controlled indoor settings and mock underground environments with drilled holes in the fake rock surfaces. Each hole was drilled to mimic a real blasthole in terms of the size and shape. The RGB and depth streams were recorded simultaneously, with depth images later color-mapped to visually highlight geometric features. After data collection, the images were processed and annotated using Roboflow. Roboflow is a platform that is well-suited for managing object detection datasets. An example of such annotation is shown in Figure \ref{fig:roboflowannotate}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{Inspection/fig/hole_rgbanddepth.jpg}
+    \caption{Annoatations made for one of the images in the depth image dataset for training purposes on Roboflow.}
+    \label{fig:roboflowannotate}
+\end{figure}
+
+For the RGB model, annotations were applied directly on the raw color images, marking each visible hole with a bounding box. For the depth model, annotations were made on depth images that had been normalized and converted into color representations using colormaps. This made the holes in the depth images more distinguishable for labeling, while being similar to the RGB annotation format. Additionally, the dataset was balanced to prevent overfitting to common viewpoints or specific hole features. The final dataset was split into training, validation, and test subsets with a typical 80/10/10 ratio. This dataset was exported in YOLO format, making it directly compatible with the training frameworks used.
+
+The models were trained separately using the Ultralytics YOLOv5 framework, running on PyTorch. The training process involved fine-tuning pretrained YOLO weights on the custom dataset over multiple epochs until convergence was achieved. Performance metrics were monitored to evaluate model quality and avoid overfitting. Once training was complete, the weights were exported and saved as `.pt' files, which were then loaded into the ROS2 pipeline for real-time detections using these pre-trained weights. These custom-trained models enabled the system to accurately identify hole-like features in both RGB and depth modalities with high confidence, forming a critical component of the overall inspection framework.
+
+
+
+
+
+
 
 \subsection{Overlapping Detection Fusion}
+
 combine detections from rgb and depth
 favour whichever one with thresholds if only one of them detected holes
 any filters, for noisy depths, lighting, grayscales, etc
-
-
 
 
 

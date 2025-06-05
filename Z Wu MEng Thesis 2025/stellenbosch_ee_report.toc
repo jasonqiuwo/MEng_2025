@@ -75,20 +75,20 @@
 \contentsline {section}{\numberline {5.4}Summary}{78}{section.5.4}%
 \contentsline {chapter}{\numberline {6}Feature Inspection}{79}{chapter.6}%
 \contentsline {section}{\numberline {6.1}Hole Detection}{79}{section.6.1}%
-\contentsline {subsection}{\numberline {6.1.1}Dataset and Training Data}{79}{subsection.6.1.1}%
-\contentsline {subsection}{\numberline {6.1.2}Overlapping Detection Fusion}{79}{subsection.6.1.2}%
-\contentsline {section}{\numberline {6.2}ArUco Marker Detection}{79}{section.6.2}%
-\contentsline {section}{\numberline {6.3}Coordinates Transformation}{79}{section.6.3}%
-\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{79}{subsection.6.3.1}%
-\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{80}{subsection.6.3.2}%
-\contentsline {section}{\numberline {6.4}Testing and Results}{80}{section.6.4}%
-\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{80}{subsection.6.4.1}%
-\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{80}{subsection.6.4.2}%
-\contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{80}{subsection.6.4.3}%
-\contentsline {subsection}{\numberline {6.4.4}Outputs and Visualization}{80}{subsection.6.4.4}%
-\contentsline {section}{\numberline {6.5}Sumamry}{80}{section.6.5}%
-\contentsline {chapter}{\numberline {7}Discussion}{81}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Conclusion}{82}{chapter.8}%
-\contentsline {chapter}{Bibliography}{83}{chapter*.83}%
-\contentsline {chapter}{\numberline {A}Project Planning Schedule}{93}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Outcomes Compliance}{94}{appendix.B}%
+\contentsline {subsection}{\numberline {6.1.1}Dataset and Training Data}{80}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}Overlapping Detection Fusion}{81}{subsection.6.1.2}%
+\contentsline {section}{\numberline {6.2}ArUco Marker Detection}{81}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Coordinates Transformation}{81}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{81}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{81}{subsection.6.3.2}%
+\contentsline {section}{\numberline {6.4}Testing and Results}{82}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{82}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{82}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{82}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Outputs and Visualization}{82}{subsection.6.4.4}%
+\contentsline {section}{\numberline {6.5}Sumamry}{82}{section.6.5}%
+\contentsline {chapter}{\numberline {7}Discussion}{83}{chapter.7}%
+\contentsline {chapter}{\numberline {8}Conclusion}{84}{chapter.8}%
+\contentsline {chapter}{Bibliography}{85}{chapter*.85}%
+\contentsline {chapter}{\numberline {A}Project Planning Schedule}{95}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Outcomes Compliance}{96}{appendix.B}%

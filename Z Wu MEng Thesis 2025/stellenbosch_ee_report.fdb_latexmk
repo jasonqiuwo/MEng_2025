@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex stellenbosch_ee_report"] 1748916359.78431 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1748917176.76523 0
+["bibtex stellenbosch_ee_report"] 1749119076.29927 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1749119088.99407 0
   "./IEEEtran.bst" 1747814765 60157 7c8250ecf02814ce6ddc0cdbb63df1dd ""
   "./mybib.bib" 1748912551 45499 91876a8e07154c5cc707120a2eac2b8c ""
-  "stellenbosch_ee_report.aux" 1748917175 45898 db7aa89665c2ccbc306feb8f2a9b938f "pdflatex"
+  "stellenbosch_ee_report.aux" 1749119087 46667 d3668473a28dabb73336bb8e25fa95ea "pdflatex"
   (generated)
   "stellenbosch_ee_report.bbl"
   "stellenbosch_ee_report.blg"
   (rewritten before read)
-["pdflatex"] 1748917166.82169 "d:/Github/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1748917176.76601 0
+["pdflatex"] 1749119076.68671 "d:/Github/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1749119088.99528 0
   "C:/Users/jason/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1747810114 94430 320825f7ac966b39c4ccd39dd4a761b4 ""
   "C:/Users/jason/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1747807705 13157641 fafb12c7a7ca1dfbcb1241aafd71d9a8 ""
   "C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/caladea/cld_cb3g7n.enc" 1497060241 3303 fd48c49ada53e2716120e30f37b0a143 ""
@@ -245,7 +245,8 @@
   "C:/Users/jason/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/jason/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/jason/AppData/Local/Programs/MiKTeX/tex/latex/xkeyval/xkeyval.sty" 1656236919 4937 4ce600ce9bd4ec84d0250eb6892fcf4f ""
-  "Inspection/inspection.tex" 1748909023 2022 2d95f80895211aee54e642b7b1974d2c ""
+  "Inspection/fig/hole_rgbanddepth.jpg" 1749138041 135611 fe8c3a9be1668b1812756de20c85bad0 ""
+  "Inspection/inspection.tex" 1749119073 7274 adc24b8961b1a244f96ac8d2ad13b3f4 ""
   "Integration/integration.tex" 1747814765 114 5e795e44845bd46b668fe16a5e966dd3 ""
   "Literature/fig/2dvs3d.png" 1747814765 365761 d0cdb95a7872dff39c011187548cf0b2 ""
   "Literature/fig/BMMC-Ed-Mining-main-option-4.png" 1747814765 585835 c2744efc505c72f4831fdc53fe24e160 ""
@@ -341,11 +342,11 @@
   "methodology/fig/subtenvironment.png" 1747814765 1261191 8a0868d91dc337655d6fae468a248999 ""
   "methodology/fig/subtwhole.png" 1747814765 153157 f8011d991f46d60979ef819234f98b3f ""
   "methodology/methodology.tex" 1748910940 20026 9f6e3db471ddafa86336edee6becd560 ""
-  "stellenbosch_ee_report.aux" 1748917175 45898 db7aa89665c2ccbc306feb8f2a9b938f "pdflatex"
-  "stellenbosch_ee_report.bbl" 1748916360 33123 73611fd37d2918197f503b6fe7f37092 "bibtex stellenbosch_ee_report"
-  "stellenbosch_ee_report.out" 1748917175 11932 c2428ca69414a1841f2db22819ecd225 "pdflatex"
+  "stellenbosch_ee_report.aux" 1749119087 46667 d3668473a28dabb73336bb8e25fa95ea "pdflatex"
+  "stellenbosch_ee_report.bbl" 1749119076 33123 73611fd37d2918197f503b6fe7f37092 "bibtex stellenbosch_ee_report"
+  "stellenbosch_ee_report.out" 1749119087 11932 8abb6c16c91aaa599bba9cfea9744130 "pdflatex"
   "stellenbosch_ee_report.tex" 1747814834 4738 38a35695a33b3f1f3788dabd8bf150bf ""
-  "stellenbosch_ee_report.toc" 1748917175 7419 eb09c38bbcdc8522baa260ebab0fed2e "pdflatex"
+  "stellenbosch_ee_report.toc" 1749119087 7419 1da039041bed10527aa2d87b3e1fbbf8 "pdflatex"
   (generated)
   "stellenbosch_ee_report.aux"
   "stellenbosch_ee_report.log"
