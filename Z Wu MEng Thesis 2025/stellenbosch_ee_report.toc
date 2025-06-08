@@ -77,18 +77,18 @@
 \contentsline {section}{\numberline {6.1}Hole Detection}{79}{section.6.1}%
 \contentsline {subsection}{\numberline {6.1.1}Dataset and Training Data}{80}{subsection.6.1.1}%
 \contentsline {subsection}{\numberline {6.1.2}Overlapping Detection Fusion}{81}{subsection.6.1.2}%
-\contentsline {section}{\numberline {6.2}ArUco Marker Detection}{81}{section.6.2}%
-\contentsline {section}{\numberline {6.3}Coordinates Transformation}{81}{section.6.3}%
-\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{81}{subsection.6.3.1}%
-\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{81}{subsection.6.3.2}%
-\contentsline {section}{\numberline {6.4}Testing and Results}{82}{section.6.4}%
-\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{82}{subsection.6.4.1}%
-\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{82}{subsection.6.4.2}%
-\contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{82}{subsection.6.4.3}%
-\contentsline {subsection}{\numberline {6.4.4}Outputs and Visualization}{82}{subsection.6.4.4}%
-\contentsline {section}{\numberline {6.5}Sumamry}{82}{section.6.5}%
-\contentsline {chapter}{\numberline {7}Discussion}{83}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Conclusion}{84}{chapter.8}%
-\contentsline {chapter}{Bibliography}{85}{chapter*.85}%
-\contentsline {chapter}{\numberline {A}Project Planning Schedule}{95}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Outcomes Compliance}{96}{appendix.B}%
+\contentsline {section}{\numberline {6.2}ArUco Marker Detection}{82}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Coordinates Transformation}{83}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{83}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{84}{subsection.6.3.2}%
+\contentsline {section}{\numberline {6.4}Testing and Results}{84}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{84}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{84}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{84}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Outputs and Visualization}{85}{subsection.6.4.4}%
+\contentsline {section}{\numberline {6.5}Sumamry}{85}{section.6.5}%
+\contentsline {chapter}{\numberline {7}Discussion}{86}{chapter.7}%
+\contentsline {chapter}{\numberline {8}Conclusion}{87}{chapter.8}%
+\contentsline {chapter}{Bibliography}{88}{chapter*.87}%
+\contentsline {chapter}{\numberline {A}Project Planning Schedule}{98}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Outcomes Compliance}{99}{appendix.B}%

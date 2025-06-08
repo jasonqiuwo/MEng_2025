@@ -36,35 +36,68 @@ For the RGB model, annotations were applied directly on the raw color images, ma
 The models were trained separately using the Ultralytics YOLOv5 framework, running on PyTorch. The training process involved fine-tuning pretrained YOLO weights on the custom dataset over multiple epochs until convergence was achieved. Performance metrics were monitored to evaluate model quality and avoid overfitting. Once training was complete, the weights were exported and saved as `.pt' files, which were then loaded into the ROS2 pipeline for real-time detections using these pre-trained weights. These custom-trained models enabled the system to accurately identify hole-like features in both RGB and depth modalities with high confidence, forming a critical component of the overall inspection framework.
 
 
-
-
-
-
-
 \subsection{Overlapping Detection Fusion}
 
-combine detections from rgb and depth
-favour whichever one with thresholds if only one of them detected holes
-any filters, for noisy depths, lighting, grayscales, etc
+To increase the robustness of hole detection within underground conditions, this framework combines detections from both the RGB and depth-based YOLO models. Instead of treating them as independent outputs, their bounding box predictions are compared in real-time, and overlapping detections are merged based on spatial alignment. This is achieved using criteria such as the Intersection over Union (IoU) threshold, as shown in Figure \ref{fig:iouholes}, or the Euclidean distance between the centers of the bounding boxes. When both models detect a hole in roughly the same location, it is then being considered as a strong, confirmed detection and calculates the 3D position based on the shared bounding region thereafter. 
 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{Inspection/fig/hole_overlap.png}
+    \caption{Intersection over Union method to return the intersected area (shaded in pink) as the new bounding box, should both RGB (green) and depth (blue) models successfully detect the hole.}
+    \label{fig:iouholes}
+\end{figure}
+
+However, it is pretty common that only one of the two models successfully detect a hole in certain frames. For example, when holes are at a greater distance away from the camera, the RGB model tends to outperform the depth model. This is because that the depth resolution of the camera usually decreases when the distance increases. Conversely, in darker or more visually challenging environments, the depth model continues to perform better due to its independence from lightings, whereas the RGB model would become less reliable. In order to balance these strengths and negativities, a selection strategy was implemented. That is, if a detection appears in only one of the two models, it can still be accepted, but the system applies a threshold to accept the RGB result at longer ranges (beyond 1 meter), and the depth result at closer distances.
+
+To further refine the detection output, several filters were applied. For the depth-based detections, noisy or invalid depth readings, often caused by reflective surfaces were filtered out, based on minimum valid depth thresholds. Pixels with zero or near-zero depth values, which means that the depth values were missing, were also discarded. On the RGB side, grayscale filtering and adaptive histogram equalization were added to improve contrast in darker environments. Additionally, a bounding box area threshold was added to eliminate detections that are smaller than a realistic minimum hole size, which would discard false detections from small shadows or tiny texture artifacts. % In Figure \ref{fig:discardhole}, the holes that returned zero depth value would be discarded in this case. 
 
 
 \section{ArUco Marker Detection}
-different libraries, and the dictionaries used for these markers matter (4x4, 5x5, etc), our test uses 6x6
 
+In addition to detecting blast hole features, the system also added ArUco marker detection for robot localization and mapping. ArUco markers are binary square fiducial markers commonly used in robotics and computer vision due to their high detection reliability and ease of integration. An example of a successful ArUco marker detection is shown in Figure \ref{fig:arucoexample1}.
 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{Inspection/fig/marker_example1.jpg}
+    \caption{An example of a successful ArUco marker detection, with 6x6 dictionary being used.}
+    \label{fig:arucoexample1}
+\end{figure}
 
-
+ In this system, markers are placed on the man-made rock surface to allow global localization, and support future extensions to multi-robot systems through shared references. The marker detection pipeline uses OpenCV built-in ``cv2.aruco'' module in Python, which provides efficient methods for marker detection, decoding, and pose estimation. The system specifically uses the ``DICT\_6x6\_1000'' dictionary, which defines 1000 unique 6x6 binary marker IDs. The 6x6 markers were selected to be used as an example, to provide a balance between detection robustness and ID capacity. The dictionaries may later be changed, where the rest of the framework would remain the same. The detection process begins by identifying the markers from the RGB image, and returns the marker ID and other coordinates information. 
 
 \section{Coordinates Transformation}
 
+While the above detection provides 2D planar locations of features within the image frames, further inspection and mapping require transforming these into 3D world coordinates. In underground applications, where spatial awareness is quite important for navigation, localization, and data corrolation by time, this translation must account for the robot’s movement and sensor configuration. This section details how detected features such as holes and markers are transformed from image space into 3D, then transformed into the robot's global frame using a combination of camera intrinsics, fixed transforms, and odometry tracking.
+
+% The fusion of depth sensing and odometry enables the system to not only understand the spatial location of each detected feature but also to associate those locations with the robot’s global position. This is essential in mining scenarios where multiple inspection passes or robots need to align their observations. By calculating precise 3D positions and correcting for robot motion, the system builds a consistent spatial representation of its surroundings, forming the backbone of robust, repeatable feature inspection.
+
 \subsection{3D Position Recovery}
-center distances, using camera intrinsics, Pythagoras based on the depths
-camera to robot transforms
+
+In this system, 3D coordinates were recovered by combining depth measurements from the RGB-D camera with the known camera intrinsics, as shown in Figure XXX. Once a hole or marker is detected in image space, its center pixel location $(u, v)$ is identified from the bounding box or corner average. The corresponding depth value $z$ at that pixel is then extracted from the aligned depth frame. Using the pinhole camera model, the pixel coordinates are projected into the camera coordinate system through Eq. \ref{eq:cam3Dtrans}:
+
+\begin{equation}
+    \begin{split}
+        X &= \frac{(u - c_x) \cdot Z}{f_x} \\
+        Y &= \frac{(v - c_y) \cdot Z}{f_y}
+    \end{split}
+    \label{eq:cam3Dtrans}
+\end{equation}
+
+Here, $f_x$ and $f_y$ are the camera’s focal lengths, and $c_x$, $c_y$ are the optical center coordinates obtained from the `/camera\_info' topic. This projection yields a 3D point $(X, Y, Z)$ in the camera frame, where $Z$ is the forward distance from the camera, and $X$, $Y$ are the lateral and vertical offsets.
+
+To refine the spatial understanding of feature positions, especially in the context of depth and perspective distortion, a secondary distance estimation is performed using Pythagorean calculations. For example, when estimating the depth difference between the center and edge of a hole, the Euclidean distance between the depth readings is computed. This geometric approximation helps validate depth reliability and provides redundancy in coordinate estimation, particularly in noisy or low-confidence areas of the depth map.
+
+After computing the point in the camera frame, a fixed transform is applied to convert it into the robot’s base frame. This transform is defined as a static translation vector $[x, y, z] = [0.35, 0.2, 0.35]$, representing the camera’s offset relative to the robot’s center. The transformed point reflects the feature’s position in the robot’s local frame of reference. To express the feature’s location globally, the system computes the robot’s displacement from its starting point using odometry data. The global yaw rotation is calculated from the orientation quaternion in the `/odom' topic and used to rotate and translate the local 3D point into the global frame. 
 
 \subsection{Odometry Tracking}
-how to track odometry and rotations, etc
-coordinates are calculated acoording to where the robot was started 
+
+To ensure that all detected features are consistently referenced in space, the system uses the robot's initial position at startup as a global origin. Upon receiving the first odometry message from the `/odom' topic, the robot’s initial position and orientation are recorded. All subsequent odometry updates provide relative motion, both translational and rotational, which is used to estimate the robot’s pose over time. This relative transformation is then applied to every detected 3D point, allowing the system to represent each feature’s position in a global frame fixed to the robot’s starting pose.
+
+% Rotational tracking is achieved by extracting the robot’s orientation quaternion from the odometry message and converting it into Euler angles. The yaw angle (rotation around the vertical axis) is of primary importance for ground-based inspection. The difference between the current yaw and the initial yaw at startup defines the robot’s **global rotation**, which is used to adjust all local coordinates accordingly. This is especially critical when the robot turns significantly—such as 90°, 180°, or in between—as the local X and Y axes no longer align with the global frame.
+
+% To compensate for these heading changes, conditional logic is used to rotate detected 3D points depending on the yaw angle. For instance, if the robot has turned approximately 90°, the X and Y components of detected points are adjusted by swapping and flipping axes based on trigonometric relationships. This approach ensures that all detections are correctly oriented regardless of the robot’s direction. Though this method is manually engineered and based on discrete angle thresholds, it provides sufficient accuracy for inspection purposes in constrained environments. In future iterations, this rotation handling could be improved using continuous transformation matrices or `tf2` libraries for dynamic frame transformations.
+
+% By anchoring all positions to the initial odometry frame, the system creates a stable spatial reference for logging and visualization. This allows for consistent mapping across time and supports downstream tasks such as point cloud aggregation, revisit-based inspection, and multi-robot map merging. Even as the robot moves and rotates, all detected features—whether blast holes or ArUco markers—are translated into a common coordinate system, enabling meaningful analysis of their spatial distribution and structural relationships.
 
 
 

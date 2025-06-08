@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.5.21)  5 JUN 2025 12:24
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.5.21)  8 JUN 2025 04:04
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1730,20 +1730,38 @@ Package pdftex.def Info: Inspection/fig/hole_rgbanddepth.jpg  used on input line
 
 
 [80 <./Inspection/fig/hole_rgbanddepth.jpg>]
+<Inspection/fig/hole_overlap.png, id=1514, 616.55344pt x 315.42844pt>
+File: Inspection/fig/hole_overlap.png Graphic file (type png)
+<use Inspection/fig/hole_overlap.png>
+Package pdftex.def Info: Inspection/fig/hole_overlap.png  used on input line 45.
+(pdftex.def)             Requested size: 386.96027pt x 197.97493pt.
 
-[81]) (Integration/integration.tex
 
-[82]
+[81 <./Inspection/fig/hole_overlap.png>]
+<Inspection/fig/marker_example1.jpg, id=1523, 965.10562pt x 530.73282pt>
+File: Inspection/fig/marker_example1.jpg Graphic file (type jpg)
+<use Inspection/fig/marker_example1.jpg>
+Package pdftex.def Info: Inspection/fig/marker_example1.jpg  used on input line 61.
+(pdftex.def)             Requested size: 364.19667pt x 200.27956pt.
+
+
+[82 <./Inspection/fig/marker_example1.jpg>]
+
+[83]
+
+[84]) (Integration/integration.tex
+
+[85]
 Chapter 7.
 ) (conclusion/conclusion.tex
 
-[83
+[86
 
 ]
 Chapter 8.
 ) (stellenbosch_ee_report.bbl
 
-[84
+[87
 
 ]
 Underfull \hbox (badness 1533) in paragraph at lines 76--80
@@ -1762,7 +1780,7 @@ Overfull \hbox (15.82207pt too wide) in paragraph at lines 76--80
 
 
 
-[85
+[88
 
 ]
 Underfull \hbox (badness 2368) in paragraph at lines 153--158
@@ -1776,12 +1794,6 @@ Underfull \hbox (badness 1048) in paragraph at lines 153--158
 
 
 
-[86]
-
-[87]
-
-[88]
-
 [89]
 
 [90]
@@ -1790,13 +1802,19 @@ Underfull \hbox (badness 1048) in paragraph at lines 153--158
 
 [92]
 
-[93]) (appendices/appendices.tex
+[93]
 
 [94]
+
+[95]
+
+[96]) (appendices/appendices.tex
+
+[97]
 Appendix A.
 
 
-[95
+[98
 
 ]
 Appendix B.
@@ -1807,7 +1825,7 @@ See the caption package documentation for explanation.
 
 
 
-[96
+[99
 
 ] (stellenbosch_ee_report.aux)
  ***********
@@ -1815,20 +1833,20 @@ LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-04-14>
  ***********
 Package rerunfilecheck Info: File `stellenbosch_ee_report.out' has not changed.
-(rerunfilecheck)             Checksum: 8ABB6C16C91AAA599BBA9CFEA9744130;11932.
+(rerunfilecheck)             Checksum: 038E9CC2FE7927A61F0B4006CB46EA53;11932.
  ) 
 Here is how much of TeX's memory you used:
- 36480 strings out of 469941
- 757949 string characters out of 5469430
- 1082671 words of memory out of 5000000
- 61914 multiletter control sequences out of 15000+600000
- 761277 words of font info for 316 fonts, out of 8000000 for 9000
+ 36518 strings out of 469941
+ 758978 string characters out of 5469430
+ 1084048 words of memory out of 5000000
+ 61931 multiletter control sequences out of 15000+600000
+ 763006 words of font info for 326 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  116i,15n,121p,1435b,1246s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/huerta/caladea/Caladea-Bold.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/huerta/caladea/Caladea-Italic.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/huerta/caladea/Caladea-Regular.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/google/carlito/Crlt-Bold.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi12.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb>
-Output written on stellenbosch_ee_report.pdf (106 pages, 19085553 bytes).
+Output written on stellenbosch_ee_report.pdf (109 pages, 19306160 bytes).
 PDF statistics:
- 1808 PDF objects out of 2073 (max. 8388607)
- 372 named destinations out of 1000 (max. 500000)
- 68172 words of extra memory for PDF output out of 74296 (max. 10000000)
+ 1832 PDF objects out of 2073 (max. 8388607)
+ 378 named destinations out of 1000 (max. 500000)
+ 68182 words of extra memory for PDF output out of 74296 (max. 10000000)
 
