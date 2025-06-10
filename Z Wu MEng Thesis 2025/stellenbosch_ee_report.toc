@@ -80,15 +80,16 @@
 \contentsline {section}{\numberline {6.2}ArUco Marker Detection}{82}{section.6.2}%
 \contentsline {section}{\numberline {6.3}Coordinates Transformation}{83}{section.6.3}%
 \contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{83}{subsection.6.3.1}%
-\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{84}{subsection.6.3.2}%
-\contentsline {section}{\numberline {6.4}Testing and Results}{84}{section.6.4}%
-\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{84}{subsection.6.4.1}%
-\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{84}{subsection.6.4.2}%
-\contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{84}{subsection.6.4.3}%
-\contentsline {subsection}{\numberline {6.4.4}Outputs and Visualization}{85}{subsection.6.4.4}%
-\contentsline {section}{\numberline {6.5}Sumamry}{85}{section.6.5}%
-\contentsline {chapter}{\numberline {7}Discussion}{86}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Conclusion}{87}{chapter.8}%
-\contentsline {chapter}{Bibliography}{88}{chapter*.87}%
-\contentsline {chapter}{\numberline {A}Project Planning Schedule}{98}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Outcomes Compliance}{99}{appendix.B}%
+\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{85}{subsection.6.3.2}%
+\contentsline {section}{\numberline {6.4}Testing and Results}{85}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{85}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{87}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{88}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{88}{subsection.6.4.4}%
+\contentsline {subsection}{\numberline {6.4.5}Outputs and Visualization}{89}{subsection.6.4.5}%
+\contentsline {section}{\numberline {6.5}Sumamry}{90}{section.6.5}%
+\contentsline {chapter}{\numberline {7}Discussion}{91}{chapter.7}%
+\contentsline {chapter}{\numberline {8}Conclusion}{92}{chapter.8}%
+\contentsline {chapter}{Bibliography}{93}{chapter*.91}%
+\contentsline {chapter}{\numberline {A}Project Planning Schedule}{103}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Outcomes Compliance}{104}{appendix.B}%

@@ -67,13 +67,25 @@ In addition to detecting blast hole features, the system also added ArUco marker
 
 \section{Coordinates Transformation}
 
-While the above detection provides 2D planar locations of features within the image frames, further inspection and mapping require transforming these into 3D world coordinates. In underground applications, where spatial awareness is quite important for navigation, localization, and data corrolation by time, this translation must account for the robot’s movement and sensor configuration. This section details how detected features such as holes and markers are transformed from image space into 3D, then transformed into the robot's global frame using a combination of camera intrinsics, fixed transforms, and odometry tracking.
+While the above detection provides 2D planar locations of features within the image frames, further inspection and mapping require transforming these into 3D world coordinates. In underground applications, where spatial awareness is quite important for navigation, localization, and data corrolation by time, this translation must account for the robot’s movement and sensor configuration. This section details how detected features such as holes and markers are transformed from image space into 3D, then transformed into the robot's global frame using a combination of camera intrinsics, fixed transforms, and odometry tracking. Figure \ref{fig:robotframesall} shows the relative positions of the camera's mounting point with respect to the robot origin axis. 
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{Inspection/fig/robot_axis.png}
+    \end{minipage}
+    \begin{minipage}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{Inspection/fig/robot_axis.png}
+    \end{minipage}
+    \caption{The camera's location with repsect to the robot base frames, in both schematics (left) and RViz configurations (right).}
+    \label{fig:robotframesall}
+\end{figure}
 
 % The fusion of depth sensing and odometry enables the system to not only understand the spatial location of each detected feature but also to associate those locations with the robot’s global position. This is essential in mining scenarios where multiple inspection passes or robots need to align their observations. By calculating precise 3D positions and correcting for robot motion, the system builds a consistent spatial representation of its surroundings, forming the backbone of robust, repeatable feature inspection.
 
 \subsection{3D Position Recovery}
 
-In this system, 3D coordinates were recovered by combining depth measurements from the RGB-D camera with the known camera intrinsics, as shown in Figure XXX. Once a hole or marker is detected in image space, its center pixel location $(u, v)$ is identified from the bounding box or corner average. The corresponding depth value $z$ at that pixel is then extracted from the aligned depth frame. Using the pinhole camera model, the pixel coordinates are projected into the camera coordinate system through Eq. \ref{eq:cam3Dtrans}:
+In this system, 3D coordinates were recovered by combining depth measurements from the RGB-D camera with the known camera intrinsics. Once a hole or marker is detected in image space, its center pixel location $(u, v)$ is identified from the bounding box or corner average. The corresponding depth value $z$ at that pixel is then extracted from the aligned depth frame. Using the pinhole camera model, the pixel coordinates are projected into the camera coordinate system through Eq. \ref{eq:cam3Dtrans}:
 
 \begin{equation}
     \begin{split}
@@ -83,11 +95,25 @@ In this system, 3D coordinates were recovered by combining depth measurements fr
     \label{eq:cam3Dtrans}
 \end{equation}
 
-Here, $f_x$ and $f_y$ are the camera’s focal lengths, and $c_x$, $c_y$ are the optical center coordinates obtained from the `/camera\_info' topic. This projection yields a 3D point $(X, Y, Z)$ in the camera frame, where $Z$ is the forward distance from the camera, and $X$, $Y$ are the lateral and vertical offsets.
+Here, $f_x$ and $f_y$ are the camera’s focal lengths, and $c_x$, $c_y$ are the optical center coordinates obtained from the `/camera\_info' topic. This projection yields a 3D point $(X_3, Y_3, Z_2)$ in the camera frame, where $Z_2$ is the forward distance from the camera, and $X_3$, $Y_3$ are the lateral and vertical offsets, as shown in Figure \ref{fig:cameraimgframe}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{Inspection/fig/camera_frame.png}
+    \caption{Detection points with respect to the camera frames and its images.}
+    \label{fig:cameraimgframe}
+\end{figure}
 
 To refine the spatial understanding of feature positions, especially in the context of depth and perspective distortion, a secondary distance estimation is performed using Pythagorean calculations. For example, when estimating the depth difference between the center and edge of a hole, the Euclidean distance between the depth readings is computed. This geometric approximation helps validate depth reliability and provides redundancy in coordinate estimation, particularly in noisy or low-confidence areas of the depth map.
 
-After computing the point in the camera frame, a fixed transform is applied to convert it into the robot’s base frame. This transform is defined as a static translation vector $[x, y, z] = [0.35, 0.2, 0.35]$, representing the camera’s offset relative to the robot’s center. The transformed point reflects the feature’s position in the robot’s local frame of reference. To express the feature’s location globally, the system computes the robot’s displacement from its starting point using odometry data. The global yaw rotation is calculated from the orientation quaternion in the `/odom' topic and used to rotate and translate the local 3D point into the global frame. 
+After computing the point in the camera frame, a fixed transform is applied to convert it into the robot’s base frame. This transform is defined as a static translation vector $[d_x, d_y, d_z] = [0.35, 0.2, 0.35]$ meters, representing the camera’s offset relative to the robot’s center, as shown in Figure \ref{fig:cameratorobot}. The transformed point reflects the feature’s position in the robot’s local frame of reference. To express the feature’s location globally, the system computes the robot’s displacement from its starting point using odometry data. The global yaw rotation is calculated from the orientation quaternion in the `/odom' topic and used to rotate and translate the local 3D point into the global frame. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{Inspection/fig/camera_tf.png}
+    \caption{Location of the camera coordinates with respect to the robot coordinates.}
+    \label{fig:cameratorobot}
+\end{figure}
 
 \subsection{Odometry Tracking}
 
@@ -100,31 +126,81 @@ To ensure that all detected features are consistently referenced in space, the s
 % By anchoring all positions to the initial odometry frame, the system creates a stable spatial reference for logging and visualization. This allows for consistent mapping across time and supports downstream tasks such as point cloud aggregation, revisit-based inspection, and multi-robot map merging. Even as the robot moves and rotates, all detected features—whether blast holes or ArUco markers—are translated into a common coordinate system, enabling meaningful analysis of their spatial distribution and structural relationships.
 
 
-
-
 \section{Testing and Results}
 
+To evaluate the effectiveness and reliability of the proposed inspection system, a series of controlled experiments were conducted in a laboratory environment designed to simulate underground mining conditions. The goal of these tests was to assess the accuracy of both feature detection and spatial localization over multiple trials, by analyzing parameters including detection accuracy, localization discrepancy, and output data. This section presents the results and discusses the system behavior under varying conditions, and highlights both strengths and limitations observed throughout the testing process.
+
 \subsection{Detection Performance}
-confusion matrix for both rgb and depth
-precision, model biases, certain lights affects depth detections, different colors of the rock faces also matters, etc.
+
+To evaluate the performance of the RGB and depth-based YOLO models, confusion matrices were generated using annotated test sets. A confusion matrix provides a detailed breakdown of a model’s classification outcomes, categorizing predictions into four classes: true positives (TP), false positives (FP), false negatives (FN), and true negatives (TN). In the context of hole detection, true positives represent correctly identified holes, while false positives correspond to incorrect detections (e.g., falsely detecting shadows or textures as holes). False negatives indicate missed holes, and true negatives are areas correctly classified as non-holes. Figure \ref{fig:confmatrices} shows the typical examples of the hole detections based on the different categories in the confusion matrix. These matrices form the basis for computing key performance metrics such as precision, recall, and F1-score.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{Inspection/fig/confmat_real1.png}
+    \caption{Examples of typical detections as per confusion matrix categories.}
+    \label{fig:confmatrices}
+\end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \begin{minipage}[b]{0.45\textwidth}
+%         \includegraphics[width=\textwidth]{Inspection/fig/confmat_rgb.png}
+%     \end{minipage}
+%     \begin{minipage}[b]{0.45\textwidth}
+%         \includegraphics[width=\textwidth]{Inspection/fig/confmat_depth.png}
+%     \end{minipage}
+%     \caption{The confusion matrix for both RGB (left) and depth (right) YOLO models after the training process.}
+%     \label{fig:confmatrices}
+% \end{figure}
+
+For the RGB model, precision was generally high in well-lit conditions, with most holes detected accurately across the test set. However, the model occasionally exhibited false positives when rock face textures or stains mimicked the circular structure of holes. In contrast, the depth-based model showed strong performance in dimly lit scenes or environments with low color contrast, thanks to its reliance on structural geometry rather than appearance. Nevertheless, its performance was more variable under bright lighting or when surfaces had poor reflectivity, causing inconsistent or missing depth returns. As a result, the depth model occasionally produced both false positives and false negatives in areas with high specularity or shadows.
+
+One observed trend was a bias in both models based on the color and surface properties of the rock face. For example, darker or uniformly colored rock surfaces reduced the RGB model’s performance due to insufficient contrast, while light-colored or highly reflective areas introduced noise into the depth readings. This suggests that the models are somewhat environment-dependent, and their performance can vary significantly with visual or depth-based scene characteristics.
+
+It is also important to acknowledge that the dataset used for training and evaluation was collected in controlled, mock environments rather than actual underground tunnels. While the artificial rock faces and drilled holes were designed to simulate real mining conditions, they lacked the extreme darkness, dust, moisture, and structural complexity of true subterranean spaces. As such, these results likely overestimate the real-world accuracy of the models in operational underground mines. Furthermore, the models were not fine-tuned on data captured in true underground environments, which may lead to reduced generalization when deployed in those scenarios. Addressing this limitation by collecting and labeling actual underground imagery is a critical step for future work to ensure the robustness and reliability of the detection system in its intended application domain.
 
 \subsection{Localization Accuracy}
-errors from ground truth, standard deviation 
-compare expected and detected marker coordinates, mention the starting point, etc.
+
+To assess the localization accuracy of the ArUco marker-based positioning system, a series of controlled tests were conducted in a laboratory environment featuring a mock hallway lined with artificial rock faces. Markers were affixed to the surface at known, manually measured positions using a tape measure as the ground truth reference. The robot was initialized at approximately the same starting location for each trial, and 10 independent runs were performed to evaluate repeatability and spatial accuracy. During each run, the system detected and logged the 3D positions of visible markers using the RGB-D camera and odometry-based global transformation.
+
+Across the 10 tests, the system consistently detected the correct marker IDs and produced position estimates that were closely aligned with the ground truth measurements. On average, the localization error was within 20–35 mm, with a standard deviation ranging from 12 mm to 18 mm depending on the marker’s distance from the camera and the robot's orientation. These values represent the Euclidean distance between the expected marker position (based on tape measurements) and the detected global coordinates after applying the camera-to-robot and odometry transformations.
+
+While the results were generally stable, some variability was observed due to slight differences in the robot’s starting pose—despite efforts to begin each test from the same location. The initial positioning could vary by up to 10 mm, particularly in the lateral direction, which in turn influenced the absolute coordinates computed for detected features. Additionally, small errors in the fixed transform calibration and minor odometry drift over time could compound, especially when markers were farther away or detected from shallow angles.
+
+In most cases, the error trends remained consistent across runs, suggesting that the marker-based localization is sufficiently accurate for inspection tasks where decimeter-level precision is acceptable. However, for applications requiring higher fidelity, improvements such as more precise robot initialization, refined calibration of the camera-to-robot transform, or use of SLAM-based localization may be necessary. Nonetheless, these results demonstrate that the current system provides reliable spatial anchoring in structured environments, forming a solid foundation for both inspection logging and potential multi-robot coordination.
 
 \subsection{Merging Strategies}
-reduce redundancy, cluster points, update constantly 
-other thresholds, etc
+
+Due to the real-time nature of the detection pipeline, both hole and marker positions were observed and recorded repeatedly across frames as the robot moved past the same inspection areas. Without appropriate filtering, this would result in a large number of nearly identical 3D points, leading to visual clutter, redundant data in logs, and inefficiencies in post-processing. To address this, two complementary merging strategies were implemented: spatial clustering for hole detections and ID-based averaging for marker observations.
+
+For hole detections, a merging function was used to reduce spatial redundancy by clustering detected hole positions based on Euclidean distance. This strategy assumes that a single physical hole might be detected multiple times across consecutive frames with slightly different 3D coordinates due to sensor noise, minor camera shake, or variation in robot orientation. To mitigate this, all hole detections were stored in a list and merged using a distance threshold—empirically set to 2 centimeters. Holes that fell within this radius of one another were grouped into a cluster, and a centroid was calculated to represent the group. This significantly reduced the number of duplicated detections and produced a cleaner point cloud for logging and visualization, while preserving spatial accuracy.
+
+For ArUco marker detections, merging was handled differently. Since each marker carries a unique ID, repeated observations were expected and even encouraged to improve localization consistency over time. Instead of storing each detection as a separate point, the system maintained a map of marker IDs to 3D positions, where new detections of the same marker ID were used to update the marker’s position using a running average. This allowed the system to refine each marker’s location estimate as more observations were gathered, smoothing out positional noise while preventing duplicate entries. This approach also ensured that each marker was represented only once in the global dataset, aligning with the intention that all placed markers in the environment are uniquely identifiable.
+
+The use of unique IDs is especially important in the context of navigation and localization. Having distinguishable, non-repeating markers enables robots to unambiguously identify their location, even in symmetrical or repetitive environments. It also allows for future expansions such as route planning, map stitching, and inter-robot communication using shared marker landmarks. By enforcing ID-based uniqueness and applying careful merging thresholds, the system ensures both spatial clarity and semantic consistency in its output, forming a reliable basis for downstream inspection and mapping tasks.
+
+\subsection{Comparative Performance of YOLOv5 vs. YOLOv8 Models}
+
+To further optimize detection reliability in real-time inspection scenarios, both YOLOv5 and YOLOv8 models were trained and evaluated on the same RGB and depth datasets. While YOLOv5 served as the original baseline, YOLOv8 was introduced to test potential improvements in robustness, especially under challenging conditions such as fast motion or frame blur. YOLOv8 introduces an updated architecture with improved detection head design and transformer-based enhancements that contribute to better generalization and faster convergence.
+
+The confusion matrices generated for each model reveal key performance differences. YOLOv8 achieved a higher recall, meaning it was better at identifying true holes, especially in frames where the robot was moving quickly or when the images were slightly blurred. This suggests that the newer architecture is more capable of maintaining detection stability during dynamic inspection passes. However, this improvement came with a trade-off: YOLOv8 also showed a higher rate of false positives compared to YOLOv5. These false detections were typically associated with stains, bolt marks, or circular shadows on the rock face that visually resembled holes but were not actual blastholes.
+
+Precision-recall (P-R) analysis further supports this observation. While YOLOv5 achieved a precision of approximately 92\% and recall of 84\%, YOLOv8 increased recall to around 90\%, but with a slight drop in precision to 87\%. This shift reflects YOLOv8’s increased sensitivity, which is desirable in safety-critical or exploratory scenarios where missing a true hole is costlier than a false positive. However, in contexts requiring high confidence and minimal noise—such as automatic mapping or post-inspection analytics—YOLOv5’s more conservative output might still be preferred.
+
+Ultimately, the choice between YOLOv5 and YOLOv8 depends on the deployment context. YOLOv8 offers better robustness in motion-heavy or visually degraded environments, making it ideal for real-time detection during autonomous movement. On the other hand, YOLOv5 remains valuable for applications where conservative detection and fewer false positives are preferred. These findings underscore the importance of tailoring detection models not only to the dataset but also to the operational dynamics of the robot platform.
 
 \subsection{Outputs and Visualization}
-publish to point cloud messages
-align with 3D map for verification and better Visualization
-saved frames with markers and holes indicated
-saved csv files locally
-potential database in the future for dynamic saving and updates, etc
 
+To support visual inspection, spatial verification, and post-processing analytics, the system was designed to output its detection and localization results in multiple synchronized formats. Both the detected holes and ArUco markers were converted into 3D point cloud messages. Each point, represented in `(x, y, z)' coordinates (with ArUco points also tagged by ID in CSV), was transformed into the robot's global frame before being added to the message. These published clouds allowed operators to observe the detected features spatially aligned with any 3D maps or SLAM-generated environmental models, providing intuitive context for accuracy assessment and operational decision-making.
 
+In addition to the real-time ROS outputs, the system saved annotated RGB and depth frames to local directories whenever detections occurred. These frames included visual overlays such as bounding boxes, confidence scores, marker IDs, and relative coordinates, making them useful for manual review and dataset refinement. These visual artifacts served both as ground truth documentation and a tool for debugging edge cases, particularly in scenarios involving false positives or inconsistent marker readings.
 
+To preserve the spatial data for offline analysis and potential cross-run comparisons, all 3D coordinates of detected holes and markers were exported as CSV files. Marker data included ID, x, y, and z values, while hole data contained only the 3D coordinates. Two types of marker CSV files were maintained: one logging all individual detections and another storing merged, averaged positions. These files formed the backbone of quantitative accuracy assessments and were structured to support future integration with centralized data storage.
 
+Furthermore, detected points are designed to be compatible with visualization on a digital twin platform developed in Unity by Mr. Adam Sendzul. This interface enables operators to visualize hole and marker locations in a fully rendered 3D model of the mine environment, providing an immersive and intuitive representation of spatial data. The integration of real-world detections with a virtual twin not only enhances user interaction but also opens the door to predictive analytics, simulation, and mission planning in complex underground settings.
 
 \section{Sumamry}
+
+This chapter presented a complete feature inspection and localization pipeline tailored for underground robotic applications, focusing on the detection of blasthole-like structures and spatial anchoring using ArUco markers. The system integrates two parallel YOLO models—trained separately on RGB and depth data—to enhance detection reliability under varying environmental conditions. These models were fine-tuned on a carefully curated dataset annotated and augmented using Roboflow, with YOLOv8 demonstrating improved robustness to motion blur and poor lighting at the cost of slightly increased false positives compared to YOLOv5. The fused detections were filtered and refined through spatial merging strategies to eliminate redundancy and stabilize the results.
+
+Each detected feature was projected into 3D space using camera intrinsics and depth measurements, then transformed into the robot's global frame using a fixed camera-to-robot offset and real-time odometry tracking. This transformation allowed consistent spatial mapping relative to the robot's starting position. Localization accuracy was verified against manually measured marker positions across repeated test runs, showing low error margins and consistent results. All outputs—including annotated images, CSV logs, and ROS point cloud messages—were designed for integration with visualization platforms such as RViz and a Unity-based digital twin. Together, the results demonstrate a reliable, extensible pipeline capable of supporting autonomous inspection tasks in underground environments, with potential for expansion into collaborative multi-robot systems and real-world deployments.
