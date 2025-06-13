@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.5.21)  10 JUN 2025 04:27
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.5.21)  13 JUN 2025 05:32
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1733,73 +1733,102 @@ Package pdftex.def Info: Inspection/fig/hole_rgbanddepth.jpg  used on input line
 <Inspection/fig/hole_overlap.png, id=1520, 616.55344pt x 315.42844pt>
 File: Inspection/fig/hole_overlap.png Graphic file (type png)
 <use Inspection/fig/hole_overlap.png>
-Package pdftex.def Info: Inspection/fig/hole_overlap.png  used on input line 45.
+Package pdftex.def Info: Inspection/fig/hole_overlap.png  used on input line 47.
 (pdftex.def)             Requested size: 386.96027pt x 197.97493pt.
 
 
-[81 <./Inspection/fig/hole_overlap.png>]
-<Inspection/fig/marker_example1.jpg, id=1529, 965.10562pt x 530.73282pt>
+[81]
+<Inspection/fig/marker_example1.jpg, id=1528, 965.10562pt x 530.73282pt>
 File: Inspection/fig/marker_example1.jpg Graphic file (type jpg)
 <use Inspection/fig/marker_example1.jpg>
-Package pdftex.def Info: Inspection/fig/marker_example1.jpg  used on input line 61.
+Package pdftex.def Info: Inspection/fig/marker_example1.jpg  used on input line 63.
 (pdftex.def)             Requested size: 364.19667pt x 200.27956pt.
 
 
-[82 <./Inspection/fig/marker_example1.jpg>]
-<Inspection/fig/robot_axis.png, id=1536, 357.58594pt x 319.94531pt>
+[82 <./Inspection/fig/hole_overlap.png>]
+<Inspection/fig/robot_axis.png, id=1535, 357.58594pt x 319.94531pt>
 File: Inspection/fig/robot_axis.png Graphic file (type png)
 <use Inspection/fig/robot_axis.png>
-Package pdftex.def Info: Inspection/fig/robot_axis.png  used on input line 75.
+Package pdftex.def Info: Inspection/fig/robot_axis.png  used on input line 77.
 (pdftex.def)             Requested size: 204.85846pt x 183.2934pt.
 File: Inspection/fig/robot_axis.png Graphic file (type png)
 <use Inspection/fig/robot_axis.png>
-Package pdftex.def Info: Inspection/fig/robot_axis.png  used on input line 78.
+Package pdftex.def Info: Inspection/fig/robot_axis.png  used on input line 80.
 (pdftex.def)             Requested size: 204.85846pt x 183.2934pt.
 
 
-[83 <./Inspection/fig/robot_axis.png>]
-<Inspection/fig/camera_frame.png, id=1545, 564.60938pt x 386.94562pt>
+[83 <./Inspection/fig/marker_example1.jpg>]
+<Inspection/fig/camera_frame.png, id=1544, 564.60938pt x 386.94562pt>
 File: Inspection/fig/camera_frame.png Graphic file (type png)
 <use Inspection/fig/camera_frame.png>
-Package pdftex.def Info: Inspection/fig/camera_frame.png  used on input line 102.
+Package pdftex.def Info: Inspection/fig/camera_frame.png  used on input line 104.
 (pdftex.def)             Requested size: 318.66948pt x 218.40031pt.
 
 
-[84 <./Inspection/fig/camera_frame.png>]
-<Inspection/fig/camera_tf.png, id=1555, 1003.49907pt x 398.99063pt>
+[84 <./Inspection/fig/robot_axis.png>]
+<Inspection/fig/camera_tf.png, id=1553, 1003.49907pt x 398.99063pt>
 File: Inspection/fig/camera_tf.png Graphic file (type png)
 <use Inspection/fig/camera_tf.png>
-Package pdftex.def Info: Inspection/fig/camera_tf.png  used on input line 113.
+Package pdftex.def Info: Inspection/fig/camera_tf.png  used on input line 115.
 (pdftex.def)             Requested size: 432.48051pt x 171.95834pt.
 
 
-[85 <./Inspection/fig/camera_tf.png>]
-<Inspection/fig/confmat_real1.png, id=1562, 591.71063pt x 341.02406pt>
+[85 <./Inspection/fig/camera_frame.png>]
+
+[86 <./Inspection/fig/camera_tf.png>]
+<Inspection/fig/confmat_real1.png, id=1566, 591.71063pt x 341.02406pt>
 File: Inspection/fig/confmat_real1.png Graphic file (type png)
 <use Inspection/fig/confmat_real1.png>
-Package pdftex.def Info: Inspection/fig/confmat_real1.png  used on input line 139.
+Package pdftex.def Info: Inspection/fig/confmat_real1.png  used on input line 141.
 (pdftex.def)             Requested size: 364.19667pt x 209.90286pt.
 
 
-[86 <./Inspection/fig/confmat_real1.png>]
+[87 <./Inspection/fig/confmat_real1.png>]
+<Inspection/fig/hole_marker_fr1.png, id=1575, 1284.8pt x 722.7pt>
+File: Inspection/fig/hole_marker_fr1.png Graphic file (type png)
+<use Inspection/fig/hole_marker_fr1.png>
+Package pdftex.def Info: Inspection/fig/hole_marker_fr1.png  used on input line 170.
+(pdftex.def)             Requested size: 364.19667pt x 204.85785pt.
 
-[87]
 
-[88]
+[88 <./Inspection/fig/hole_marker_fr1.png (PNG copy)>]
 
-[89]) (Integration/integration.tex
+[89]
+<Inspection/fig/PR_rgb_v5.png, id=1586, 379.4175pt x 372.64218pt>
+File: Inspection/fig/PR_rgb_v5.png Graphic file (type png)
+<use Inspection/fig/PR_rgb_v5.png>
+Package pdftex.def Info: Inspection/fig/PR_rgb_v5.png  used on input line 202.
+(pdftex.def)             Requested size: 218.51521pt x 214.61443pt.
+<Inspection/fig/PR_rgb_v8.png, id=1587, 377.15906pt x 368.87813pt>
+File: Inspection/fig/PR_rgb_v8.png Graphic file (type png)
+<use Inspection/fig/PR_rgb_v8.png>
+Package pdftex.def Info: Inspection/fig/PR_rgb_v8.png  used on input line 205.
+(pdftex.def)             Requested size: 218.51521pt x 213.71304pt.
+
 
 [90]
+
+[91 <./Inspection/fig/PR_rgb_v5.png> <./Inspection/fig/PR_rgb_v8.png>]
+<Inspection/fig/csv_marker1.jpg, id=1600, 735.49782pt x 271.0125pt>
+File: Inspection/fig/csv_marker1.jpg Graphic file (type jpg)
+<use Inspection/fig/csv_marker1.jpg>
+Package pdftex.def Info: Inspection/fig/csv_marker1.jpg  used on input line 223.
+(pdftex.def)             Requested size: 364.19667pt x 134.19914pt.
+) (Integration/integration.tex
+
+[92 <./Inspection/fig/csv_marker1.jpg>]
+
+[93]
 Chapter 7.
 ) (conclusion/conclusion.tex
 
-[91
+[94
 
 ]
 Chapter 8.
 ) (stellenbosch_ee_report.bbl
 
-[92
+[95
 
 ]
 Underfull \hbox (badness 1533) in paragraph at lines 76--80
@@ -1818,7 +1847,7 @@ Overfull \hbox (15.82207pt too wide) in paragraph at lines 76--80
 
 
 
-[93
+[96
 
 ]
 Underfull \hbox (badness 2368) in paragraph at lines 153--158
@@ -1832,12 +1861,6 @@ Underfull \hbox (badness 1048) in paragraph at lines 153--158
 
 
 
-[94]
-
-[95]
-
-[96]
-
 [97]
 
 [98]
@@ -1846,13 +1869,19 @@ Underfull \hbox (badness 1048) in paragraph at lines 153--158
 
 [100]
 
-[101]) (appendices/appendices.tex
+[101]
 
 [102]
+
+[103]
+
+[104]) (appendices/appendices.tex
+
+[105]
 Appendix A.
 
 
-[103
+[106
 
 ]
 Appendix B.
@@ -1863,7 +1892,7 @@ See the caption package documentation for explanation.
 
 
 
-[104
+[107
 
 ] (stellenbosch_ee_report.aux)
  ***********
@@ -1871,20 +1900,20 @@ LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-04-14>
  ***********
 Package rerunfilecheck Info: File `stellenbosch_ee_report.out' has not changed.
-(rerunfilecheck)             Checksum: D8D10E6D6FDCA5AAFBEC94B6286144EB;12267.
+(rerunfilecheck)             Checksum: 6D9E1988CAD73ECD09E7FE3ABECDB8F3;12267.
  ) 
 Here is how much of TeX's memory you used:
- 36561 strings out of 469941
- 760229 string characters out of 5469430
- 1083506 words of memory out of 5000000
- 61964 multiletter control sequences out of 15000+600000
- 763006 words of font info for 326 fonts, out of 8000000 for 9000
+ 36619 strings out of 469941
+ 761876 string characters out of 5469430
+ 1085079 words of memory out of 5000000
+ 61995 multiletter control sequences out of 15000+600000
+ 765346 words of font info for 340 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  116i,15n,121p,1435b,1246s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/huerta/caladea/Caladea-Bold.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/huerta/caladea/Caladea-Italic.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/huerta/caladea/Caladea-Regular.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/google/carlito/Crlt-Bold.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi12.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb>
-Output written on stellenbosch_ee_report.pdf (114 pages, 20095266 bytes).
+Output written on stellenbosch_ee_report.pdf (117 pages, 21646706 bytes).
 PDF statistics:
- 1876 PDF objects out of 2073 (max. 8388607)
- 388 named destinations out of 1000 (max. 500000)
- 68210 words of extra memory for PDF output out of 74296 (max. 10000000)
+ 1902 PDF objects out of 2073 (max. 8388607)
+ 394 named destinations out of 1000 (max. 500000)
+ 68230 words of extra memory for PDF output out of 74296 (max. 10000000)
 

@@ -79,17 +79,17 @@
 \contentsline {subsection}{\numberline {6.1.2}Overlapping Detection Fusion}{81}{subsection.6.1.2}%
 \contentsline {section}{\numberline {6.2}ArUco Marker Detection}{82}{section.6.2}%
 \contentsline {section}{\numberline {6.3}Coordinates Transformation}{83}{section.6.3}%
-\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{83}{subsection.6.3.1}%
-\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{85}{subsection.6.3.2}%
-\contentsline {section}{\numberline {6.4}Testing and Results}{85}{section.6.4}%
-\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{85}{subsection.6.4.1}%
-\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{87}{subsection.6.4.2}%
-\contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{88}{subsection.6.4.3}%
-\contentsline {subsection}{\numberline {6.4.4}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{88}{subsection.6.4.4}%
-\contentsline {subsection}{\numberline {6.4.5}Outputs and Visualization}{89}{subsection.6.4.5}%
-\contentsline {section}{\numberline {6.5}Sumamry}{90}{section.6.5}%
-\contentsline {chapter}{\numberline {7}Discussion}{91}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Conclusion}{92}{chapter.8}%
-\contentsline {chapter}{Bibliography}{93}{chapter*.91}%
-\contentsline {chapter}{\numberline {A}Project Planning Schedule}{103}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Outcomes Compliance}{104}{appendix.B}%
+\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{84}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{86}{subsection.6.3.2}%
+\contentsline {section}{\numberline {6.4}Testing and Results}{86}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{86}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{88}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{89}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{90}{subsection.6.4.4}%
+\contentsline {subsection}{\numberline {6.4.5}Outputs and Visualization}{91}{subsection.6.4.5}%
+\contentsline {section}{\numberline {6.5}Sumamry}{92}{section.6.5}%
+\contentsline {chapter}{\numberline {7}Discussion}{94}{chapter.7}%
+\contentsline {chapter}{\numberline {8}Conclusion}{95}{chapter.8}%
+\contentsline {chapter}{Bibliography}{96}{chapter*.94}%
+\contentsline {chapter}{\numberline {A}Project Planning Schedule}{106}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Outcomes Compliance}{107}{appendix.B}%
