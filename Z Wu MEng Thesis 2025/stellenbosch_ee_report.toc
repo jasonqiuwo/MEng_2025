@@ -41,7 +41,7 @@
 \contentsline {section}{\numberline {3.3}Simulation Environment}{42}{section.3.3}%
 \contentsline {section}{\numberline {3.4}Experimental Setup}{44}{section.3.4}%
 \contentsline {section}{\numberline {3.5}Summary}{46}{section.3.5}%
-\contentsline {chapter}{\numberline {4}Rotating 2D LiDAR}{47}{chapter.4}%
+\contentsline {chapter}{\numberline {4}Development of a 3D LiDAR: Rotating 2D LiDAR}{47}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Design Motivation}{47}{section.4.1}%
 \contentsline {section}{\numberline {4.2}Simulation}{48}{section.4.2}%
 \contentsline {subsection}{\numberline {4.2.1}Kinematic Model}{48}{subsection.4.2.1}%
@@ -84,12 +84,12 @@
 \contentsline {section}{\numberline {6.4}Testing and Results}{85}{section.6.4}%
 \contentsline {subsection}{\numberline {6.4.1}Detection Performance}{86}{subsection.6.4.1}%
 \contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{87}{subsection.6.4.2}%
-\contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{89}{subsection.6.4.3}%
-\contentsline {subsection}{\numberline {6.4.4}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{90}{subsection.6.4.4}%
-\contentsline {subsection}{\numberline {6.4.5}Outputs and Visualization}{91}{subsection.6.4.5}%
+\contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{90}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{91}{subsection.6.4.4}%
+\contentsline {subsection}{\numberline {6.4.5}Outputs and Visualization}{92}{subsection.6.4.5}%
 \contentsline {section}{\numberline {6.5}Sumamry}{93}{section.6.5}%
-\contentsline {chapter}{\numberline {7}Discussion}{94}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Conclusion}{95}{chapter.8}%
-\contentsline {chapter}{Bibliography}{96}{chapter*.96}%
-\contentsline {chapter}{\numberline {A}Project Planning Schedule}{106}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Outcomes Compliance}{107}{appendix.B}%
+\contentsline {chapter}{\numberline {7}Discussion}{95}{chapter.7}%
+\contentsline {chapter}{\numberline {8}Conclusion}{96}{chapter.8}%
+\contentsline {chapter}{Bibliography}{97}{chapter*.97}%
+\contentsline {chapter}{\numberline {A}Project Planning Schedule}{107}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Outcomes Compliance}{108}{appendix.B}%

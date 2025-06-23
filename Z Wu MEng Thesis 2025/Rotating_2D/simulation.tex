@@ -1,11 +1,11 @@
 \graphicspath{{Rotating_2D/fig/}}
 
-\chapter{Rotating 2D LiDAR}
+\chapter{Development of a 3D LiDAR: Rotating 2D LiDAR}
 \label{chap:rot2dsimandmore}
 
-In autonomous robotics, especially in underground or confined environments, effective mapping and close-range obstacle detection are critical. While commercial 3D LiDAR systems offer high-resolution, long-range capabilities, they are often over-engineered and overpriced for applications focused on short-range navigation in cluttered or narrow spaces \cite{Zhang20243DLS}. This section introduces the development of a rotating 2D LiDAR system specifically designed to generate 3D point clouds for mobile robots operating in such environments.
+In autonomous robotics, especially in underground or confined environments, effective mapping and close-range obstacle detection are critical. While commercial 3D LiDAR systems offer high-resolution and long-range capabilities, they are often over-engineered and overpriced for applications focused on short-range navigation in cluttered or narrow spaces \cite{Zhang20243DLS}, with very narrow vertical FoV. This section introduces the development of a rotating 2D LiDAR system specifically designed to generate 3D point clouds for mobile robots operating in such environments.
 
-This chapter presents the development of the system that uses a standard 2D LiDAR sensor mounted on a motorized platform that rotates the sensor around the vertical axis while it scans at a fixed inclination. This setup enables the collection of the slices of the surrounding environment, which are stitched together over time to form a full 3D representation. The design is cost-effective, scalable, and tailored for high-density point cloud generation in close-range scenarios. The following sections detail the rationale behind its development, simulation studies, the design process, and real-world testing for validation. The work in this section has been submitted for publication at ***. 
+This chapter presents the development of the system that uses a standard 2D LiDAR sensor mounted on a motorized platform that rotates the sensor around the vertical axis while it scans at an adjustable inclination. This setup enables the collection of the slices of the surrounding environment, which are stitched together over time to form a full 3D representation. The design is cost-effective, scalable, and tailored for high-density point cloud generation in close-range scenarios. The following sections detail the rationale behind its development, simulation studies, the design process, and real-world testing for validation. The work in this section has been submitted for publication at ***. 
 
 \section{Design Motivation}
 
@@ -13,29 +13,20 @@ One of the key advantages of this rotating 2D LiDAR system is its affordability 
 
 In contrast, the rotating 2D LiDAR system described here is purpose-built to provide high-resolution, dense point clouds specifically within the 0–5 meter range. It achieves this by mechanically controlling the vertical scanning arc through inclination and rotation. This allows for significantly improved vertical resolution in the region where obstacle detection is most critical. Unlike rigid, commercial systems, this platform uses customizable components that can be upgraded depending on the required specification, such as the scan rate or range. The modularity also allows for easy adaptation of the system without hardware redesigns.
 
-Another key benefit is cost. High-end 3D LiDARs are often impractical for small-scale or academic projects. The rotating 2D solution leverages more affordable components to achieve 3D capabilities at a fraction of the price, while still delivering performance suitable for real-world autonomous navigation. Because the system is built in-house, it allows deeper integration with software and control systems like ROS2 and other custom filters. This flexibility not only reduces cost but ensures long-term scalability and adaptability.
+Another key benefit is cost. High-end 3D LiDARs are often impractical for small-scale or academic projects. The rotating 2D solution leverages more affordable components to achieve 3D capabilities at a fraction of the price, while still delivering performance suitable for real-world autonomous navigation. Since the system is built in-house, it allows deeper integration with software and control systems like ROS2 and other custom filters. This flexibility not only reduces cost but ensures long-term scalability and adaptability.
 
 \section{Simulation}
 
-The primary objective of the simulation phase was to evaluate how different physical parameters, including the LiDAR’s inclination angle, rotational speed, and platform motion, which affect the quality and structure of the resulting 3D point clouds. By systematically varying these parameters in a controlled virtual environment, we aimed to identify the optimal configuration for high-resolution, close-range mapping, particularly in confined or underground environments such as tunnels or stope faces.
+The primary objective of the simulation phase was to evaluate how different physical parameters, such as the LiDAR’s inclination angle, rotational speed, and platform motion, which affects the quality and structure of the resulting 3D point clouds. By systematically varying these parameters in a controlled virtual environment, the study aimed to identify the optimal configuration for high-resolution, close-range mapping, particularly in confined or underground environments such as tunnels or stope faces.
 
-This simulation also served as a validation step for the physical design. Through modeling with a simulated 2D LiDAR in MATLAB, we could visualize how the LiDAR's inclination angle and scanning dynamics influence coverage and density before committing to hardware implementation. The resulting insights directly informed design choices such as the mounting angle, acceptable speed limits, and system calibration strategies.
+The simulation also served as a validation step for the physical design, particularly the system's ability to operate with a variable inclination angle. By modeling a simulated 2D LiDAR in MATLAB, it was possible to visualize how different scanning angles and dynamic motion influence coverage and point cloud density before committing to the hardware implementation. These insights directly guided design choices, including the incorporation of an adjustable mounting angle, as well as the determination of acceptable speed limits and calibration strategies.
 
 \subsection{Kinematic Model}
 \label{kinematics}
 
 A mathematical model was developed to translate the 2D LiDAR scanned points from their local reference frame into the system's reference frame, which is in 3D. To accurately reconstruct 3D point clouds from a rotating 2D LiDAR, each scan point must be transformed from the LiDAR’s local coordinate frame to the global frame of the robot. The transformation involves a sequence of rotations and translations that account for the LiDAR’s mounting orientation, its rotation about the platform, and any motion of the robot itself. Figure \ref{fig:transformation} illustrates both the side and top views of the system, showing how each frame relates to the others.
 
-The pivoting transformation accounts for the vertical angle at which the LiDAR scans, converting the 2D scan into a 3D point cloud. The rotation transformation simulates the continuous rotation of the LiDAR around the $x$-axis, while the translational transformation models the linear movement of the platform along the $x$-axis or $y$-axis. To calculate the local coordinates of the scanned points (\(x_3, y_3, z_3\)) in the LiDAR's frame, trigonometry was used. Each 2D LiDAR scan provides polar measurements, consisting of a distance \(d_3\) and an angle \(\theta\). These are converted into Cartesian coordinates in the LiDAR’s frame as shown in Eq. \ref{eq:localcoords}. 
-
-\begin{figure}[H]
-    \centering
-    \begin{minipage}[b]{0.95\textwidth}
-        \includegraphics[width=\textwidth]{Rotating_2D/fig/lidarconfig.png}
-    \end{minipage}
-    \caption{Schematic diagram and notations of the transformation process for the coordinates in the rotating 2D LiDAR system \textbf{(this image is to be updated)}.}
-    \label{fig:transformation}
-\end{figure}
+The pivoting transformation accounts for the vertical angle at which the LiDAR scans, converting the 2D scan into a 3D point cloud. The rotation transformation simulates the continuous rotation of the LiDAR around the $x$-axis, while the translational transformation models the linear movement of the platform along the $x$-axis or $y$-axis. To calculate the local coordinates of the scanned points (\(x_3, y_3, z_3\)) in the LiDAR's frame, trigonometry was used. Each 2D LiDAR scan provides polar measurements, consisting of a distance \(d_3\) and an angle \(\theta\). These are converted into Cartesian coordinates in the LiDAR’s frame as shown in Eq. \ref{eq:localcoords}.
 
 \begin{equation}
     \begin{split}
@@ -45,6 +36,16 @@ The pivoting transformation accounts for the vertical angle at which the LiDAR s
     \end{split}
     \label{eq:localcoords}
 \end{equation} 
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[b]{0.9\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/lidarconfig1.png}
+    \end{minipage}
+    \caption{Schematic diagram and notations of the transformation process for the coordinates in the rotating 2D LiDAR system.}
+    \label{fig:transformation}
+\end{figure}
+
 
 The incline angle \(\phi\) represents the tilt of the LiDAR about the $y$-axis. This tilting shifts the scanned points into 3D space. After applying this tilted transformation, the new coordinates (\(x_2, y_2, z_2\)) are shown in Eq. \ref{eq:newcoords}.
 
@@ -95,14 +96,14 @@ If the robot is in motion, a further translation is applied based on its velocit
 
 To simulate the 3D point cloud generation from a rotating 2D LiDAR, the design leveraged the specifications of the SICK TIM 571, a commercially available 2D LiDAR scanner. Although the TIM 571 has a standard range of 8 to 25 meters, depending on ambient lighting conditions, a reduced range of 5 meters was used for simulation purposes. This choice reflects more realistic performance expectations in dark, underground environments where lighting is limited.
 
-The LiDAR has a field of view (FoV) of 270 degrees, scanning across a wide horizontal arc. It operates at a scanning frequency of 15 Hz, meaning it captures 15 full scans per second. With an angular resolution of 0.33 degrees, the sensor provides fine angular granularity within each scan, which is important for generating dense point clouds. The simulation is designed to be in a fully enclosed room that has the dimensions of 5 meters in length, 4 meters in width, and 3 meters in height. The simulation has been split into static simulation, where the LiDAR is placed on the center of the room floor, and dynamic simulation, where the LiDAR is placed on an imaginary platform, and the platform is moving forward at a certain speed. For the baseline simulation:
+The LiDAR has a scanning frequency of 15 Hz, meaning it captures 15 full scans per second. With an angular resolution of 0.33 degrees, the sensor provides fine angular granularity within each scan, which is important for generating dense point clouds. The simulation was designed to be in a fully enclosed room that has the dimensions of 5 meters in length, 4 meters in width, and 3 meters in height. The simulation was split into static simulation, where the LiDAR was placed on the center of the room floor, and dynamic simulation, where the LiDAR was placed on an imaginary platform, and the platform was moving forward at a certain speed. For the baseline simulation:
 
 \begin{itemize}
-    \item \textbf{Simulating Duration}: 1 second (static), 5 seconds (moving).
-    \item \textbf{Movement Speed}: 0 m/s (static), 1 m/s (moving).
+    \item \textbf{Simulating Duration}: 1 second (static), 5 seconds (moving forward).
+    \item \textbf{Movement Speed}: 0 m/s (static), 1 m/s (moving forward).
     \item \textbf{Central Offset}: 0 (The LiDAR is first assumed to be perfectly aligned with the central $z$-axis, though this parameter can be adjusted.)
-    \item \textbf{Pivot Angle}: Variable (This is the angle between the LiDAR’s scanning plane and the horizontal plane, used to simulate different inclinations.)
-    \item \textbf{Rotation Speed}: Variable (The speed at which the LiDAR rotates around the vertical $z$-axis to build up 3D data from 2D slices.)
+    \item \textbf{Pivot Angle}: Variable, from 0 to 90 degrees (This is the angle between the LiDAR’s scanning plane and the horizontal plane, used to simulate different inclinations.)
+    \item \textbf{Rotation Speed}: Variable, from 0 to 500 RPM (The speed at which the LiDAR rotates around the vertical $z$-axis to build up 3D data from 2D slices.)
 \end{itemize}
 
 These parameters formed the foundation of the simulation environment and were varied in a systematic way across different scenarios. The results allowed us to evaluate how each parameter influenced the trade-off between scan density, field coverage, and structural accuracy, guiding the optimal setup for real-world testing.

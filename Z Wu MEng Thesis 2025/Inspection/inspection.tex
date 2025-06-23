@@ -151,14 +151,46 @@ It is also important to acknowledge that the dataset used for training and evalu
 
 \subsection{Localization Accuracy}
 
-To assess the localization accuracy of the positioning system, a series of controlled tests were conducted in the same hallway containing man-made rock faces. Both manually drilled holes and ArUco markers were affixed to the surface at precisely measured positions using a tape measure to serve as ground truth references. The robot was initialized at approximately the same starting location for each of the 20 independent runs, allowing for evaluation of both accuracy and repeatability. These test results are detailed in \textbf{Appendix XX}. During each run, the system was intended to simultaneously detect and record the 3D positions of all visible holes and markers using the RGB-D camera, with global coordinates computed using camera-to-robot and odometry-based transformations. It is important to note that the robot's Z-axis origin is located at its center, which is XXX meters above the ground. As such, all ground truth Z-values were adjusted by subtracting this offset to ensure consistency when comparing measured and reference positions. An example frame captured during one of the tests is shown in Figure \ref{fig:holemarker_eg1}.
+To assess the localization accuracy of the positioning system, a series of controlled tests were conducted in the same hallway containing man-made rock faces. There are 5 rock faces made, and they have been arranged and placed against the wall next to each other, from start to the end as shown in Figure \ref{fig:fakerocksnumbered}. Both manually drilled holes and ArUco markers were affixed to the surface at precisely measured positions using a tape measure to serve as ground truth references. The robot was initialized at approximately the same starting location for each of the 20 independent runs, allowing for evaluation of both accuracy and repeatability. These test results are detailed in \textbf{Appendix XX}. 
 
-Throughout the 20 tests, the system consistently detected both hole centers and correct marker IDs, producing global position estimates that closely matched the measured ground truths. While results were generally stable, some variability was observed due to slight differences in the robot’s initial pose, despite efforts to start from the same location in each trial. This positioning variation, typically within 10 mm laterally, influenced the computed global positions of detected features. In addition, small errors in the static transform calibration and minor odometry drift over time may have contributed to accumulated discrepancies, particularly when features were farther away or observed from oblique angles.
+During each run, the system was intended to simultaneously detect and record the 3D positions of all visible holes and markers using the RGB-D camera, with global coordinates computed using camera-to-robot and odometry-based transformations. It is important to note that the robot's Z-axis origin is located at its center, which is XXX meters above the ground. As such, all ground truth Z-values were adjusted by subtracting this offset to ensure consistency when comparing measured and reference positions. An example frame captured during one of the tests is shown in Figure \ref{fig:holemarker_eg1}.
+
+Throughout the 20 tests, the system consistently detected both hole centers and correct marker IDs, producing global position estimates that closely matched the measured ground truths. While results were generally stable, some variability was observed due to slight differences in the robot’s initial pose, despite efforts to start from the same location in each trial. This positioning variation, typically within 10 mm laterally, influenced the computed global positions of detected features. In addition, small errors in the static transforms and odometry drift over time may have also contributed to accumulated discrepancies.
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[b]{0.48\textwidth}
+        \includegraphics[width=\linewidth]{Inspection/fig/panel1.png}
+    \end{minipage}
+    \begin{minipage}[b]{0.48\textwidth}
+        \includegraphics[width=\linewidth]{Inspection/fig/panel2.png}
+    \end{minipage}
+
+    \vspace{0.5em}
+
+    \begin{minipage}[b]{0.48\textwidth}
+        \includegraphics[width=\linewidth]{Inspection/fig/panel3.png}
+    \end{minipage}
+    \begin{minipage}[b]{0.48\textwidth}
+        \includegraphics[width=\linewidth]{Inspection/fig/panel4.png}
+    \end{minipage}
+
+    \vspace{0.5em}
+
+    \begin{minipage}[b]{0.52\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{Inspection/fig/panel5.png}
+    \end{minipage}
+    \hfill
+
+    \caption{Five rock faces with numbered holes and ArUco markers.}
+    \label{fig:fakerocksnumbered}
+\end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\linewidth]{Inspection/fig/hole_marker_fr1.png}
-    \caption{Examples of both holes and markers detections from one of the tests, the coordinates (x,y,z) are the horizontal (x) and vertical (y) differences (in meters) away from the center of the camera frame, and the distance (z, in meters) of these detections away from the camera itself.}
+    \caption{Examples of hole and marker detections from one of the tests. Hole coordinates (x,y,z) represent horizontal and vertical offsets from the camera center, and depth from the camera. Marker coordinates use (x,z) for offsets, with y indicating distance to the rock face.}
     \label{fig:holemarker_eg1}
 \end{figure}
 
@@ -179,7 +211,6 @@ The averaged results across all 20 runs were compared to the measured ground tru
         17 &           &          &         &            &      &  \\ \hline
         20 &           &          &         &            &      &  \\ \hline
         30 &           &          &         &            &      &  \\ \hline
-        23 &           &          &         &            &      &  \\ \hline
         18 &           &          &         &            &      &  \\ \hline
         27 &           &          &         &            &      &  \\ \hline 
     \end{tabular}
@@ -188,30 +219,30 @@ The averaged results across all 20 runs were compared to the measured ground tru
 
 Similarly, the  average of the hole detection results are summarized in Table \ref{table:hole_results1}. The average localization error for holes was slightly higher, typically ranging between 15–25 mm, with standard deviations from 3 mm to 12 mm across the 20 runs. These values also represent Euclidean distances after transforming the detected hole centers into the global frame. The increased error and variability in hole localization are likely due to depth sensor noise around rough or concave surfaces, as well as weaker visual contrast compared to the high-visibility ArUco markers.
 
+In most cases, the error trends remained consistent across runs, suggesting that the marker-based localization is sufficiently accurate for inspection tasks where millimeter precision is acceptable. However, for applications requiring higher fidelity, improvements such as more precise robot initialization, refined calibration of the camera-to-robot transform, or use of SLAM and localization may be necessary. Nonetheless, these results demonstrate that the current system provides reliable spatial anchoring in structured environments, forming a solid foundation for both inspection logging and potential multi-robot coordination.
+
 \begin{table}[H]
     \centering
-    \caption{Comparison between detected hole positions and their ground truths, \textbf{Panel} - Panel Number, \textbf{No.} - Hole Numbers, \textbf{DH} - \textbf{D}etected \textbf{H}oles, \textbf{AH} - \textbf{A}ctual \textbf{H}oles.}
-    \begin{tabular}{|c|c|c|c|c|c|c|c|} \hline
-        \textbf{Panel} & \textbf{No.} & \textbf{DH X} & \textbf{DH Y} & \textbf{DH Z} & \textbf{AH X} & \textbf{AH Y} & \textbf{AH Z} \\ \hline
-        1 & 1   &           &          &         &            &      &  \\ \hline
-        1 & 2   &           &          &         &            &      &  \\ \hline
-        1 & 3   &           &          &         &            &      &  \\ \hline
-        2 & 4   &           &          &         &            &      &  \\ \hline
-        2 & 5   &           &          &         &            &      &  \\ \hline
-        2 & 6   &           &          &         &            &      &  \\ \hline
-        3 & 7   &           &          &         &            &      &  \\ \hline
-        3 & 8   &           &          &         &            &      &  \\ \hline
-        3 & 9   &           &          &         &            &      &  \\ \hline
-        4 & 10  &           &          &         &            &      &  \\ \hline
-        4 & 11  &           &          &         &            &      &  \\ \hline 
-        5 & 12  &           &          &         &            &      &  \\ \hline 
-        5 & 13  &           &          &         &            &      &  \\ \hline 
+    \caption{Comparison between detected hole positions and their ground truths, \textbf{PXHY} - \textbf{P}anel \textbf{X} \textbf{H}ole \textbf{Y}, \textbf{DH} - \textbf{D}etected \textbf{H}oles, \textbf{AH} - \textbf{A}ctual \textbf{H}oles.}
+    \begin{tabular}{|c|c|c|c|c|c|c|} \hline
+        \textbf{PXHY} & \textbf{DH X} & \textbf{DH Y} & \textbf{DH Z} & \textbf{AH X} & \textbf{AH Y} & \textbf{AH Z} \\ \hline
+        P1H1   &           &          &         &            &      &  \\ \hline
+        P1H2   &           &          &         &            &      &  \\ \hline
+        P1H3   &           &          &         &            &      &  \\ \hline
+        P2H4   &           &          &         &            &      &  \\ \hline
+        P2H5   &           &          &         &            &      &  \\ \hline
+        P2H6   &           &          &         &            &      &  \\ \hline
+        P3H7   &           &          &         &            &      &  \\ \hline
+        P3H8   &           &          &         &            &      &  \\ \hline
+        P3H9   &           &          &         &            &      &  \\ \hline
+        P4H10  &           &          &         &            &      &  \\ \hline
+        P4H11  &           &          &         &            &      &  \\ \hline 
+        P4H12  &           &          &         &            &      &  \\ \hline 
+        P5H13  &           &          &         &            &      &  \\ \hline 
+        P5H14  &           &          &         &            &      &  \\ \hline 
     \end{tabular}
     \label{table:hole_results1}
 \end{table}
-
-
-In most cases, the error trends remained consistent across runs, suggesting that the marker-based localization is sufficiently accurate for inspection tasks where millimeter precision is acceptable. However, for applications requiring higher fidelity, improvements such as more precise robot initialization, refined calibration of the camera-to-robot transform, or use of SLAM and localization may be necessary. Nonetheless, these results demonstrate that the current system provides reliable spatial anchoring in structured environments, forming a solid foundation for both inspection logging and potential multi-robot coordination.
 
 \subsection{Merging Strategies}
 
