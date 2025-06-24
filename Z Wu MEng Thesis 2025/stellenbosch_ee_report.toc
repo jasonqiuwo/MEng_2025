@@ -2,9 +2,9 @@
 \contentsline {chapter}{Declaration}{i}{chapter*.1}%
 \contentsline {chapter}{Abstract}{ii}{chapter*.2}%
 \babel@toc {afrikaans}{}\relax 
-\contentsline {chapter}{Opsomming}{iii}{chapter*.3}%
+\contentsline {chapter}{Opsomming}{iv}{chapter*.3}%
 \babel@toc {english}{}\relax 
-\contentsline {chapter}{Nomenclature}{viii}{chapter*.6}%
+\contentsline {chapter}{Nomenclature}{ix}{chapter*.6}%
 \contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Background and Motivation}{2}{section.1.1}%
 \contentsline {section}{\numberline {1.2}Aims and Objectives}{2}{section.1.2}%
@@ -87,7 +87,7 @@
 \contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{91}{subsection.6.4.3}%
 \contentsline {subsection}{\numberline {6.4.4}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{92}{subsection.6.4.4}%
 \contentsline {subsection}{\numberline {6.4.5}Outputs and Visualization}{93}{subsection.6.4.5}%
-\contentsline {section}{\numberline {6.5}Sumamry}{94}{section.6.5}%
+\contentsline {section}{\numberline {6.5}Summary}{94}{section.6.5}%
 \contentsline {chapter}{\numberline {7}Discussion}{96}{chapter.7}%
 \contentsline {chapter}{\numberline {8}Conclusion}{97}{chapter.8}%
 \contentsline {chapter}{Bibliography}{98}{chapter*.98}%

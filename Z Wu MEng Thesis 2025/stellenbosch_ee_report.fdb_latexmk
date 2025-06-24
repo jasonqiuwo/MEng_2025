@@ -1,12 +1,12 @@
 # Fdb version 3
-["bibtex stellenbosch_ee_report"] 1750758945 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1750758951
+["bibtex stellenbosch_ee_report"] 1750770125 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1750772418
   "./IEEEtran.bst" 1747816166 57748 7c8250ecf02814ce6ddc0cdbb63df1dd ""
   "mybib.bib" 1750659811 44340 91876a8e07154c5cc707120a2eac2b8c ""
-  "stellenbosch_ee_report.aux" 1750758951 54347 ab6ee2732794882bd52dd33d3515256d "pdflatex"
+  "stellenbosch_ee_report.aux" 1750772417 54344 49a3909fb5e0136b177964543ff0516f "pdflatex"
   (generated)
   "stellenbosch_ee_report.bbl"
   "stellenbosch_ee_report.blg"
-["pdflatex"] 1750758945 "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1750758951
+["pdflatex"] 1750772411 "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1750772418
   "/etc/texmf/web2c/texmf.cnf" 1722846339 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" 1747816166 4586 38a35695a33b3f1f3788dabd8bf150bf ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/caladea/cld_cb3g7n.enc" 1408564761 3303 fd48c49ada53e2716120e30f37b0a143 ""
@@ -266,7 +266,7 @@
   "Inspection/fig/roboflow_1.png" 1750662151 666447 510b11c0b7ec12d8fa52922764d2a382 ""
   "Inspection/fig/robot_axis.png" 1750659811 20495 cf98373a844fa2a2c2b52d50d9d11388 ""
   "Inspection/fig/robot_axis_rviz.jpeg" 1750666108 70392 4b4ca027d2e4e03b08afe154f9fa913a ""
-  "Inspection/inspection.tex" 1750686747 39687 3ab8ae5031234d5934732ae592dced56 ""
+  "Inspection/inspection.tex" 1750768186 39687 333d286acf3ba2703c84a51a62476dda ""
   "Integration/integration.tex" 1747816166 109 5e795e44845bd46b668fe16a5e966dd3 ""
   "Literature/fig/2dvs3d.png" 1747816166 365761 366d46efce536eefa530710b57c2298d ""
   "Literature/fig/BMMC-Ed-Mining-main-option-4.png" 1747816166 585835 40b1d2a37b0887580cbbe86514831d2c ""
@@ -340,10 +340,10 @@
   "Rotating_2D/fig/matlab1.jpg" 1750659811 45117 7f9363c55bfea573d5c8b47cfc69e499 ""
   "Rotating_2D/fig/oscillate.png" 1747836116 115714 5e1854485aa451fb97131f4d89a87afe ""
   "Rotating_2D/fig/zoomtopts.png" 1747816166 374299 8138ed124e6199e4d60122424259859f ""
-  "Rotating_2D/simulation.tex" 1750758937 40979 06c1e3cb337c1ee736236429370fdb1e ""
+  "Rotating_2D/simulation.tex" 1750770118 40951 42fab3f826ca9af08cfb8f5e6f0637c0 ""
   "appendices/appendices.tex" 1747816166 313 af97af0d04827781c3a87d1df792c1f8 ""
   "conclusion/conclusion.tex" 1747816166 108 ca04aff3fedce254982338b24c45bd16 ""
-  "frontmatter/abstract.tex" 1747816166 1083 74ee42bae07dcc235e0f31e70ac437a6 ""
+  "frontmatter/abstract.tex" 1750772411 5433 c53f9fde321cdaf433975fa6c810d508 ""
   "frontmatter/acknowledgements.tex" 1747816166 203 f25e14cdcf45dc630d525d11232b62c8 ""
   "frontmatter/declaration.tex" 1747816166 1389 5b8791426224e7c1bcd61ec76dd85136 ""
   "frontmatter/fig//stb-thesis-frntp.pdf" 1747816166 10779 eb59620f3b7a90e77ae505e52128d31f ""
@@ -364,11 +364,11 @@
   "methodology/fig/subtenvironment.png" 1747816166 1261191 6c0a3f9b76ec1ae5a42eba5a74380949 ""
   "methodology/fig/subtwhole.png" 1747816166 153157 58c0daceb3fbc64cbfc98a7c0acdf461 ""
   "methodology/methodology.tex" 1750659811 19878 9f6e3db471ddafa86336edee6becd560 ""
-  "stellenbosch_ee_report.aux" 1750758951 54347 ab6ee2732794882bd52dd33d3515256d "pdflatex"
-  "stellenbosch_ee_report.bbl" 1750758945 32394 73611fd37d2918197f503b6fe7f37092 "bibtex stellenbosch_ee_report"
-  "stellenbosch_ee_report.out" 1750758951 12417 88eb247b2268386495c5c55b3373e137 "pdflatex"
+  "stellenbosch_ee_report.aux" 1750772417 54344 49a3909fb5e0136b177964543ff0516f "pdflatex"
+  "stellenbosch_ee_report.bbl" 1750770125 32394 73611fd37d2918197f503b6fe7f37092 "bibtex stellenbosch_ee_report"
+  "stellenbosch_ee_report.out" 1750772417 12417 f40370f4f7fb534d36eaea0a48fca240 "pdflatex"
   "stellenbosch_ee_report.tex" 1747816166 4586 38a35695a33b3f1f3788dabd8bf150bf ""
-  "stellenbosch_ee_report.toc" 1750758951 7570 ff4bcc7462c6ba9f4bcfde2882d685e2 "pdflatex"
+  "stellenbosch_ee_report.toc" 1750772417 7567 316c8e6df505ca2ceab78c3fcf9c2503 "pdflatex"
   (generated)
   "stellenbosch_ee_report.aux"
   "stellenbosch_ee_report.log"

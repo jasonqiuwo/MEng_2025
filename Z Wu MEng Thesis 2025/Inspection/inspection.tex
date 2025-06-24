@@ -293,7 +293,7 @@ To preserve the spatial data for offline analysis and potential cross-run compar
 
 Furthermore, detected points are designed to be compatible with visualization on a digital twin platform developed in Unity by Mr. Adam Sendzul. This interface enables operators to visualize hole and marker locations in a fully rendered 3D model of the mine environment, providing an immersive and intuitive representation of spatial data. The integration of real-world detections with a virtual twin not only enhances user interaction but also opens the door to predictive analytics, simulation, and mission planning in complex underground settings.
 
-\section{Sumamry}
+\section{Summary}
 
 This chapter presented a complete feature inspection and localization pipeline tailored for underground robotic applications, focusing on the detection of blasthole-like structures and spatial anchoring using ArUco markers. The system integrates two parallel YOLO models, trained separately on RGB and depth data to enhance detection reliability under varying environmental conditions. These models were tuned on a carefully curated dataset annotated and augmented using Roboflow, with YOLOv8 demonstrating improved robustness to motion blur and poor lighting at the cost of slightly increased false positives compared to YOLOv5. The fused detections were filtered and refined through spatial merging strategies to eliminate redundancy and stabilize the results.
 
