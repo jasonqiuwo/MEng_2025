@@ -110,7 +110,7 @@ These parameters formed the foundation of the simulation environment and were va
 
 \subsubsection{Variation of Pivoting Angles} 
 
-Various scenarios with different pivot angles of the LiDAR were evaluated by analyzing the vertical distribution of points and the overall coverage of the room, particularly the ceiling and floor. The LiDAR was pivoted at different angles ranging from 15 to 90 degrees in increments of 15 degrees, as shown in Figures \ref{fig:lidarmount15} to \ref{fig:lidarmount90}. It was observed that increasing the pivot angle led to larger gaps in the vertical point distribution, while also improving the coverage of the ceiling and floor. Based on these observations, the LiDAR was mounted at a 30-degree angle for our application, and this can easily be modified for other angles. The 30-degree angle is not optimal for all applications, but it is optimal for our use case. It is important to highlight that while the simulation results may look like continuous lines, they are composed of numerous fine LiDAR points. A close-up view of one of the simulation results is provided in Figure \ref{fig:lidarzoom30}.
+To evaluate the impact of different pivot angles on LiDAR performance, a series of simulations were conducted by adjusting the LiDAR’s mounting angle from 15 to 90 degrees in 15-degree increments at an example rotating speed of 60 RPM, as shown in Figures \ref{fig:lidarmount15} to \ref{fig:lidarmount90}. Each configuration was assessed in terms of vertical point distribution and overall scene coverage, with particular attention to the floor and ceiling. It was observed that increasing the pivot angle improved ceiling and floor visibility but also introduced larger gaps in the vertical distribution of points. Based on these observations, a 30-degree mounting angle was selected for our application as it provided a balanced trade-off between coverage and density. While this angle may not be ideal for all use cases, it proved optimal for our specific environment. Although the simulation outputs may appear as continuous scan lines, they consist of densely packed individual LiDAR points; a close-up example is provided in Figure \ref{fig:lidarzoom30}.
 
 \begin{figure}[H]
     \centering
@@ -121,12 +121,14 @@ Various scenarios with different pivot angles of the LiDAR were evaluated by ana
     \label{fig:lidarzoom30}
 \end{figure}
 
+To support the selection of the 30-degree angle, a quantitative comparison was performed across all configurations with six different tilt angles. Metrics such as vertical point cloud spread and vertical point spacing were analyzed. At 30 degrees, the LiDAR achieved a resulted vertical range of approximately 3.2 meters, greater than the 1.1 meters observed at 15° but without the excessive 5.2-meter spread and resulting sparsity seen at 60 degrees. In terms of vertical resolution in a closed room, the average spacing between scan lines at 30 degrees was around 4 cm, compared to 1.5 cm at 15 degrees and 12 cm at 60 degrees. 
+
 \begin{figure}[H]
     \centering
-    \begin{minipage}[b]{0.48\textwidth}
+    \begin{minipage}[b]{0.45\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/15deg60rpmtop.jpg}
     \end{minipage}
-    \begin{minipage}[b]{0.48\textwidth}
+    \begin{minipage}[b]{0.45\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/15deg60rpm.jpg}
     \end{minipage}
     \caption{Top and side views with LiDAR mounted at 15 degrees.}
@@ -135,10 +137,10 @@ Various scenarios with different pivot angles of the LiDAR were evaluated by ana
 
 \begin{figure}[H]
     \centering
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/30deg60rpmtop.png}
     \end{minipage}
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/30deg60rpm.png}
     \end{minipage}
     \caption{Top and side views with LiDAR mounted at 30 degrees.}
@@ -147,10 +149,10 @@ Various scenarios with different pivot angles of the LiDAR were evaluated by ana
 
 \begin{figure}[H]
     \centering
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/45deg60rpmtop.png}
     \end{minipage}
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/45deg60rpm.png}
     \end{minipage}
     \caption{Top and side views with LiDAR mounted at 45 degrees.}
@@ -159,10 +161,10 @@ Various scenarios with different pivot angles of the LiDAR were evaluated by ana
     
 \begin{figure}[H]
     \centering
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/60deg60rpmtop.png}
     \end{minipage}
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/60deg60rpm.jpg}
     \end{minipage}
     \caption{Top and side views with LiDAR mounted at 60 degrees.}
@@ -171,10 +173,10 @@ Various scenarios with different pivot angles of the LiDAR were evaluated by ana
 
 \begin{figure}[H]
     \centering
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/75deg60rpmtop.png}
     \end{minipage}
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/75deg60rpm.png}
     \end{minipage}
     \caption{Top and side views with LiDAR mounted at 75 degrees.}
@@ -183,15 +185,17 @@ Various scenarios with different pivot angles of the LiDAR were evaluated by ana
 
 \begin{figure}[H]
     \centering
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/90deg60rpmtop.png}
     \end{minipage}
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/90deg60rpm.png}
     \end{minipage}
     \caption{Top and side views with LiDAR mounted at 90 degrees.}
     \label{fig:lidarmount90}
 \end{figure}
+
+These results demonstrated that the 30-degree setup maintained sufficient density for detail while expanding vertical coverage. These results confirm that a 30-degree tilt angle offers a well-balanced configuration, preserving mapping constancy, ensuring acceptable vertical reach, and meeting the demands of indoor or future underground environments where precision is essential. 
 
 \subsubsection{Variation of Rotating Speed}
 
@@ -199,55 +203,69 @@ The LiDAR’s rotational speed was tested across a wide range, from 10 to 500 RP
 
 \begin{figure}[H]
     \centering
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/30deg10rpm.png}
     \end{minipage}
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/30deg30rpm.png}
     \end{minipage}
-    \caption{LiDAR mounted at 30 degrees for 10 and 30 RPM.}
+    \caption{LiDAR mounted at 30 degrees for 10 (left) and 30 (right) RPM.}
     \label{fig:lidar10n30rpm}
 \end{figure} 
 
 \begin{figure}[H]
     \centering
-    \begin{minipage}[b]{0.45\textwidth}
-        \includegraphics[width=\textwidth]{Rotating_2D/fig/30deg250rpm.png}
+    \begin{minipage}[b]{0.42\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/30deg120rpm.jpg}
     \end{minipage}
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/30deg500rpm.png}
     \end{minipage}
-    \caption{LiDAR mounted at 30 degrees for 250 and 500 RPM.}
+    \caption{LiDAR mounted at 30 degrees for 120 (left) and 500 (right) RPM.}
     \label{fig:lidar250n500rpm}
 \end{figure} 
 
 The density of the point cloud depends on how closely spaced the points are in the scanned area. A denser point cloud more accurately captures features of the environment, with minimal gaps between points. At lower rotation speeds, the LiDAR produces more overlapping scans with smaller angular steps, resulting in a richer and more detailed point cloud. In contrast, higher speeds reduce scan overlap, leading to sparser data and potential loss of detail. Therefore, lower to moderate rotation speeds are preferred when high-resolution mapping is required.
 
+The angular increment between scans increases at higher rotation speeds, resulting in a less dense point cloud at certain speeds. Specific speeds, such as 150 and 300 RPM, allow the scanned points to synchronize between revolutions, leading to overlapping data and an incomplete 3D scan regardless of the amount of scanning time, as shown in Fig. \ref{fig:lidar150n300rpm}.
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[b]{0.42\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/30deg150rpm.png}
+    \end{minipage}
+    \begin{minipage}[b]{0.42\textwidth}
+        \includegraphics[width=\textwidth]{Rotating_2D/fig/30deg300rpm.png}
+    \end{minipage}
+    \caption{LiDAR mounted at 30 degrees for 150 (left) and 300 (right) RPM with visible overlapping data.}
+    \label{fig:lidar150n300rpm}
+\end{figure}
+
 At 10 RPM, the point cloud exhibits higher density due to the slower rotational speed, which allows for smaller angular increments between scans and more overlapping data points as the LiDAR moves. In contrast, at 500 RPM, the point cloud becomes less dense because the faster rotational speed increases the angular increments, with more overlap between scanned points during motion. 
 
 \subsubsection{Variation of Moving Speed}
 
-In this section, the LiDAR is simulated to move along a straight line, at a constant speed of 1 m/s, to determine the effect of motion on the 3D point cloud. Figure \ref{fig:lidar10n100rpm@1mps} presents the simulation results for rotational speeds of 10 RPM and 100 RPM over 10 seconds each. All other parameters remain the same, including the mounting angle of the LiDAR at 30 degrees. The results of simulating the LiDAR's motion at 1 m/s reveal a clear relationship between rotational speed and the density of the resulting 3D point cloud. 
+In this section, the LiDAR was simulated to move along a straight line, at a constant speed of 1 m/s, to determine the effect of motion on the 3D point cloud. Figure \ref{fig:lidar10n100rpm@1mps} presents the simulation results for rotational speeds of 10 RPM and 100 RPM over 10 seconds each. All other parameters remain the same, including the mounting angle of the LiDAR at 30 degrees. The results of simulating the LiDAR's motion at 1 m/s reveal a clear relationship between rotational speed and the density of the resulting 3D point cloud.
+
+This highlights the trade-off between rotational speed and point cloud density, where slower speeds result in more data by having a longer scan period \cite{Zeng2018AnIC}. Additionally, the forward motion of the robot introduced a stretched (especially at the ceiling area) as well as an inclined appearance in the point cloud as the LiDAR scans at an angle while the robot is moving forward, which represents the influence of both rotational and translational velocities on the overall 3D point cloud reconstruction. 
 
 \begin{figure}[H]
     \centering
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/30deg10rpm1mps.png}
     \end{minipage}
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.42\textwidth}
         \includegraphics[width=\textwidth]{Rotating_2D/fig/30deg100rpm1mps.png}
     \end{minipage}
-    \caption{LiDAR mounted at 30 degrees for 10 and 100 RPM at 1 m/s.}
+    \caption{LiDAR mounted at 30 degrees for 10 (left) and 100 (right) RPM at 1 m/s.}
     \label{fig:lidar10n100rpm@1mps}
 \end{figure}
     
-This highlights the trade-off between rotational speed and point cloud density, where slower speeds result in more data by having a longer scan period \cite{Zeng2018AnIC}. Additionally, the forward motion of the robot introduced a stretched as well as an inclined appearance in the point cloud as the LiDAR scans at an angle while the robot is moving forward, which represents the influence of both rotational and translational velocities on the overall 3D point cloud reconstruction. 
-
 The simulation results confirmed that the rotating 2D LiDAR system can generate accurate and detailed 3D point clouds when key parameters are properly tuned. A pivot angle of 30 degrees provided the best balance between vertical coverage and density, effectively capturing details from the floor to the ceiling. In terms of rotation speed, 120 RPM was identified as the optimal setting, offering a good trade-off between scan density and rotating speed. Slower speeds produced denser clouds but took too long for practical use, while higher speeds led to sparse data. Additionally, tests with simulated platform motion at 1 m/s showed that the system could maintain coherent point clouds when encoder data and scan alignment were fused correctly. These findings validate the system’s design for close-range, confined-space mapping applications.
 
 \section{Prototype Development}
 
-The mechanical design of the low-cost rotating 2D LiDAR system followed a structured approach focused on stability, precision, and adaptability to support accurate 3D mapping in dynamic environments. The system was built using a commercially available 2D LiDAR sensor mounted on a custom rotating platform, driven by a DC motor with encoder feedback to control angular velocity precisely. The entire assembly was integrated onto a mobile robot base for testing in real-world scenarios. A key design decision was to mount the LiDAR at the highest point of the robot to avoid obstructions and maximize both vertical and horizontal field of view. The sensor housing and mechanical structure were carefully designed to reduce vibrations and maintain smooth rotation, factors essential for generating clean and consistent point clouds. The following sections describe the mechanical and electrical components in detail, highlighting how each contributes to the overall performance of the system.
+The mechanical design of the low-cost rotating 2D LiDAR system followed a structured approach focused on stability, precision, and adaptability to support accurate 3D mapping in dynamic environments. The system was built using a commercially available 2D LiDAR sensor mounted on a custom rotating platform, driven by a DC motor with encoder feedback to control angular velocity precisely. The entire assembly was integrated onto a mobile robot base for testing in real-world scenarios. A key design decision was to mount the LiDAR at the highest point of the robot to avoid obstructions and maximize both vertical and horizontal FoV. The sensor housing and mechanical structure were carefully designed to reduce vibrations and maintain smooth rotation, factors essential for generating clean and consistent point clouds. The following sections describe the mechanical and electrical components in detail, highlighting how each contributes to the overall performance of the system.
 
 \subsection{Mechanical Design}
 

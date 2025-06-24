@@ -48,48 +48,48 @@
 \contentsline {subsection}{\numberline {4.2.2}System Simulation}{50}{subsection.4.2.2}%
 \contentsline {subsubsection}{Variation of Pivoting Angles}{51}{subsubsection*.44}%
 \contentsline {subsubsection}{Variation of Rotating Speed}{54}{subsubsection*.52}%
-\contentsline {subsubsection}{Variation of Moving Speed}{55}{subsubsection*.55}%
+\contentsline {subsubsection}{Variation of Moving Speed}{55}{subsubsection*.56}%
 \contentsline {section}{\numberline {4.3}Prototype Development}{56}{section.4.3}%
 \contentsline {subsection}{\numberline {4.3.1}Mechanical Design}{56}{subsection.4.3.1}%
 \contentsline {subsection}{\numberline {4.3.2}Electrical Design}{58}{subsection.4.3.2}%
-\contentsline {subsection}{\numberline {4.3.3}Programming and Integration}{59}{subsection.4.3.3}%
-\contentsline {subsection}{\numberline {4.3.4}Further Advancements}{59}{subsection.4.3.4}%
-\contentsline {section}{\numberline {4.4}Testing Results}{60}{section.4.4}%
-\contentsline {subsection}{\numberline {4.4.1}Transform Broadcasting}{60}{subsection.4.4.1}%
-\contentsline {subsection}{\numberline {4.4.2}Static Testing}{61}{subsection.4.4.2}%
-\contentsline {section}{\numberline {4.5}Summary}{63}{section.4.5}%
-\contentsline {chapter}{\numberline {5}Mapping and Exploration}{64}{chapter.5}%
-\contentsline {section}{\numberline {5.1}2D SLAM}{64}{section.5.1}%
-\contentsline {subsection}{\numberline {5.1.1}2D SLAM Algorithms}{65}{subsection.5.1.1}%
-\contentsline {subsection}{\numberline {5.1.2}2D Mapping Tests}{67}{subsection.5.1.2}%
-\contentsline {section}{\numberline {5.2}3D SLAM}{70}{section.5.2}%
-\contentsline {subsection}{\numberline {5.2.1}3D SLAM Algorithms}{70}{subsection.5.2.1}%
-\contentsline {subsection}{\numberline {5.2.2}3D Mapping Tests}{72}{subsection.5.2.2}%
-\contentsline {section}{\numberline {5.3}Autonomous Exploration}{73}{section.5.3}%
-\contentsline {subsection}{\numberline {5.3.1}Frontier-Based Exploration}{73}{subsection.5.3.1}%
-\contentsline {subsubsection}{Frontier Detection}{74}{subsubsection*.76}%
-\contentsline {subsubsection}{Goal Selection}{74}{subsubsection*.77}%
-\contentsline {subsubsection}{Navigation Execution}{76}{subsubsection*.79}%
-\contentsline {subsubsection}{Iterative Exploration}{76}{subsubsection*.80}%
-\contentsline {subsection}{\numberline {5.3.2}Frontier-based Exploration Tests}{76}{subsection.5.3.2}%
-\contentsline {section}{\numberline {5.4}Summary}{78}{section.5.4}%
-\contentsline {chapter}{\numberline {6}Feature Inspection}{79}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Hole Detection}{79}{section.6.1}%
-\contentsline {subsection}{\numberline {6.1.1}Dataset and Training Data}{80}{subsection.6.1.1}%
-\contentsline {subsection}{\numberline {6.1.2}Overlapping Detection Fusion}{81}{subsection.6.1.2}%
-\contentsline {section}{\numberline {6.2}ArUco Marker Detection}{82}{section.6.2}%
-\contentsline {section}{\numberline {6.3}Coordinates Transformation}{83}{section.6.3}%
-\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{83}{subsection.6.3.1}%
-\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{85}{subsection.6.3.2}%
-\contentsline {section}{\numberline {6.4}Testing and Results}{85}{section.6.4}%
-\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{86}{subsection.6.4.1}%
-\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{87}{subsection.6.4.2}%
-\contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{90}{subsection.6.4.3}%
-\contentsline {subsection}{\numberline {6.4.4}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{91}{subsection.6.4.4}%
-\contentsline {subsection}{\numberline {6.4.5}Outputs and Visualization}{92}{subsection.6.4.5}%
-\contentsline {section}{\numberline {6.5}Sumamry}{93}{section.6.5}%
-\contentsline {chapter}{\numberline {7}Discussion}{95}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Conclusion}{96}{chapter.8}%
-\contentsline {chapter}{Bibliography}{97}{chapter*.97}%
-\contentsline {chapter}{\numberline {A}Project Planning Schedule}{107}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Outcomes Compliance}{108}{appendix.B}%
+\contentsline {subsection}{\numberline {4.3.3}Programming and Integration}{60}{subsection.4.3.3}%
+\contentsline {subsection}{\numberline {4.3.4}Further Advancements}{60}{subsection.4.3.4}%
+\contentsline {section}{\numberline {4.4}Testing Results}{61}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Transform Broadcasting}{61}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Static Testing}{62}{subsection.4.4.2}%
+\contentsline {section}{\numberline {4.5}Summary}{64}{section.4.5}%
+\contentsline {chapter}{\numberline {5}Mapping and Exploration}{65}{chapter.5}%
+\contentsline {section}{\numberline {5.1}2D SLAM}{65}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}2D SLAM Algorithms}{66}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}2D Mapping Tests}{68}{subsection.5.1.2}%
+\contentsline {section}{\numberline {5.2}3D SLAM}{71}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}3D SLAM Algorithms}{71}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}3D Mapping Tests}{73}{subsection.5.2.2}%
+\contentsline {section}{\numberline {5.3}Autonomous Exploration}{74}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Frontier-Based Exploration}{74}{subsection.5.3.1}%
+\contentsline {subsubsection}{Frontier Detection}{75}{subsubsection*.77}%
+\contentsline {subsubsection}{Goal Selection}{75}{subsubsection*.78}%
+\contentsline {subsubsection}{Navigation Execution}{77}{subsubsection*.80}%
+\contentsline {subsubsection}{Iterative Exploration}{77}{subsubsection*.81}%
+\contentsline {subsection}{\numberline {5.3.2}Frontier-based Exploration Tests}{77}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}Summary}{79}{section.5.4}%
+\contentsline {chapter}{\numberline {6}Feature Inspection}{80}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Hole Detection}{80}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Dataset and Training Data}{81}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}Overlapping Detection Fusion}{82}{subsection.6.1.2}%
+\contentsline {section}{\numberline {6.2}ArUco Marker Detection}{83}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Coordinates Transformation}{84}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{84}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{86}{subsection.6.3.2}%
+\contentsline {section}{\numberline {6.4}Testing and Results}{86}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{87}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{88}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{91}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{92}{subsection.6.4.4}%
+\contentsline {subsection}{\numberline {6.4.5}Outputs and Visualization}{93}{subsection.6.4.5}%
+\contentsline {section}{\numberline {6.5}Sumamry}{94}{section.6.5}%
+\contentsline {chapter}{\numberline {7}Discussion}{96}{chapter.7}%
+\contentsline {chapter}{\numberline {8}Conclusion}{97}{chapter.8}%
+\contentsline {chapter}{Bibliography}{98}{chapter*.98}%
+\contentsline {chapter}{\numberline {A}Project Planning Schedule}{108}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Outcomes Compliance}{109}{appendix.B}%
