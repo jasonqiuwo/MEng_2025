@@ -87,7 +87,7 @@
 \contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{91}{subsection.6.4.3}%
 \contentsline {subsection}{\numberline {6.4.4}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{92}{subsection.6.4.4}%
 \contentsline {subsection}{\numberline {6.4.5}Outputs and Visualization}{93}{subsection.6.4.5}%
-\contentsline {section}{\numberline {6.5}Summary}{94}{section.6.5}%
+\contentsline {section}{\numberline {6.5}Summary}{95}{section.6.5}%
 \contentsline {chapter}{\numberline {7}Discussion}{96}{chapter.7}%
 \contentsline {chapter}{\numberline {8}Conclusion}{97}{chapter.8}%
 \contentsline {chapter}{Bibliography}{98}{chapter*.98}%

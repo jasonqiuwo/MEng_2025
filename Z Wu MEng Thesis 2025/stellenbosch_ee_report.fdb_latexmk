@@ -1,12 +1,12 @@
 # Fdb version 3
-["bibtex stellenbosch_ee_report"] 1750843705 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1750843776
+["bibtex stellenbosch_ee_report"] 1750861462 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1750862434
   "./IEEEtran.bst" 1747816166 57748 7c8250ecf02814ce6ddc0cdbb63df1dd ""
   "mybib.bib" 1750659811 44340 91876a8e07154c5cc707120a2eac2b8c ""
-  "stellenbosch_ee_report.aux" 1750843776 54552 07b58e1e08124f30ad830813e66d1f62 "pdflatex"
+  "stellenbosch_ee_report.aux" 1750862433 54584 d8573c17815c8e49592dd1d9a12cfa30 "pdflatex"
   (generated)
   "stellenbosch_ee_report.bbl"
   "stellenbosch_ee_report.blg"
-["pdflatex"] 1750843769 "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1750843776
+["pdflatex"] 1750862427 "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1750862434
   "/etc/texmf/web2c/texmf.cnf" 1722846339 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" 1747816166 4586 38a35695a33b3f1f3788dabd8bf150bf ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/caladea/cld_cb3g7n.enc" 1408564761 3303 fd48c49ada53e2716120e30f37b0a143 ""
@@ -253,7 +253,7 @@
   "Inspection/fig/camera_frame.png" 1750659811 35608 69f914ffe2a18ef93ffd540f4c755f5b ""
   "Inspection/fig/camera_tf.png" 1750659811 49215 41743efb8013a205088528490eada821 ""
   "Inspection/fig/confmat_real1.png" 1750659811 580637 f585c088639a70bb9876c7f833c4115e ""
-  "Inspection/fig/csv_marker1.jpg" 1750659811 119069 2258c726c6edc3a7075acb990edabec7 ""
+  "Inspection/fig/csv_marker1.png" 1750862416 55367 78d4adb65cc198d8b4ae9231d0aae169 ""
   "Inspection/fig/hole_marker_fr1.png" 1750659811 1379402 22ede5eaac340084822309b9f1fd722f ""
   "Inspection/fig/hole_overlap.png" 1750659811 39207 268896e446c8dec2e59dbf4ae07eee58 ""
   "Inspection/fig/hole_rgbanddepth.jpg" 1750659811 135611 fe8c3a9be1668b1812756de20c85bad0 ""
@@ -266,7 +266,7 @@
   "Inspection/fig/roboflow_1.png" 1750662151 666447 510b11c0b7ec12d8fa52922764d2a382 ""
   "Inspection/fig/robot_axis.png" 1750659811 20495 cf98373a844fa2a2c2b52d50d9d11388 ""
   "Inspection/fig/robot_axis_rviz.jpeg" 1750666108 70392 4b4ca027d2e4e03b08afe154f9fa913a ""
-  "Inspection/inspection.tex" 1750843769 41138 1d4bcaf2d54b083110519fd210faf78d ""
+  "Inspection/inspection.tex" 1750862426 41711 0d63e6cae4212db12505987febf709d9 ""
   "Integration/integration.tex" 1747816166 109 5e795e44845bd46b668fe16a5e966dd3 ""
   "Literature/fig/2dvs3d.png" 1747816166 365761 366d46efce536eefa530710b57c2298d ""
   "Literature/fig/BMMC-Ed-Mining-main-option-4.png" 1747816166 585835 40b1d2a37b0887580cbbe86514831d2c ""
@@ -364,11 +364,11 @@
   "methodology/fig/subtenvironment.png" 1747816166 1261191 6c0a3f9b76ec1ae5a42eba5a74380949 ""
   "methodology/fig/subtwhole.png" 1747816166 153157 58c0daceb3fbc64cbfc98a7c0acdf461 ""
   "methodology/methodology.tex" 1750659811 19878 9f6e3db471ddafa86336edee6becd560 ""
-  "stellenbosch_ee_report.aux" 1750843776 54552 07b58e1e08124f30ad830813e66d1f62 "pdflatex"
-  "stellenbosch_ee_report.bbl" 1750843705 32394 73611fd37d2918197f503b6fe7f37092 "bibtex stellenbosch_ee_report"
-  "stellenbosch_ee_report.out" 1750843776 12417 f40370f4f7fb534d36eaea0a48fca240 "pdflatex"
+  "stellenbosch_ee_report.aux" 1750862433 54584 d8573c17815c8e49592dd1d9a12cfa30 "pdflatex"
+  "stellenbosch_ee_report.bbl" 1750861462 32394 73611fd37d2918197f503b6fe7f37092 "bibtex stellenbosch_ee_report"
+  "stellenbosch_ee_report.out" 1750862433 12417 f40370f4f7fb534d36eaea0a48fca240 "pdflatex"
   "stellenbosch_ee_report.tex" 1747816166 4586 38a35695a33b3f1f3788dabd8bf150bf ""
-  "stellenbosch_ee_report.toc" 1750843776 7567 316c8e6df505ca2ceab78c3fcf9c2503 "pdflatex"
+  "stellenbosch_ee_report.toc" 1750862433 7567 044453e1de371b1111c8be4bad8a4f13 "pdflatex"
   (generated)
   "stellenbosch_ee_report.aux"
   "stellenbosch_ee_report.log"

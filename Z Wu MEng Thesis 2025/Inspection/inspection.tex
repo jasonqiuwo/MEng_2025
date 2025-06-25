@@ -200,7 +200,7 @@ Furthermore, the robot was operating in autonomous exploration mode, meaning its
 
 \begin{table}[H]
     \centering
-    \caption{Comparison between detected markers positions and their ground truths (\textbf{in meters}): \textbf{ID} - Marker IDs; \textbf{DM} - \textbf{D}etected \textbf{M}arkers; \textbf{AM} - \textbf{A}ctual \textbf{M}arkers; \textbf{Diff} - Difference.}
+    \caption{Comparison between average detected markers positions and their ground truths (\textbf{in meters}): \textbf{ID} - Marker IDs; \textbf{DM} - \textbf{D}etected \textbf{M}arkers; \textbf{AM} - \textbf{A}ctual \textbf{M}arkers; \textbf{Diff} - Difference.}
     \begin{tabular}{||c||c|c|c||c|c|c||c|c|c||} \hline
         \textbf{ID} & \textbf{DM X} & \textbf{DM Y} & \textbf{DM Z} & \textbf{AM X} & \textbf{AM Y} & \textbf{AM Z} & \textbf{Diff X} & \textbf{Diff Y} & \textbf{Diff Z} \\ \hline
             1     & 0.6994	 & 0.6684    & 0.2514   &	0.705	&	0.684	&	0.252   &	0.0056	&	0.0156	&	0.0006	\\ \hline
@@ -208,41 +208,43 @@ Furthermore, the robot was operating in autonomous exploration mode, meaning its
             5     & 1.7127	 & 0.7174	 & 0.3659   &	1.723	&	0.714	&	0.367	&	0.0103	&	0.0034	&	0.0011	\\ \hline
             9     & 2.2323   & 0.6716	 & 0.2602   &	2.246	&	0.675	&	0.261	&	0.0126	&	0.0033	&	0.0008	\\ \hline
             24    & 2.7037	 & 0.6517	 & 0.2219   &	2.712	&	0.666	&	0.224	&	0.0082	&	0.0143	&	0.0021	\\ \hline
-            17    & 3.4886	 & 0.6694	 & 0.2257   &	3.5 	&	0.667	&	0.226	&	0.0114	&	0.0025	&	0.0003	\\ \hline
+            17    & 3.4886	 & 0.6694	 & 0.2257   &	3.500 	&	0.667	&	0.226	&	0.0114	&	0.0025	&	0.0003	\\ \hline
             20    & 3.7652	 & 0.6763	 & 0.2749   &	3.776	&	0.674	&	0.276	&	0.0098	&	0.0023	&	0.0011	\\ \hline
             30    & 4.7968	 & 0.6556	 & 0.2687   &	4.805	&	0.661	&	0.271	&	0.0082	&	0.0054	&	0.0023	\\ \hline
             18    & 5.4795	 & 0.6753	 & 0.2711   &	5.485	&	0.675	&	0.273	&	0.0054	&	0.0003	&	0.0020	\\ \hline
-            27    & 6.6448	 & 0.7848	 & 0.5274   &	6.65	&	0.791	&	0.529	&	0.0052	&	0.0062	&	0.0016	\\ \hline
+            27    & 6.6448	 & 0.7848	 & 0.5274   &	6.650	&	0.791	&	0.529	&	0.0052	&	0.0062	&	0.0016	\\ \hline
     \end{tabular}
     \label{table:marker_results1}
 \end{table}
 
-Similarly, the  average of the hole detection results are summarized in Table \ref{table:hole_results1}. The average localization error for holes was slightly higher, typically ranging between 15-25 mm, with standard deviations from 3 mm to 12 mm across the 15 runs. These values also represent Euclidean distances after transforming the detected hole centers into the global frame. The increased error and variability in hole localization are likely due to depth sensor noise around rough or concave surfaces, as well as weaker visual contrast compared to the high-visibility ArUco markers.
+Similarly, the average results for hole detection are summarized in Table \ref{table:hole_results1}. The average differences in the x, y, and z directions were 15.1 mm, 11.6 mm, and 2.4 mm, respectively, with corresponding average standard deviations of 89.8 mm, 41.4 mm, and 10.4 mm. These values reflect Euclidean distances between the detected hole centers after transforming them into the global frame, and their manually measured ground truth positions.
+
+The localization errors for holes were generally higher than those for ArUco markers. The increased error and variability can be attributed to several factors, including depth sensor noise around rough or concave surfaces and lower visual contrast of the hole features compared to the high-visibility markers. In addition, the previously discussed sources of variability affecting the marker detections, such as slight differences in the robot's starting pose, surface inclination, varied autonomous navigation paths, and manual ground truth measurement error, could also apply to the hole detection results. 
 
 \begin{table}[H]
     \centering
-    \caption{Comparison between detected hole positions and their ground truths (\textbf{in meters}): \textbf{PXHY} - \textbf{P}anel \textbf{X} \textbf{H}ole \textbf{Y}; \textbf{DH} - \textbf{D}etected \textbf{H}oles; \textbf{AH} - \textbf{A}ctual \textbf{H}oles; \textbf{Diff} - Difference.}
+    \caption{Comparison between average detected hole positions and their ground truths (\textbf{in meters}): \textbf{PXHY} - \textbf{P}anel \textbf{X} \textbf{H}ole \textbf{Y}; \textbf{DH} - \textbf{D}etected \textbf{H}oles; \textbf{AH} - \textbf{A}ctual \textbf{H}oles; \textbf{Diff} - Difference.}
     \begin{tabular}{||c||c|c|c||c|c|c||c|c|c||} \hline
         \textbf{PXHY} & \textbf{DH X} & \textbf{DH Y} & \textbf{DH Z} & \textbf{AH X} & \textbf{AH Y} & \textbf{AH Z} & \textbf{Diff X} & \textbf{Diff Y} & \textbf{Diff Z} \\ \hline
-        P1H1   &           &          &         &            &      & &            &      &  \\ \hline
-        P1H2   &           &          &         &            &      & &            &      &  \\ \hline
-        P1H3   &           &          &         &            &      &  &            &      & \\ \hline
-        P2H4   &           &          &         &            &      & &            &      &  \\ \hline
-        P2H5   &           &          &         &            &      &  &            &      & \\ \hline
-        P2H6   &           &          &         &            &      & &            &      &  \\ \hline
-        P3H7   &           &          &         &            &      & &            &      &  \\ \hline
-        P3H8   &           &          &         &            &      & &            &      &  \\ \hline
-        P3H9   &           &          &         &            &      & &            &      &  \\ \hline
-        P4H10  &           &          &         &            &      & &            &      &  \\ \hline
-        P4H11  &           &          &         &            &      & &            &      &  \\ \hline 
-        P4H12  &           &          &         &            &      & &            &      &  \\ \hline 
-        P5H13  &           &          &         &            &      &  &            &      & \\ \hline 
-        P5H14  &           &          &         &            &      & &            &      &  \\ \hline 
+            P1H1	&	0.8450	&	0.6363	&	0.1324	&	0.826	&	0.636	&	0.134	&	0.0194	&	0.0001	&	0.0019	\\ \hline
+            P1H2	&	1.3494	&	0.6563	&	0.2252	&	1.364	&	0.654	&	0.224	&	0.0149	&	0.0022	&	0.0009	\\ \hline
+            P1H3	&	1.6469	&	0.7127	&	0.3703	&	1.675	&	0.719	&	0.370	&	0.0279	&	0.0060	&	0.0005	\\ \hline
+            P2H4	&	2.1452	&	0.6332	&	0.2397	&	2.117	&	0.660	&	0.242	&	0.0280	&	0.0265	&	0.0026	\\ \hline
+            P2H5	&	2.5494	&	0.6706	&	0.2407	&	2.503	&	0.667	&	0.244	&	0.0459	&	0.0034	&	0.0036	\\ \hline
+            P2H6	&	3.0060	&	0.6416	&	0.2430	&	2.972	&	0.657	&	0.242	&	0.0344	&	0.0151	&	0.0008	\\ \hline
+            P3H7	&	3.5697	&	0.6663	&	0.3015	&	3.536	&	0.696	&	0.298	&	0.0342	&	0.0296	&	0.0034	\\ \hline
+            P3H8	&	3.6467	&	0.6975	&	0.2992	&	3.692	&	0.696	&	0.298	&	0.0457	&	0.0018	&	0.0011	\\ \hline
+            P3H9	&	3.9984	&	0.6399	&	0.1713	&	4.025	&	0.639	&	0.170	&	0.0269	&	0.0010	&	0.0015	\\ \hline
+            P4H10	&	4.5005	&	0.6511	&	0.1325	&	4.476	&	0.634	&	0.136	&	0.0248	&	0.0170	&	0.0033	\\ \hline
+            P4H11	&	4.5660	&	0.7175	&	0.3609	&	4.500	&	0.725	&	0.371	&	0.0658	&	0.0076	&	0.0101	\\ \hline
+            P4H12	&	5.4110	&	0.6807	&	0.2591	&	5.431	&	0.691	&	0.260	&	0.0201	&	0.0105	&	0.0006	\\ \hline
+            P5H13	&	6.1940	&	0.7434	&	0.2634	&	6.172	&	0.716	&	0.267	&	0.0223	&	0.0269	&	0.0040	\\ \hline
+            P5H14	&	6.7489	&	0.6555	&	0.1649	&	6.727	&	0.640	&	0.168	&	0.0221	&	0.0151	&	0.0030	\\ \hline
     \end{tabular}
     \label{table:hole_results1}
 \end{table}
 
-In most cases, the error trends remained consistent across runs, suggesting that the marker-based localization is sufficiently accurate for inspection tasks where millimeter precision is acceptable. However, for applications requiring higher fidelity, improvements such as more precise robot initialization, refined calibration of the camera-to-robot transform, or use of SLAM and localization may be necessary. Nonetheless, these results demonstrate that the current system provides reliable spatial anchoring in structured environments, forming a solid foundation for both inspection logging and potential multi-robot coordination.
+In most cases, the error trends remained consistent across runs, indicating that the marker-based localization is sufficiently accurate for inspection tasks where sub-centimeter precision is acceptable. However, for applications that demand higher accuracy, further improvements may be required—such as more precise robot initialization, improved calibration of the camera-to-robot transform, or the integration of SLAM and localization techniques. Despite these limitations, the results demonstrate that the current system offers reliable spatial anchoring in structured environments, providing a robust foundation for inspection logging and potential multi-robot coordination.
 
 \subsection{Merging Strategies}
 
@@ -286,7 +288,7 @@ To preserve the spatial data for offline analysis and potential cross-run compar
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.8\linewidth]{Inspection/fig/csv_marker1.jpg}
+    \includegraphics[width=0.8\linewidth]{Inspection/fig/csv_marker1.png}
     \caption{The CSV outputs for the coordinates of the detected markers from one of the conducted tests.}
     \label{fig:csvoutputs1}
 \end{figure}

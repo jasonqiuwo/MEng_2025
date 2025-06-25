@@ -2015,11 +2015,11 @@ INPUT ./Inspection/fig/PR_rgb_v8.png
 INPUT Inspection/fig/PR_rgb_v8.png
 INPUT ./Inspection/fig/PR_rgb_v8.png
 INPUT ./Inspection/fig/PR_rgb_v8.png
-INPUT ./Inspection/fig/csv_marker1.jpg
-INPUT ./Inspection/fig/csv_marker1.jpg
-INPUT Inspection/fig/csv_marker1.jpg
-INPUT ./Inspection/fig/csv_marker1.jpg
-INPUT ./Inspection/fig/csv_marker1.jpg
+INPUT ./Inspection/fig/csv_marker1.png
+INPUT ./Inspection/fig/csv_marker1.png
+INPUT Inspection/fig/csv_marker1.png
+INPUT ./Inspection/fig/csv_marker1.png
+INPUT ./Inspection/fig/csv_marker1.png
 INPUT ./Integration/integration.tex
 INPUT ./Integration/integration.tex
 INPUT ./Integration/integration.tex
