@@ -84,12 +84,12 @@
 \contentsline {section}{\numberline {6.4}Testing and Results}{86}{section.6.4}%
 \contentsline {subsection}{\numberline {6.4.1}Detection Performance}{87}{subsection.6.4.1}%
 \contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{88}{subsection.6.4.2}%
-\contentsline {subsection}{\numberline {6.4.3}Merging Strategies}{92}{subsection.6.4.3}%
-\contentsline {subsection}{\numberline {6.4.4}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{93}{subsection.6.4.4}%
-\contentsline {subsection}{\numberline {6.4.5}Outputs and Visualization}{94}{subsection.6.4.5}%
-\contentsline {section}{\numberline {6.5}Summary}{95}{section.6.5}%
-\contentsline {chapter}{\numberline {7}Discussion}{97}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Conclusion}{98}{chapter.8}%
-\contentsline {chapter}{Bibliography}{99}{chapter*.100}%
+\contentsline {subsection}{\numberline {6.4.3}3D Map Validation using RTAB-Map}{92}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Merging Strategies}{94}{subsection.6.4.4}%
+\contentsline {subsection}{\numberline {6.4.5}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{95}{subsection.6.4.5}%
+\contentsline {subsection}{\numberline {6.4.6}Outputs and Visualization}{96}{subsection.6.4.6}%
+\contentsline {section}{\numberline {6.5}Summary}{97}{section.6.5}%
+\contentsline {chapter}{\numberline {7}Conclusion}{98}{chapter.7}%
+\contentsline {chapter}{Bibliography}{99}{chapter*.103}%
 \contentsline {chapter}{\numberline {A}Project Planning Schedule}{109}{appendix.A}%
 \contentsline {chapter}{\numberline {B}Outcomes Compliance}{110}{appendix.B}%

@@ -726,4 +726,27 @@ Y.~Huang and C.~Jin, ``Path planning based on improved rrt algorithm,''
 J.~Geng and J.~Langelaan, ``A quasi polar local occupancy grid approach for
   vision-based obstacle avoidance,'' 01 2017.
 
+\bibitem{ciaglia2022roboflow100richmultidomain}
+\BIBentryALTinterwordspacing
+F.~Ciaglia, F.~S. Zuppichini, P.~Guerrie, M.~McQuade, and J.~Solawetz,
+  ``Roboflow 100: A rich, multi-domain object detection benchmark,'' 2022.
+  [Online]. Available: \url{https://arxiv.org/abs/2211.13523}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Wu2022YOLOSLAMAS}
+\BIBentryALTinterwordspacing
+W.~Wu, L.~Guo, H.~Gao, Z.~You, Y.~Liu, and Z.~Chen, ``Yolo-slam: A semantic
+  slam system towards dynamic environment with geometric constraint,''
+  \emph{Neural Computing and Applications}, vol.~34, pp. 6011 -- 6026, 2022.
+  [Online]. Available: \url{https://doi.org/10.1007/s00521-021-06764-3}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Adamek2024MethodFU}
+\BIBentryALTinterwordspacing
+A.~Adamek, J.~Będkowski, P.~Kamiński, R.~Pasek, M.~Pelka, and J.~Zawiślak,
+  ``Method for underground mining shaft sensor data collection,'' \emph{Sensors
+  (Basel, Switzerland)}, vol.~24, 2024. [Online]. Available:
+  \url{https://doi.org/10.3390/s24134119}
+\BIBentrySTDinterwordspacing
+
 \end{thebibliography}
