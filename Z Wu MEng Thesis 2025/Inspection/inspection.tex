@@ -151,11 +151,7 @@ It is also important to acknowledge that the dataset used for training and evalu
 
 \subsection{Localization Accuracy}
 
-To assess the localization accuracy of the positioning system, a series of controlled tests were conducted in the same hallway containing man-made rock faces. There are 5 rock faces made, and they have been arranged and placed against the wall next to each other, from start to the end as shown in Figure \ref{fig:fakerocksnumbered}. Both manually drilled holes and ArUco markers were affixed to the surface at precisely measured positions using a tape measure to serve as ground truth references. The robot was initialized at approximately the same starting location for each of the 15 independent runs, allowing for evaluation of both accuracy and repeatability. These test results are detailed in \textbf{Appendix XX}. 
-
-During each run, the system was intended to simultaneously detect and record the 3D positions of all visible holes and markers using the RGB-D camera, with global coordinates computed using camera-to-robot and odometry-based transformations. It is important to note that the robot's Z-axis origin is located at its center, which is XXX meters above the ground. As such, all ground truth Z-values were adjusted by subtracting this offset to ensure consistency when comparing measured and reference positions. An example frame captured during one of the tests is shown in Figure \ref{fig:holemarker_eg1}.
-
-Throughout the 15 tests, the system consistently detected both hole centers and correct marker IDs, producing global position estimates that closely matched the measured ground truths. While results were generally stable, some variability was observed due to slight differences in the robot's initial pose, despite efforts to start from the same location in each run. This positioning variation, typically within 10 mm, influenced the global positions of detected features. In addition, small errors in the static transforms and odometry drift over time may have also contributed to accumulated discrepancies due to the missing IMU.
+To evaluate the localization accuracy of the system, controlled tests were conducted in a hallway with five man-made rock faces placed side by side along the wall, as shown in Figure \ref{fig:fakerocksnumbered}. Manually drilled holes and ArUco markers were affixed to the surfaces at precisely measured positions using a tape measure to serve as ground truth. During each run, the system aimed to detect and record the 3D positions of all visible holes and markers using the RGB-D camera, with global coordinates computed through camera-to-robot and odometry-based transformations. Detailed results are provided in \textbf{Appendix XX}.
 
 \begin{figure}[H]
     \centering
@@ -166,7 +162,7 @@ Throughout the 15 tests, the system consistently detected both hole centers and 
         \includegraphics[width=\linewidth]{Inspection/fig/panel2.png}
     \end{minipage}
 
-    \vspace{0.5em}
+    \vspace{0.6em}
 
     \begin{minipage}[b]{0.48\textwidth}
         \includegraphics[width=\linewidth]{Inspection/fig/panel3.png}
@@ -174,29 +170,76 @@ Throughout the 15 tests, the system consistently detected both hole centers and 
     \begin{minipage}[b]{0.48\textwidth}
         \includegraphics[width=\linewidth]{Inspection/fig/panel4.png}
     \end{minipage}
+\end{figure}
 
-    \vspace{0.5em}
-
-    \begin{minipage}[b]{0.52\textwidth}
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[b]{0.55\textwidth}
         \centering
         \includegraphics[width=\linewidth]{Inspection/fig/panel5.png}
     \end{minipage}
-    \hfill
 
     \caption{Five rock faces with numbered holes and ArUco markers.}
     \label{fig:fakerocksnumbered}
 \end{figure}
 
+ It is important to note that the robot's Z-axis origin is located at its center, which is 0.225 meters above the ground. As such, all ground truth Z-values were adjusted by subtracting this offset to ensure consistency when comparing measured and reference positions. Some example frames captured during the tests are shown in Figure \ref{fig:holemarker_eg1}.
+
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.8\linewidth]{Inspection/fig/hole_marker_fr1.png}
+    \begin{minipage}{0.48\textwidth}
+        \includegraphics[width=\linewidth]{Inspection/fig/hole_marker_fr2.png}
+    \end{minipage}
+    \begin{minipage}{0.48\textwidth}
+        \includegraphics[width=\linewidth]{Inspection/fig/hole_marker_fr1.png}
+    \end{minipage}
+
+    \vspace{0.6em}
+
+    \begin{minipage}{0.48\textwidth}
+        \includegraphics[width=\linewidth]{Inspection/fig/hole_marker_fr3.png}
+    \end{minipage}
+    \begin{minipage}{0.48\textwidth}
+        \includegraphics[width=\linewidth]{Inspection/fig/hole_marker_fr4.png}
+    \end{minipage}
+
+    \vspace{0.6em}
+
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{Inspection/fig/hole_marker_fr5.png}
+    \end{minipage}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{Inspection/fig/hole_marker_fr6.png}
+    \end{minipage}
+
     \caption{Examples of hole and marker detections from one of the tests. Hole coordinates (x,y,z) represent horizontal and vertical offsets from the camera center, and depth from the camera. Marker coordinates use (x,z) for offsets, with y indicating distance to the rock face.}
     \label{fig:holemarker_eg1}
 \end{figure}
 
+As a result, small differences in the global coordinates of detected holes and markers were observed, particularly evident in the standard deviations across trials. Although the robot's local frame was reset to (0, 0, 0) at the beginning of each test, Figure \ref{fig:odompaths} shows the actual placement of the panels and the variations in the robot's odometry paths. In addition to navigation-induced discrepancies, residual errors in the static transform configuration and accumulated drift from odometry, exacerbated by the absence of an IMU, likely contributed further to localization inaccuracies over time.
+
+Throughout the 15 test runs, the system consistently detected both the centers of holes and the correct ArUco marker IDs. While detection performance remained reliable, some variability in the recorded results was observed. This was partly due to slight differences in the robot's starting point from each run, despite efforts to position it consistently. Moreover, the autonomous navigation algorithm sometimes selected slightly different paths down the hallway, typically varying by up to 0.5 meters laterally. These deviations introduced minor changes in the robot's orientation and viewpoint when approaching the inspection targets, affecting the exact positions at which features were detected.
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[b]{0.33\textwidth}
+        \includegraphics[width=\textwidth]{Inspection/fig/hallwaymap2.png}
+    \end{minipage}
+    \begin{minipage}[b]{0.33\textwidth}
+        \includegraphics[width=\textwidth]{Inspection/fig/realhallway2.png}
+    \end{minipage}
+    \begin{minipage}[b]{0.33\textwidth}
+        \includegraphics[width=\textwidth]{Inspection/fig/odompaths.jpg}
+    \end{minipage}
+    \caption{The hallway as a part of the map of the lab with identified robot and panel positions (left), actual hallway with previously numbered rock faces (middle), and robot odometry in autonomous exploration mode along the inspection hallway plotted in MATLAB (right).}
+    \label{fig:odompaths}
+\end{figure}
+
 The averaged results across all 15 runs were compared to the measured ground truth positions. As shown in Table \ref{table:marker_results1}, the average localization error for ArUco markers was approximately 8.8 mm in the x-direction, 6.7 mm in the y-direction, and 1.4 mm in the z-direction. The corresponding average standard deviations were 203 mm for x, 63 mm for y, and 9 mm for z. These relatively large deviations, particularly in x and y, can be attributed to several factors. First, the robot's starting position varied slightly between runs, introducing inconsistent reference points. Additionally, the irregularity of the rock surface and the slight inclination of the rock faces (leaning against the wall) likely contributed to positional discrepancies.
 
-Furthermore, the robot was operating in autonomous exploration mode, meaning its paths were not consistently straight or repeatable between runs. Figure \ref{fig:odompaths} shows the varied odometry of the robot for these test runs. This further contributed to the variability observed in the x and y axes. Minor human errors in measuring the ground truth positions, such as inconsistencies within 3 mm when using a measuring tape, may also have played a role. Despite these sources of uncertainty, the average localization error for ArUco markers remained within 2-9 mm, depending on the marker's distance from the camera and the robot's viewing angle. The markers were arranged in a non-sequential order with randomly assigned IDs across the fake rock surface, and all error values represent the Euclidean distances between the manually measured ground truth values and the detected global coordinates.
+Furthermore, the robot was operating in autonomous exploration mode, meaning its paths were not consistently straight or repeatable between runs. This further contributed to the variability observed in the x and y axes. Minor human errors in measuring the ground truth positions, such as inconsistencies within 3 mm when using a measuring tape, may also have played a role. Despite these sources of uncertainty, the average localization error for ArUco markers remained within 2-9 mm, depending on the marker's distance from the camera and the robot's viewing angle. The markers were arranged in a non-sequential order with randomly assigned IDs across the fake rock surface, and all error values represent the Euclidean distances between the manually measured ground truth values and the detected global coordinates.
 
 \begin{table}[H]
     \centering
@@ -217,16 +260,9 @@ Furthermore, the robot was operating in autonomous exploration mode, meaning its
     \label{table:marker_results1}
 \end{table}
 
-Similarly, the average results for hole detection are summarized in Table \ref{table:hole_results1}. The average differences in the x, y, and z directions were 15.1 mm, 11.6 mm, and 2.4 mm, respectively, with corresponding average standard deviations of 89.8 mm, 41.4 mm, and 10.4 mm. These values reflect Euclidean distances between the detected hole centers after transforming them into the global frame, and their manually measured ground truth positions.
+Similarly, the average results for hole detections and their ground truth values are presented in Table \ref{table:hole_results1}. The average differences in the x, y, and z directions were 15.1 mm, 11.6 mm, and 2.4 mm, respectively, with corresponding average standard deviations of 89.8 mm, 41.4 mm, and 10.4 mm. These values reflect the distances of the detected positions in the global frame, and their manually measured positions from the robot's starting point.
 
 The localization errors for holes were generally higher than those for ArUco markers. The increased error and variability can be attributed to several factors, including depth sensor noise around rough or concave surfaces and lower visual contrast of the hole features compared to the high-visibility markers. In addition, the previously discussed sources of variability affecting the marker detections, such as slight differences in the robot's starting pose, surface inclination, varied autonomous navigation paths, and manual ground truth measurement error, could also apply to the hole detection results. 
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\linewidth]{Inspection/fig/hole_marker_fr1.png}
-    \caption{Robot odometry in autonomous exploration mode along the inspection hallway plotted in MATLAB.}
-    \label{fig:odompaths}
-\end{figure}
 
 \begin{table}[H]
     \centering
