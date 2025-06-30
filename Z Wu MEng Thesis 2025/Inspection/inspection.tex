@@ -82,21 +82,22 @@ While the above detection provides 2D planar locations of features within the im
     \label{fig:robotframesall}
 \end{figure}
 
-% The fusion of depth sensing and odometry enables the system to not only understand the spatial location of each detected feature but also to associate those locations with the robot’s global position. This is essential in mining scenarios where multiple inspection passes or robots need to align their observations. By calculating precise 3D positions and correcting for robot motion, the system builds a consistent spatial representation of its surroundings, forming the backbone of robust, repeatable feature inspection.
+% The fusion of depth sensing and odometry enables the system to not only understand the spatial location of each detected feature but also to associate those locations with the robot's global position. This is essential in mining scenarios where multiple inspection passes or robots need to align their observations. By calculating precise 3D positions and correcting for robot motion, the system builds a consistent spatial representation of its surroundings, forming the backbone of robust, repeatable feature inspection.
 
 \subsection{3D Position Recovery}
 
-In this system, 3D coordinates were recovered by combining depth measurements from the RGB-D camera with the known camera intrinsics. Once a hole or marker is detected in image space, its center pixel location $(u, v)$ is identified from the bounding box or corner average. The corresponding depth value $z$ at that pixel is then extracted from the aligned depth frame. Using the pinhole camera model, the pixel coordinates are projected into the camera coordinate system through Eq. \ref{eq:cam3Dtrans}:
+In this system, 3D coordinates were recovered by combining depth measurements from the RGB-D camera with the known camera intrinsics. Once a hole or marker is detected in image space, its center pixel location $O_3 (u, v)$ is identified from the bounding box or corner average. The corresponding depth value $Z_2$ at that pixel is then extracted from the aligned depth frame. Using the pinhole camera model, the pixel coordinates are projected into the camera coordinate system through Eq. \ref{eq:cam3Dtrans}.
 
 \begin{equation}
     \begin{split}
-        X &= \frac{(u - c_x) \cdot Z_2}{f_x} \\
-        Y &= \frac{(v - c_y) \cdot Z_2}{f_y}
+        X_1 &= \frac{(u - c_x) \cdot Z_2}{f_x} \\
+        Z_1 &= \frac{(v - c_y) \cdot Z_2}{f_y} \\
+        Y_1 &= Z_2
     \end{split}
     \label{eq:cam3Dtrans}
 \end{equation}
 
-Here, $f_x$ and $f_y$ are the camera's focal lengths, and $c_x$, $c_y$ are the optical center coordinates obtained from the `/camera\_info' topic. This projection yields a 3D point $(X_3, Y_3, Z_2)$ in the camera frame, where $Z_2$ is the forward distance from the camera, and $X_3$, $Y_3$ are the lateral and vertical offsets, as shown in Figure \ref{fig:cameraimgframe}.
+Here, $f_x$ and $f_y$ are the camera's focal lengths, and $c_x$, $c_y$ are the optical center coordinates, $O_2$, obtained from the `/camera\_info' topic. This projection yields a 3D point $(X_1, Y_1, Z_2)$ in the camera frame, where $Z_2$ is the forward distance from the camera, and $X_1$, $Y_1$ are the lateral and vertical offsets, as shown in Figure \ref{fig:cameraimgframe}. To improve the spatial accuracy of detected features, a secondary distance calculation is performed using the Pythagorean theorem. For example, when estimating the depth difference between the center and edge of a hole, the Euclidean distance between the depth readings is computed. This approximation helps validate depth reliability in coordinate transformation and estimation, particularly in noisy or blurry areas of the depth maps.
 
 \begin{figure}[H]
     \centering
@@ -105,7 +106,7 @@ Here, $f_x$ and $f_y$ are the camera's focal lengths, and $c_x$, $c_y$ are the o
     \label{fig:cameraimgframe}
 \end{figure}
 
-To refine the spatial understanding of feature positions, especially in the context of depth and perspective distortion, a secondary distance estimation is performed using Pythagorean calculations. For example, when estimating the depth difference between the center and edge of a hole, the Euclidean distance between the depth readings is computed. This geometric approximation helps validate depth reliability and provides redundancy in coordinate estimation, particularly in noisy or low-confidence areas of the depth map.
+% To refine the spatial understanding of feature positions, especially in the context of depth and perspective distortion, a secondary distance estimation is performed using Pythagorean calculations. For example, when estimating the depth difference between the center and edge of a hole, the Euclidean distance between the depth readings is computed. This geometric approximation helps validate depth reliability and provides redundancy in coordinate estimation, particularly in noisy or low-confidence areas of the depth map.
 
 After computing the point in the camera frame, a fixed transform is applied to convert it into the robot's base frame. This transform is defined as a static translation vector $[d_x, d_y, d_z] = [0.35, 0.2, 0.35]$ meters, representing the camera's offset relative to the robot's center, as shown in Figure \ref{fig:cameratorobot}. The transformed point reflects the feature's position in the robot's local frame of reference. To express the feature's location globally, the system computes the robot's displacement from its starting point using odometry data. The global yaw rotation is calculated from the orientation quaternion in the `/odom' topic and used to rotate and translate the local 3D point into the global frame. 
 
@@ -122,7 +123,7 @@ To ensure that all detected features are consistently referenced in space, the s
 
 Rotational tracking is achieved by extracting the robot's orientation quaternion from the odometry message and converting it into Euler angles. The yaw angle (rotation around the vertical axis) is of primary importance for ground-based inspection. The difference between the current yaw and the initial yaw at startup defines the robot's global rotation, which is used to adjust all local coordinates accordingly. This is especially critical when the robot turns significantly at certain corners or during the autonomous exploration, as the local X and Y axes no longer align with the global frame.
 
-% To compensate for these heading changes, conditional logic is used to rotate detected 3D points depending on the yaw angle. For instance, if the robot has turned approximately 90°, the X and Y components of detected points are adjusted by swapping and flipping axes based on trigonometric relationships. This approach ensures that all detections are correctly oriented regardless of the robot’s direction. Though this method is manually engineered and based on discrete angle thresholds, it provides sufficient accuracy for inspection purposes in constrained environments. In future iterations, this rotation handling could be improved using continuous transformation matrices or `tf2` libraries for dynamic frame transformations.
+% To compensate for these heading changes, conditional logic is used to rotate detected 3D points depending on the yaw angle. For instance, if the robot has turned approximately 90°, the X and Y components of detected points are adjusted by swapping and flipping axes based on trigonometric relationships. This approach ensures that all detections are correctly oriented regardless of the robot's direction. Though this method is manually engineered and based on discrete angle thresholds, it provides sufficient accuracy for inspection purposes in constrained environments. In future iterations, this rotation handling could be improved using continuous transformation matrices or `tf2` libraries for dynamic frame transformations.
 
 % By anchoring all positions to the initial odometry frame, the system creates a stable spatial reference for logging and visualization. This allows for consistent mapping across time and supports downstream tasks such as point cloud aggregation, revisit-based inspection, and multi-robot map merging. Even as the robot moves and rotates, all detected features—whether blast holes or ArUco markers—are translated into a common coordinate system, enabling meaningful analysis of their spatial distribution and structural relationships.
 
