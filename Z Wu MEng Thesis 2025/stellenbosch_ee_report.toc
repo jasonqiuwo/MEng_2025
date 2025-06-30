@@ -51,9 +51,8 @@
 \contentsline {subsubsection}{Variation of Moving Speed}{55}{subsubsection*.56}%
 \contentsline {section}{\numberline {4.3}Prototype Development}{56}{section.4.3}%
 \contentsline {subsection}{\numberline {4.3.1}Mechanical Design}{56}{subsection.4.3.1}%
-\contentsline {subsection}{\numberline {4.3.2}Electrical Design}{58}{subsection.4.3.2}%
-\contentsline {subsection}{\numberline {4.3.3}Programming and Integration}{60}{subsection.4.3.3}%
-\contentsline {subsection}{\numberline {4.3.4}Further Advancements}{60}{subsection.4.3.4}%
+\contentsline {subsection}{\numberline {4.3.2}Electrical Design}{59}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}Programming and Integration}{61}{subsection.4.3.3}%
 \contentsline {section}{\numberline {4.4}Testing Results}{61}{section.4.4}%
 \contentsline {subsection}{\numberline {4.4.1}Transform Broadcasting}{61}{subsection.4.4.1}%
 \contentsline {subsection}{\numberline {4.4.2}Static Testing}{62}{subsection.4.4.2}%
