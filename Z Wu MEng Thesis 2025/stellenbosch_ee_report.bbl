@@ -661,6 +661,18 @@ J.~Valencia, E.~Emami, R.~Battulwar, A.~Jha, J.~A. Gomez, A.~Moniri-Morad, and
   and convolutional neural networks on uav images and photogrammetry models,''
   \emph{Electronics (Switzerland)}, vol.~13, 4 2024.
 
+\bibitem{AlDory2024}
+\BIBentryALTinterwordspacing
+M.~Al-Dory, ``Perception methods for hole detection in mining,'' \emph{Umea
+  University}, 2024. [Online]. Available:
+  \url{https://urn.kb.se/resolve?urn=urn:nbn:se:umu:diva-230093}
+\BIBentrySTDinterwordspacing
+
+\bibitem{PanShanHoleD}
+S.~Pan, Z.~Tian, Y.~Qin, Z.~Yue, and T.~Yu, ``Intelligent blasthole detection
+  of roadway working face based on improved yolov7 network,'' \emph{Applied
+  Sciences}, vol.~13, p. 6587, 05 2023.
+
 \bibitem{Menendez2018}
 E.~Menendez, J.~Victores, R.~Montero, S.~Martinez, and C.~Balaguer, ``Tunnel
   structural inspection and assessment using an autonomous robotic system,''

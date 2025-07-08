@@ -288,8 +288,8 @@
 \citation{AbdElwahab2023}
 \citation{Li2024RGBDSLAMBO}
 \citation{2024ComparativeAO}
-\citation{Valencia2024}
-\citation{Valencia2024}
+\citation{Valencia2024,AlDory2024}
+\citation{PanShanHoleD}
 \citation{2024ComparativeAO}
 \@writefile{lof}{\contentsline {figure}{\numberline {2.16}{\ignorespaces An example of object detection using YOLO algorithms \cite  {YOLOexamplestreet}.\relax }}{34}{figure.caption.32}\protected@file@percent }
 \newlabel{fig:yolostreet}{{2.16}{34}{An example of object detection using YOLO algorithms \cite {YOLOexamplestreet}.\relax }{figure.caption.32}{}}
@@ -486,14 +486,15 @@
 \@writefile{lof}{\contentsline {figure}{\numberline {5.13}{\ignorespaces Path planned with misinterpreted frontiers beyond the glass doors in the lab.\relax }}{79}{figure.caption.83}\protected@file@percent }
 \newlabel{fig:misinterpretedpath}{{5.13}{79}{Path planned with misinterpreted frontiers beyond the glass doors in the lab.\relax }{figure.caption.83}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {5.4}Summary}{80}{section.5.4}\protected@file@percent }
-\citation{Valencia2024}
+\citation{AlDory2024}
 \citation{WangDiffSLAMs,WangTrackedRobot}
+\citation{AlDory2024,PanShanHoleD}
 \citation{Menendez2018}
 \@writefile{toc}{\contentsline {chapter}{\numberline {6}Feature Identification and Inspection}{81}{chapter.6}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
 \newlabel{chap:inspection}{{6}{81}{Feature Identification and Inspection}{chapter.6}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {6.1}Hole Detection}{81}{section.6.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6.1}Blasthole Detection}{81}{section.6.1}\protected@file@percent }
 \citation{ciaglia2022roboflow100richmultidomain}
 \citation{momo_blasthole_dataset}
 \citation{momo_blasthole_dataset}
@@ -507,60 +508,64 @@
 \@writefile{toc}{\contentsline {subsection}{\numberline {6.1.2}Overlapping Detection Fusion}{83}{subsection.6.1.2}\protected@file@percent }
 \@writefile{lof}{\contentsline {figure}{\numberline {6.3}{\ignorespaces Intersection over Union method to return the common area (shaded in pink) as the new bounds, should both RGB (green) and depth (blue) models successfully detect the hole.\relax }}{83}{figure.caption.86}\protected@file@percent }
 \newlabel{fig:iouholes}{{6.3}{83}{Intersection over Union method to return the common area (shaded in pink) as the new bounds, should both RGB (green) and depth (blue) models successfully detect the hole.\relax }{figure.caption.86}{}}
+\citation{AlDory2024}
+\citation{AlDory2024}
+\citation{PanShanHoleD}
+\citation{AlDory2024}
 \@writefile{toc}{\contentsline {section}{\numberline {6.2}ArUco Marker Detection}{84}{section.6.2}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.4}{\ignorespaces An example of a successful ArUco marker detection, with 6x6 dictionary being used.\relax }}{84}{figure.caption.87}\protected@file@percent }
-\newlabel{fig:arucoexample1}{{6.4}{84}{An example of a successful ArUco marker detection, with 6x6 dictionary being used.\relax }{figure.caption.87}{}}
 \citation{Trybaa2023COMPARISONOL}
-\@writefile{toc}{\contentsline {section}{\numberline {6.3}Coordinates Transformation}{85}{section.6.3}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.5}{\ignorespaces The camera's location with repsect to the robot base frames, in both schematics (left) and RViz configurations (right).\relax }}{85}{figure.caption.88}\protected@file@percent }
-\newlabel{fig:robotframesall}{{6.5}{85}{The camera's location with repsect to the robot base frames, in both schematics (left) and RViz configurations (right).\relax }{figure.caption.88}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{85}{subsection.6.3.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.4}{\ignorespaces An example of a successful ArUco marker detection, with 6x6 dictionary being used.\relax }}{85}{figure.caption.87}\protected@file@percent }
+\newlabel{fig:arucoexample1}{{6.4}{85}{An example of a successful ArUco marker detection, with 6x6 dictionary being used.\relax }{figure.caption.87}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.3}Coordinates Transformation}{86}{section.6.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.5}{\ignorespaces The camera's location with repsect to the robot base frames, in both schematics (left) and RViz configurations (right).\relax }}{86}{figure.caption.88}\protected@file@percent }
+\newlabel{fig:robotframesall}{{6.5}{86}{The camera's location with repsect to the robot base frames, in both schematics (left) and RViz configurations (right).\relax }{figure.caption.88}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{86}{subsection.6.3.1}\protected@file@percent }
 \newlabel{eq:cam3Dtrans}{{6.1}{86}{3D Position Recovery}{equation.6.3.1}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {6.6}{\ignorespaces Detection points with respect to the camera frames and its images.\relax }}{86}{figure.caption.89}\protected@file@percent }
-\newlabel{fig:cameraimgframe}{{6.6}{86}{Detection points with respect to the camera frames and its images.\relax }{figure.caption.89}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {6.7}{\ignorespaces Location of the camera coordinates with respect to the robot coordinates.\relax }}{87}{figure.caption.90}\protected@file@percent }
-\newlabel{fig:cameratorobot}{{6.7}{87}{Location of the camera coordinates with respect to the robot coordinates.\relax }{figure.caption.90}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{87}{subsection.6.3.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {6.4}Testing and Results}{87}{section.6.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.6}{\ignorespaces Detection points with respect to the camera frames and its images.\relax }}{87}{figure.caption.89}\protected@file@percent }
+\newlabel{fig:cameraimgframe}{{6.6}{87}{Detection points with respect to the camera frames and its images.\relax }{figure.caption.89}{}}
 \citation{Wu2022YOLOSLAMAS}
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{88}{subsection.6.4.1}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.8}{\ignorespaces Examples of typical detections as per confusion matrix categories.\relax }}{88}{figure.caption.91}\protected@file@percent }
-\newlabel{fig:confmatrices}{{6.8}{88}{Examples of typical detections as per confusion matrix categories.\relax }{figure.caption.91}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{89}{subsection.6.4.2}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.9}{\ignorespaces Five rock faces with numbered holes and ArUco markers.\relax }}{90}{figure.caption.93}\protected@file@percent }
-\newlabel{fig:fakerocksnumbered}{{6.9}{90}{Five rock faces with numbered holes and ArUco markers.\relax }{figure.caption.93}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {6.10}{\ignorespaces Examples of hole and marker detections from one of the tests. Hole coordinates (x,y,z) represent horizontal and vertical offsets from the camera center, and depth from the camera. Marker coordinates use (x,z) for offsets, with y indicating distance to the rock face.\relax }}{90}{figure.caption.94}\protected@file@percent }
-\newlabel{fig:holemarker_eg1}{{6.10}{90}{Examples of hole and marker detections from one of the tests. Hole coordinates (x,y,z) represent horizontal and vertical offsets from the camera center, and depth from the camera. Marker coordinates use (x,z) for offsets, with y indicating distance to the rock face.\relax }{figure.caption.94}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {6.11}{\ignorespaces The hallway as a part of the map of the lab with identified robot and panel positions (left), actual hallway with previously numbered rock faces (middle), and robot odometry in autonomous exploration mode along the inspection hallway plotted in MATLAB (right).\relax }}{91}{figure.caption.95}\protected@file@percent }
-\newlabel{fig:odompaths}{{6.11}{91}{The hallway as a part of the map of the lab with identified robot and panel positions (left), actual hallway with previously numbered rock faces (middle), and robot odometry in autonomous exploration mode along the inspection hallway plotted in MATLAB (right).\relax }{figure.caption.95}{}}
-\@writefile{lot}{\contentsline {table}{\numberline {6.1}{\ignorespaces Comparison between average detected markers positions and their ground truths (\textbf  {in meters}): \textbf  {ID} - Marker IDs; \textbf  {DM} - \textbf  {D}etected \textbf  {M}arkers; \textbf  {AM} - \textbf  {A}ctual \textbf  {M}arkers; \textbf  {Diff} - Difference.\relax }}{92}{table.caption.96}\protected@file@percent }
-\newlabel{table:marker_results1}{{6.1}{92}{Comparison between average detected markers positions and their ground truths (\textbf {in meters}): \textbf {ID} - Marker IDs; \textbf {DM} - \textbf {D}etected \textbf {M}arkers; \textbf {AM} - \textbf {A}ctual \textbf {M}arkers; \textbf {Diff} - Difference.\relax }{table.caption.96}{}}
-\@writefile{lot}{\contentsline {table}{\numberline {6.2}{\ignorespaces Comparison between average detected hole positions and their ground truths (\textbf  {in meters}): \textbf  {PXHY} - \textbf  {P}anel \textbf  {X} \textbf  {H}ole \textbf  {Y}; \textbf  {DH} - \textbf  {D}etected \textbf  {H}oles; \textbf  {AH} - \textbf  {A}ctual \textbf  {H}oles; \textbf  {Diff} - Difference.\relax }}{93}{table.caption.97}\protected@file@percent }
-\newlabel{table:hole_results1}{{6.2}{93}{Comparison between average detected hole positions and their ground truths (\textbf {in meters}): \textbf {PXHY} - \textbf {P}anel \textbf {X} \textbf {H}ole \textbf {Y}; \textbf {DH} - \textbf {D}etected \textbf {H}oles; \textbf {AH} - \textbf {A}ctual \textbf {H}oles; \textbf {Diff} - Difference.\relax }{table.caption.97}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.3}3D Map Validation using RTAB-Map}{93}{subsection.6.4.3}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.12}{\ignorespaces The identified ArUco markers shown in live RGB camera feed (left) and them being aligned with the 3D map shown in RViz (right).\relax }}{94}{figure.caption.98}\protected@file@percent }
-\newlabel{fig:3dmapmarkertest}{{6.12}{94}{The identified ArUco markers shown in live RGB camera feed (left) and them being aligned with the 3D map shown in RViz (right).\relax }{figure.caption.98}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {6.13}{\ignorespaces Detected markers and holes marked on the 3D generated map using RTAB-Map.\relax }}{94}{figure.caption.99}\protected@file@percent }
-\newlabel{fig:3dmapwithfeats}{{6.13}{94}{Detected markers and holes marked on the 3D generated map using RTAB-Map.\relax }{figure.caption.99}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.4}Merging Strategies}{95}{subsection.6.4.4}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.14}{\ignorespaces The detected holes on the 3D map before (left, in blue) and after (right, in white) the merging process was applied.\relax }}{95}{figure.caption.100}\protected@file@percent }
-\newlabel{fig:mergefeats}{{6.14}{95}{The detected holes on the 3D map before (left, in blue) and after (right, in white) the merging process was applied.\relax }{figure.caption.100}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6.7}{\ignorespaces Location of the camera coordinates with respect to the robot coordinates.\relax }}{88}{figure.caption.90}\protected@file@percent }
+\newlabel{fig:cameratorobot}{{6.7}{88}{Location of the camera coordinates with respect to the robot coordinates.\relax }{figure.caption.90}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{88}{subsection.6.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6.4}Testing and Results}{88}{section.6.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{89}{subsection.6.4.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.8}{\ignorespaces Examples of typical detections as per confusion matrix categories.\relax }}{89}{figure.caption.91}\protected@file@percent }
+\newlabel{fig:confmatrices}{{6.8}{89}{Examples of typical detections as per confusion matrix categories.\relax }{figure.caption.91}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{90}{subsection.6.4.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.9}{\ignorespaces Five rock faces with numbered holes and ArUco markers.\relax }}{91}{figure.caption.93}\protected@file@percent }
+\newlabel{fig:fakerocksnumbered}{{6.9}{91}{Five rock faces with numbered holes and ArUco markers.\relax }{figure.caption.93}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6.10}{\ignorespaces Examples of hole and marker detections from one of the tests. Hole coordinates (x,y,z) represent horizontal and vertical offsets from the camera center, and depth from the camera. Marker coordinates use (x,z) for offsets, with y indicating distance to the rock face.\relax }}{91}{figure.caption.94}\protected@file@percent }
+\newlabel{fig:holemarker_eg1}{{6.10}{91}{Examples of hole and marker detections from one of the tests. Hole coordinates (x,y,z) represent horizontal and vertical offsets from the camera center, and depth from the camera. Marker coordinates use (x,z) for offsets, with y indicating distance to the rock face.\relax }{figure.caption.94}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6.11}{\ignorespaces The hallway as a part of the map of the lab with identified robot and panel positions (left), actual hallway with previously numbered rock faces (middle), and robot odometry in autonomous exploration mode along the inspection hallway plotted in MATLAB (right).\relax }}{92}{figure.caption.95}\protected@file@percent }
+\newlabel{fig:odompaths}{{6.11}{92}{The hallway as a part of the map of the lab with identified robot and panel positions (left), actual hallway with previously numbered rock faces (middle), and robot odometry in autonomous exploration mode along the inspection hallway plotted in MATLAB (right).\relax }{figure.caption.95}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.1}{\ignorespaces Comparison between average detected markers positions and their ground truths (\textbf  {in meters}): \textbf  {ID} - Marker IDs; \textbf  {DM} - \textbf  {D}etected \textbf  {M}arkers; \textbf  {AM} - \textbf  {A}ctual \textbf  {M}arkers; \textbf  {Diff} - Difference.\relax }}{93}{table.caption.96}\protected@file@percent }
+\newlabel{table:marker_results1}{{6.1}{93}{Comparison between average detected markers positions and their ground truths (\textbf {in meters}): \textbf {ID} - Marker IDs; \textbf {DM} - \textbf {D}etected \textbf {M}arkers; \textbf {AM} - \textbf {A}ctual \textbf {M}arkers; \textbf {Diff} - Difference.\relax }{table.caption.96}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.2}{\ignorespaces Comparison between average detected hole positions and their ground truths (\textbf  {in meters}): \textbf  {PXHY} - \textbf  {P}anel \textbf  {X} \textbf  {H}ole \textbf  {Y}; \textbf  {DH} - \textbf  {D}etected \textbf  {H}oles; \textbf  {AH} - \textbf  {A}ctual \textbf  {H}oles; \textbf  {Diff} - Difference.\relax }}{94}{table.caption.97}\protected@file@percent }
+\newlabel{table:hole_results1}{{6.2}{94}{Comparison between average detected hole positions and their ground truths (\textbf {in meters}): \textbf {PXHY} - \textbf {P}anel \textbf {X} \textbf {H}ole \textbf {Y}; \textbf {DH} - \textbf {D}etected \textbf {H}oles; \textbf {AH} - \textbf {A}ctual \textbf {H}oles; \textbf {Diff} - Difference.\relax }{table.caption.97}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.3}3D Map Validation using RTAB-Map}{94}{subsection.6.4.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.12}{\ignorespaces The identified ArUco markers shown in live RGB camera feed (left) and them being aligned with the 3D map shown in RViz (right).\relax }}{95}{figure.caption.98}\protected@file@percent }
+\newlabel{fig:3dmapmarkertest}{{6.12}{95}{The identified ArUco markers shown in live RGB camera feed (left) and them being aligned with the 3D map shown in RViz (right).\relax }{figure.caption.98}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6.13}{\ignorespaces Detected markers and holes marked on the 3D generated map using RTAB-Map.\relax }}{95}{figure.caption.99}\protected@file@percent }
+\newlabel{fig:3dmapwithfeats}{{6.13}{95}{Detected markers and holes marked on the 3D generated map using RTAB-Map.\relax }{figure.caption.99}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.4}Merging Strategies}{96}{subsection.6.4.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.14}{\ignorespaces The detected holes on the 3D map before (left, in blue) and after (right, in white) the merging process was applied.\relax }}{96}{figure.caption.100}\protected@file@percent }
+\newlabel{fig:mergefeats}{{6.14}{96}{The detected holes on the 3D map before (left, in blue) and after (right, in white) the merging process was applied.\relax }{figure.caption.100}{}}
 \citation{Terven2023ACR}
 \citation{Terven2023ACR}
 \citation{Li2024RGBDSLAMBO}
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.5}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{96}{subsection.6.4.5}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.15}{\ignorespaces The P-R graph for both YOLOv5 (left) and YOLOv8 (right) for the RGB model.\relax }}{96}{figure.caption.101}\protected@file@percent }
-\newlabel{fig:PRrgbgraphs}{{6.15}{96}{The P-R graph for both YOLOv5 (left) and YOLOv8 (right) for the RGB model.\relax }{figure.caption.101}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.5}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{97}{subsection.6.4.5}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.15}{\ignorespaces The P-R graph for both YOLOv5 (left) and YOLOv8 (right) for the RGB model.\relax }}{97}{figure.caption.101}\protected@file@percent }
+\newlabel{fig:PRrgbgraphs}{{6.15}{97}{The P-R graph for both YOLOv5 (left) and YOLOv8 (right) for the RGB model.\relax }{figure.caption.101}{}}
 \citation{Adamek2024MethodFU}
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.6}Outputs and Visualization}{97}{subsection.6.4.6}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.16}{\ignorespaces The CSV file for the coordinates of the detected markers from one of the tests.\relax }}{97}{figure.caption.102}\protected@file@percent }
-\newlabel{fig:csvoutputs1}{{6.16}{97}{The CSV file for the coordinates of the detected markers from one of the tests.\relax }{figure.caption.102}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {6.5}Summary}{98}{section.6.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.6}Outputs and Visualization}{98}{subsection.6.4.6}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.16}{\ignorespaces The CSV file for the coordinates of the detected markers from one of the tests.\relax }}{98}{figure.caption.102}\protected@file@percent }
+\newlabel{fig:csvoutputs1}{{6.16}{98}{The CSV file for the coordinates of the detected markers from one of the tests.\relax }{figure.caption.102}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.5}Summary}{99}{section.6.5}\protected@file@percent }
 \bibdata{mybib}
-\@writefile{toc}{\contentsline {chapter}{\numberline {7}Conclusion}{99}{chapter.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {7}Conclusion}{100}{chapter.7}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
-\newlabel{chap:conclusion}{{7}{99}{Conclusion}{chapter.7}{}}
+\newlabel{chap:conclusion}{{7}{100}{Conclusion}{chapter.7}{}}
 \bibcite{NandaReview}{1}
 \bibcite{Lsch2018DesignOA}{2}
 \bibcite{TAHERI2021104032}{3}
@@ -570,7 +575,7 @@
 \bibcite{MontanoOlivan2024FromUM}{7}
 \bibcite{GYAIntroImage}{8}
 \bibcite{Zhang2024ResearchOT}{9}
-\@writefile{toc}{\contentsline {chapter}{Bibliography}{100}{chapter*.103}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{Bibliography}{101}{chapter*.103}\protected@file@percent }
 \bibcite{Cacciuttolo2023LowCostST}{10}
 \bibcite{Bende2024ASO}{11}
 \bibcite{Slashchov2020DevelopmentOD}{12}
@@ -648,27 +653,29 @@
 \bibcite{Wang2018DynamicGC}{84}
 \bibcite{YOLOexamplestreet}{85}
 \bibcite{Valencia2024}{86}
-\bibcite{Menendez2018}{87}
-\bibcite{Kim2023DevelopmentOA}{88}
-\bibcite{Green2012UndergroundMR}{89}
-\bibcite{SystemsMegacavern}{90}
-\bibcite{COSTARHUSKYSENSORCONFIG1}{91}
-\bibcite{Zeng2018AnIC}{92}
-\bibcite{microroscite}{93}
-\bibcite{cartogoriginal}{94}
-\bibcite{Huang2023PathPB}{95}
-\bibcite{Gengoccupancygrid}{96}
-\bibcite{ciaglia2022roboflow100richmultidomain}{97}
-\bibcite{momo_blasthole_dataset}{98}
-\bibcite{Wu2022YOLOSLAMAS}{99}
-\bibcite{Adamek2024MethodFU}{100}
-\@writefile{toc}{\contentsline {chapter}{\numberline {A}Project Planning Schedule}{110}{appendix.A}\protected@file@percent }
+\bibcite{AlDory2024}{87}
+\bibcite{PanShanHoleD}{88}
+\bibcite{Menendez2018}{89}
+\bibcite{Kim2023DevelopmentOA}{90}
+\bibcite{Green2012UndergroundMR}{91}
+\bibcite{SystemsMegacavern}{92}
+\bibcite{COSTARHUSKYSENSORCONFIG1}{93}
+\bibcite{Zeng2018AnIC}{94}
+\bibcite{microroscite}{95}
+\bibcite{cartogoriginal}{96}
+\bibcite{Huang2023PathPB}{97}
+\bibcite{Gengoccupancygrid}{98}
+\bibcite{ciaglia2022roboflow100richmultidomain}{99}
+\bibcite{momo_blasthole_dataset}{100}
+\bibcite{Wu2022YOLOSLAMAS}{101}
+\bibcite{Adamek2024MethodFU}{102}
+\@writefile{toc}{\contentsline {chapter}{\numberline {A}Project Planning Schedule}{111}{appendix.A}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
-\newlabel{appen:derivations_bigramseg}{{A}{110}{Project Planning Schedule}{appendix.A}{}}
+\newlabel{appen:derivations_bigramseg}{{A}{111}{Project Planning Schedule}{appendix.A}{}}
 \citation{2024ComparativeAO}
-\@writefile{toc}{\contentsline {chapter}{\numberline {B}Outcomes Compliance}{111}{appendix.B}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {B}Outcomes Compliance}{112}{appendix.B}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
-\newlabel{appen:derivations_bigramcomp}{{B}{111}{Outcomes Compliance}{appendix.B}{}}
-\gdef \@abspage@last{122}
+\newlabel{appen:derivations_bigramcomp}{{B}{112}{Outcomes Compliance}{appendix.B}{}}
+\gdef \@abspage@last{123}

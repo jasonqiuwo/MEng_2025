@@ -17,45 +17,45 @@ Warning--empty journal in Horner2016
 Warning--empty booktitle in Gengoccupancygrid
 
 Done.
-You've used 100 entries,
+You've used 102 entries,
             4087 wiz_defined-function locations,
-            1456 strings with 32628 characters,
-and the built_in function-call counts, 68675 in all, are:
-= -- 5476
-> -- 2036
-< -- 378
-+ -- 1082
-- -- 429
-* -- 3365
-:= -- 10906
-add.period$ -- 203
-call.type$ -- 100
-change.case$ -- 108
+            1468 strings with 32968 characters,
+and the built_in function-call counts, 69742 in all, are:
+= -- 5570
+> -- 2061
+< -- 380
++ -- 1094
+- -- 435
+* -- 3414
+:= -- 11094
+add.period$ -- 207
+call.type$ -- 102
+change.case$ -- 110
 chr.to.int$ -- 870
-cite$ -- 104
-duplicate$ -- 4983
-empty$ -- 5307
-format.name$ -- 494
-if$ -- 15746
+cite$ -- 106
+duplicate$ -- 5074
+empty$ -- 5393
+format.name$ -- 501
+if$ -- 15989
 int.to.chr$ -- 0
-int.to.str$ -- 100
-missing$ -- 972
-newline$ -- 479
-num.names$ -- 99
-pop$ -- 2471
+int.to.str$ -- 102
+missing$ -- 988
+newline$ -- 487
+num.names$ -- 101
+pop$ -- 2508
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 2
-skip$ -- 5221
+skip$ -- 5307
 stack$ -- 0
-substring$ -- 2235
-swap$ -- 3850
-text.length$ -- 88
+substring$ -- 2245
+swap$ -- 3913
+text.length$ -- 90
 text.prefix$ -- 0
 top$ -- 5
-type$ -- 100
+type$ -- 102
 warning$ -- 4
-while$ -- 232
-width$ -- 103
-write$ -- 1126
+while$ -- 235
+width$ -- 105
+write$ -- 1147
 (There were 4 warnings)

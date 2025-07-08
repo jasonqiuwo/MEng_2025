@@ -1,12 +1,12 @@
 # Fdb version 3
-["bibtex stellenbosch_ee_report"] 1751882248 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1751882256
+["bibtex stellenbosch_ee_report"] 1751978903 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1751978910
   "./IEEEtran.bst" 1747816166 57748 7c8250ecf02814ce6ddc0cdbb63df1dd ""
-  "mybib.bib" 1751881070 44725 7c907ff90914a1499efcd3946b26a679 ""
-  "stellenbosch_ee_report.aux" 1751882255 57108 868fcabe6917f40041a1bbdc59e502af "pdflatex"
+  "mybib.bib" 1751978359 45297 64d2581214e989cd5e5e5d259a9e08d9 ""
+  "stellenbosch_ee_report.aux" 1751978910 57303 9af0aa7eeee38d990a5fc59f3cb60c27 "pdflatex"
   (generated)
   "stellenbosch_ee_report.bbl"
   "stellenbosch_ee_report.blg"
-["pdflatex"] 1751882249 "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1751882256
+["pdflatex"] 1751978903 "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1751978910
   "/etc/texmf/web2c/texmf.cnf" 1722846339 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" 1751039561 4588 b40f4005b32767f932184a483642b293 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/caladea/cld_cb3g7n.enc" 1408564761 3303 fd48c49ada53e2716120e30f37b0a143 ""
@@ -263,7 +263,7 @@
   "Inspection/fig/hole_marker_fr4.png" 1751012763 1547259 7d8dca3035d2097b06a803d19f05f749 ""
   "Inspection/fig/hole_marker_fr5.png" 1751012763 1538321 ee796b89c2119c2d6b41e93b5e6817ca ""
   "Inspection/fig/hole_marker_fr6.png" 1751012763 1389006 4d4c2dd5db98cbdd8c7732717d762cf7 ""
-  "Inspection/fig/hole_overlap.png" 1750659811 39207 268896e446c8dec2e59dbf4ae07eee58 ""
+  "Inspection/fig/hole_overlap.png" 1751970019 36425 964acc75e7b78f9343ee5033183874fc ""
   "Inspection/fig/hole_rgbanddepth.jpg" 1750659811 135611 fe8c3a9be1668b1812756de20c85bad0 ""
   "Inspection/fig/marker_example1.jpg" 1750659811 179485 4a52e1d4a4e649636ac1a6d05382aef6 ""
   "Inspection/fig/markersonmap.jpeg" 1751030075 56086 a59e03e1464950b818b31d4fcf675962 ""
@@ -279,7 +279,7 @@
   "Inspection/fig/robot_axis_rviz.jpeg" 1750666108 70392 4b4ca027d2e4e03b08afe154f9fa913a ""
   "Inspection/fig/testmarkerrgb.jpeg" 1751029212 148757 1c1daa0c37e1f0cae5e403f57b8df1d8 ""
   "Inspection/fig/testmarkerrviz.jpeg" 1751029212 53301 3db4b0a7ebe153e299af6ab697f33429 ""
-  "Inspection/inspection.tex" 1751882241 47528 6bd06c69c5edd2eb2ec13b177d655db4 ""
+  "Inspection/inspection.tex" 1751978896 49907 7c174dbd0a0fb51ab804826f27259d47 ""
   "Literature/fig/2dvs3d.png" 1747816166 365761 366d46efce536eefa530710b57c2298d ""
   "Literature/fig/BMMC-Ed-Mining-main-option-4.png" 1747816166 585835 40b1d2a37b0887580cbbe86514831d2c ""
   "Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg" 1747816166 448503 326c92804de121830abf313c4e1d9f6f ""
@@ -299,7 +299,7 @@
   "Literature/fig/vennofslam.png" 1747816166 28205 8d249e33c9337b37a721f44026c75cfc ""
   "Literature/fig/wheeledrobot.jpg" 1747816166 63048 3f8149a16f5c13b811d6a276941bfe05 ""
   "Literature/fig/yolo_detection.png" 1747816166 499978 35c7313d8efc03d40639a19be741bb13 ""
-  "Literature/literature.tex" 1751275020 103003 5fecb9be09100104e3d9ee4b6a23d466 ""
+  "Literature/literature.tex" 1751978612 103015 c4ba274b1e58b65cd0d4fe1f0c7779aa ""
   "Mapping/fig/3dlabrtabmap1.png" 1747816166 569278 f9730f4cef8f55443d62585e5c0f070e ""
   "Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png" 1747816166 128594 414a4b02cbd7f823d4368045fa913f67 ""
   "Mapping/fig/autoexplorelab1.png" 1747816166 845883 d685b6cc9a5a4eed8770f2c177ccc883 ""
@@ -363,7 +363,7 @@
   "frontmatter/title_page.tex" 1747816166 1625 51bacec033dd0296cbbc852937fbec7c ""
   "introduction/fig/Digging-Deeper-Exploring-the-Fascinating-World-of-Underground-Mining-and-Exploration.jpg" 1747816166 167546 67253f701b937df9c104da650fd62d50 ""
   "introduction/fig/thesis_layout_new.png" 1751273086 38311 6abfedd8a742758ff9c1257ec89517b9 ""
-  "introduction/introduction.tex" 1751273238 9553 f67b79b66bf8fdbe052a203562b9c3f8 ""
+  "introduction/introduction.tex" 1751978359 9551 c99ad312eb93d627a4b4ab02d0abddbc ""
   "methodology/fig/fakerockface1.png" 1747816166 667042 fa91ce48b12c1c4bd12d9c493d4e88b8 ""
   "methodology/fig/huskyafter.jpeg" 1747816166 234850 e07af3a7f91e38748aa4c35f9a2c1334 ""
   "methodology/fig/huskybatteryconfig.png" 1747816166 396102 eb014a4be5f8859d9f66c7a55ec6d427 ""
@@ -376,11 +376,11 @@
   "methodology/fig/subtenvironment.png" 1747816166 1261191 6c0a3f9b76ec1ae5a42eba5a74380949 ""
   "methodology/fig/subtwhole.png" 1747816166 153157 58c0daceb3fbc64cbfc98a7c0acdf461 ""
   "methodology/methodology.tex" 1751275020 19866 a0932d27c8314b881c2eef37268aa570 ""
-  "stellenbosch_ee_report.aux" 1751882255 57108 868fcabe6917f40041a1bbdc59e502af "pdflatex"
-  "stellenbosch_ee_report.bbl" 1751882249 33686 c5b75149dbad5294578bfb623dfe9960 "bibtex stellenbosch_ee_report"
-  "stellenbosch_ee_report.out" 1751882255 12552 2072ff12e6014fb159d5a8dec1b13336 "pdflatex"
+  "stellenbosch_ee_report.aux" 1751978910 57303 9af0aa7eeee38d990a5fc59f3cb60c27 "pdflatex"
+  "stellenbosch_ee_report.bbl" 1751978903 34167 9d12e365b36796e7eb4bd976bbf3f69c "bibtex stellenbosch_ee_report"
+  "stellenbosch_ee_report.out" 1751978910 12577 223738170b0a39e52c0fbc931acbea05 "pdflatex"
   "stellenbosch_ee_report.tex" 1751039561 4588 b40f4005b32767f932184a483642b293 ""
-  "stellenbosch_ee_report.toc" 1751882255 7544 3b04a1228f7219f638613f8240618178 "pdflatex"
+  "stellenbosch_ee_report.toc" 1751978910 7550 ddd54f09d9ebe0630a050b099e36eb09 "pdflatex"
   (generated)
   "stellenbosch_ee_report.aux"
   "stellenbosch_ee_report.log"
