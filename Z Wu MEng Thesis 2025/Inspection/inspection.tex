@@ -75,7 +75,7 @@ In addition to aiding a single robot's localization, the use of markers creates 
 
 \section{Coordinates Transformation}
 
-While the above detection provides 2D planar locations of features within the image frames, further inspection and mapping requires transforming these into 3D world coordinates. In underground applications, where spatial awareness is quite important for navigation, localization, and data corrolation by time, this translation must account for the robot's movement and sensor configuration \cite{Trybaa2023COMPARISONOL}. This section details how detected features such as holes and markers are transformed from image space into 3D, then transformed into the robot's global frame using a combination of camera intrinsics, fixed transforms, and odometry tracking. Figure \ref{fig:robotframesall} shows the relative positions of the camera's mounting point with respect to the robot origin axis. 
+While the above detection provides 2D planar locations of features within the image frames, further inspection and mapping requires transforming these into 3D world coordinates. In underground applications, where spatial awareness is quite important for navigation, localization, and data corrolation by time, this translation must account for the robot's movement and sensor configuration \cite{Trybaa2023COMPARISONOL}. Detected features such as holes and markers are first projected from the image frame into the camera frame using camera intrinsics and depth data. Then they are transformed into the robot frame using a fixed camera-to-robot translation. Finally, the robot's odometry and orientation are used to convert these points into the global world frame, relative to the robot's starting position. Figure \ref{fig:robotframesall} shows the relative positions of the camera's mounting point with respect to the robot origin axis. 
 
 \begin{figure}[H]
     \centering
@@ -89,11 +89,9 @@ While the above detection provides 2D planar locations of features within the im
     \label{fig:robotframesall}
 \end{figure}
 
-% The fusion of depth sensing and odometry enables the system to not only understand the spatial location of each detected feature but also to associate those locations with the robot's global position. This is essential in mining scenarios where multiple inspection passes or robots need to align their observations. By calculating precise 3D positions and correcting for robot motion, the system builds a consistent spatial representation of its surroundings, forming the backbone of robust, repeatable feature inspection.
-
 \subsection{3D Position Recovery}
 
-In this system, 3D coordinates were recovered by combining depth measurements from the RGB-D camera with the known camera intrinsics. Once a hole or marker is detected in image space, its center pixel location $O_3 (u, v)$ is identified from the bounding box or corner average. The corresponding depth value $Z_2$ at that pixel is then extracted from the aligned depth frame. Using the pinhole camera model, the pixel coordinates are projected into the camera coordinate system through Eq. \ref{eq:cam3Dtrans}.
+In this system, 3D coordinates were recovered by combining depth measurements from the RGB-D camera with the known camera intrinsics. Once a hole or marker was detected in image space, its center pixel location $O_3 (u, v)$ was identified from the bounding box or corner average. The corresponding depth value $Z_2$ at that pixel was then extracted from the aligned depth frame. Using the pinhole camera model, the pixel coordinates were projected into the camera coordinate system through Eq. \ref{eq:cam3Dtrans}.
 
 \begin{equation}
     \begin{split}
@@ -104,7 +102,7 @@ In this system, 3D coordinates were recovered by combining depth measurements fr
     \label{eq:cam3Dtrans}
 \end{equation}
 
-Here, $f_x$ and $f_y$ are the camera's focal lengths, and $c_x$, $c_y$ are the optical center coordinates, $O_2$, obtained from the `/camera\_info' topic. This projection yields a 3D point $(X_1, Y_1, Z_2)$ in the camera frame, where $Z_2$ is the forward distance from the camera, and $X_1$, $Y_1$ are the lateral and vertical offsets, as shown in Figure \ref{fig:cameraimgframe}. To improve the spatial accuracy of detected features, a secondary distance calculation is performed using the Pythagorean theorem. For example, when estimating the depth difference between the center and edge of a hole, the Euclidean distance between the depth readings is computed. This approximation helps validate depth reliability in coordinate transformation and estimation, particularly in noisy or blurry areas of the depth maps.
+Here, $f_x$ and $f_y$ are the camera's focal lengths, and $c_x$, $c_y$ are the optical center coordinates, $O_2$, obtained from the `/camera\_info' topic. This projection yields a 3D point $(X_1, Y_1, Z_2)$ in the camera frame, where $Z_2$ was the forward distance from the camera, and $X_1$, $Y_1$ are the lateral and vertical offsets, as shown in Figure \ref{fig:cameraimgframe}. To improve the spatial accuracy of detected features, a secondary distance calculation was performed using the Pythagorean theorem. For example, when estimating the depth difference between the center and edge of a hole, the Euclidean distance between the depth readings was computed. This approximation helps validate depth reliability in coordinate transformation and estimation, particularly in noisy or blurry areas of the depth maps.
 
 \begin{figure}[H]
     \centering
@@ -115,20 +113,20 @@ Here, $f_x$ and $f_y$ are the camera's focal lengths, and $c_x$, $c_y$ are the o
 
 % To refine the spatial understanding of feature positions, especially in the context of depth and perspective distortion, a secondary distance estimation is performed using Pythagorean calculations. For example, when estimating the depth difference between the center and edge of a hole, the Euclidean distance between the depth readings is computed. This geometric approximation helps validate depth reliability and provides redundancy in coordinate estimation, particularly in noisy or low-confidence areas of the depth map.
 
-After computing the point in the camera frame, a fixed transform is applied to convert it into the robot's base frame. This transform is defined as a static translation vector $[d_x, d_y, d_z] = [0.35, 0.2, 0.35]$ meters, representing the camera's offset relative to the robot's center, as shown in Figure \ref{fig:cameratorobot}. The transformed point reflects the feature's position in the robot's local frame of reference. To express the feature's location globally, the system computes the robot's displacement from its starting point using odometry data. The global yaw rotation is calculated from the orientation quaternion in the `/odom' topic and used to rotate and translate the local 3D point into the global frame. 
+After computing the point in the camera frame, a fixed transform was applied to convert it into the robot's base frame. This transform was defined as a static translation vector $[d_x, d_y, d_z] = [0.35, 0.2, 0.35]$ meters, representing the camera's offset relative to the robot's center, as shown in Figure \ref{fig:cameratorobot}. The transformed point reflects the feature's position in the robot's local frame of reference. To express the feature's location globally, the system computes the robot's displacement from its starting point using odometry data. The global yaw rotation was calculated from the orientation quaternion in the `/odom' topic and used to rotate and translate the local 3D point into the global frame. 
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.95\linewidth]{Inspection/fig/camera_tf.png}
-    \caption{Location of the camera coordinates with respect to the robot coordinates.}
+    \caption{Location of the coordinates for the camera mounted on the front-left side of the Husky robot with respect to the robot coordinates. These coordinates can be easily changed for the cameras mounted on other locations of the robot.}
     \label{fig:cameratorobot}
 \end{figure}
 
 \subsection{Odometry Tracking}
 
-To ensure that all detected features are consistently referenced in space, the system uses the robot's initial position at startup as a global origin. Upon receiving the first odometry message from the `/odom' topic, the robot's initial position and orientation are recorded. All subsequent odometry updates provide relative motion, both translational and rotational, which is used to estimate the robot's pose over time. This relative transformation is then applied to every detected 3D point, allowing the system to represent each feature's position in a global frame fixed to the robot's starting pose.
+In order to express the feature position in the global frame, the system applies the robot's current odometry readings. This adjusts for the robot's movement transformation from its starting point, allowing all detected features to be represented in a consistent global coordinate system. Upon receiving the first odometry message from the `/odom' topic, the robot's initial position and orientation are recorded. All subsequent odometry updates provide relative motion, both translational and rotational, which was used to estimate the robot's pose over time. This relative transformation was then applied to every detected 3D point, allowing the system to represent each feature's position in a global frame fixed to the robot's starting pose.
 
-Rotational tracking is achieved by extracting the robot's orientation quaternion from the odometry message and converting it into Euler angles. The yaw angle (rotation around the vertical axis) is of primary importance for ground-based inspection. The difference between the current yaw and the initial yaw at startup defines the robot's global rotation, which is used to adjust all local coordinates accordingly. This is especially critical when the robot turns significantly at certain corners or during the autonomous exploration, as the local X and Y axes no longer align with the global frame.
+Rotational tracking was achieved by extracting the robot's orientation quaternion from the odometry message and converting it into Euler angles. The yaw angle (rotation around the Z axis) was primarily important for ground-based inspection. The difference between the current yaw and the initial yaw at startup defines the robot's global rotation, which was used to adjust all local coordinates accordingly. This was especially critical when the robot turns significantly at certain corners or during the autonomous exploration, as the local X and Y axes no longer align with the global frame.
 
 % To compensate for these heading changes, conditional logic is used to rotate detected 3D points depending on the yaw angle. For instance, if the robot has turned approximately 90°, the X and Y components of detected points are adjusted by swapping and flipping axes based on trigonometric relationships. This approach ensures that all detections are correctly oriented regardless of the robot's direction. Though this method is manually engineered and based on discrete angle thresholds, it provides sufficient accuracy for inspection purposes in constrained environments. In future iterations, this rotation handling could be improved using continuous transformation matrices or `tf2` libraries for dynamic frame transformations.
 
@@ -140,7 +138,11 @@ To evaluate the effectiveness and reliability of the proposed inspection system,
 
 \subsection{Detection Performance}
 
-To evaluate the performance of the RGB and depth-based YOLO models, confusion matrices were generated using annotated test sets. A confusion matrix provides a detailed breakdown of a model's classification outcomes, categorizing predictions into four classes: true positives (TP), false positives (FP), false negatives (FN), and true negatives (TN). In the context of hole detection, true positives represent correctly identified holes, while false positives correspond to incorrect detections (e.g., falsely detecting shadows or textures as holes). False negatives indicate missed holes, and true negatives are areas correctly classified as non-holes. Figure \ref{fig:confmatrices} shows the typical examples of the hole detections based on the different categories in the confusion matrix. These matrices form the basis for computing key performance metrics such as precision, recall, and F1-score \cite{Wu2022YOLOSLAMAS}.
+To evaluate the performance of the RGB and depth-based YOLO models, confusion matrices were generated using annotated test sets. A confusion matrix provides a detailed breakdown of a model's classification outcomes, categorizing predictions into four classes: true positives (TP), false positives (FP), false negatives (FN), and true negatives (TN). In the context of hole detection, true positives represent correctly identified holes, while false positives correspond to incorrect detections (e.g., falsely detecting shadows or textures as holes). False negatives indicate missed holes, and true negatives are areas correctly classified as non-holes. The confusion matrices for both the RGB and depth model during training are shown in Figure %\ref{fig:confmatricestraining}.
+
+
+
+Figure \ref{fig:confmatrices} shows the typical examples of the hole detections based on the different categories in the confusion matrix. These matrices form the basis for computing key performance metrics such as precision, recall, and F1-score \cite{Wu2022YOLOSLAMAS}. Recall is usually being referred to as the completion rate, indicates the proportion of correctly detected blastholes relative to the total number of actual blastholes. The accuracy of the detection models, also known as the accuracy rate, represents the percentage of all samples identified as blastholes that are indeed true blastholes \cite{PanShanHoleD}. The graph that presents the relationships between precision and recall is called the Precision-Recall (P-R) graph.
 
 \begin{figure}[H]
     \centering
@@ -189,7 +191,7 @@ To evaluate the localization accuracy of the system, controlled tests were condu
     \label{fig:fakerocksnumbered}
 \end{figure}
 
- It is important to note that the robot's Z-axis origin is located at its center, which is 0.225 meters above the ground. As such, all ground truth Z-values were adjusted by subtracting this offset to ensure consistency when comparing measured and reference positions. Some example frames captured during the tests are shown in Figure \ref{fig:holemarker_eg1}.
+ It is important to note that the robot's Z-axis origin was located at its center, which was 0.225 meters above the ground. As such, all ground truth Z-values were adjusted by subtracting this offset to ensure consistency when comparing measured and reference positions. Some example frames captured during the tests are shown in Figure \ref{fig:holemarker_eg1}.
 
 \begin{figure}[H]
     \centering
@@ -293,7 +295,7 @@ The localization errors for holes were generally higher than those for ArUco mar
     \label{table:hole_results1}
 \end{table}
 
-In most cases, the error trends remained consistent across runs, indicating that the marker-based localization is sufficiently accurate for inspection tasks where sub-centimeter precision is acceptable. However, for applications that demand higher accuracy, further improvements may be required, such as more precise robot initialization, improved calibration of the camera-to-robot transform, or the integration of SLAM and localization techniques. Despite these limitations, the results demonstrate that the current system offers reliable spatial anchoring in structured environments, providing a robust foundation for inspection logging and potential multi-robot coordination.
+In most cases, the error trends remained consistent across runs, indicating that the marker-based localization was sufficiently accurate for inspection tasks where sub-centimeter precision was acceptable. However, for applications that demand higher accuracy, further improvements may be required, such as more precise robot initialization, improved calibration of the camera-to-robot transform, or the integration of SLAM and localization techniques. Despite these limitations, the results demonstrate that the current system offers reliable spatial anchoring in structured environments, providing a robust foundation for inspection logging and potential multi-robot coordination.
 
 \subsection{3D Map Validation using RTAB-Map}
 
