@@ -35,7 +35,7 @@ The images used for training the hole detection models was gathered from multipl
 
 For the RGB model, annotations were applied directly on the raw color images, marking each visible hole with a bounding box. For the depth model, annotations were made on depth images that had been normalized and converted into color representations using colormaps. This made the holes in the depth images more distinguishable for labeling, while being similar to the RGB annotation format. Additionally, the dataset was balanced to prevent overfitting to common viewpoints or specific hole features. The final dataset was split into training, validation, and test subsets with a typical 80/10/10 ratio. This dataset was exported in YOLO format, making it directly compatible with the training frameworks used.
 
-The RGB model was trained on a dataset comprising 270 images, while the depth model used a smaller dataset of only 90 images. Both models were trained separately for 160 epochs with a batch size of 8, using the Ultralytics YOLOv5 framework built on PyTorch. During training, pretrained YOLO weights were fine-tuned on the custom datasets over multiple epochs until the models converged \cite{Terven2023ACR}.
+The RGB model was trained on a dataset comprising 305 images, while the depth model used a smaller dataset of only 215 images. The RGB model was trained for 200 epochs with a batch size of 8, and the depth model was trained for 250 epochs with a batch size of 4, using the Ultralytics YOLOv8 framework built on PyTorch. During training, pretrained YOLO weights were fine-tuned on the custom datasets over multiple epochs until the models converged \cite{Terven2023ACR}.
 
 Performance metrics were monitored to evaluate model quality and avoid overfitting. Once training was complete, the best weights were exported and saved as `.pt' files, which were then loaded into the ROS2 pipeline for real-time detections using these pre-trained weights. These custom-trained models enabled the system to accurately identify hole-like features in both RGB and depth modalities with high confidence, forming a critical component of the overall inspection framework.
 
@@ -75,14 +75,14 @@ In addition to aiding a single robot's localization, the use of markers creates 
 
 \section{Coordinates Transformation}
 
-While the above detection provides 2D planar locations of features within the image frames, further inspection and mapping requires transforming these into 3D world coordinates. In underground applications, where spatial awareness is quite important for navigation, localization, and data corrolation by time, this translation must account for the robot's movement and sensor configuration \cite{Trybaa2023COMPARISONOL}. Detected features such as holes and markers are first projected from the image frame into the camera frame using camera intrinsics and depth data. Then they are transformed into the robot frame using a fixed camera-to-robot translation. Finally, the robot's odometry and orientation are used to convert these points into the global world frame, relative to the robot's starting position. Figure \ref{fig:robotframesall} shows the relative positions of the camera's mounting point with respect to the robot origin axis. 
+While the above detection provides 2D planar locations of features within the image frames, further inspection and mapping requires transforming these into 3D world coordinates. In underground applications, these transformations must account for the robot's movement and sensor configuration \cite{Trybaa2023COMPARISONOL}. Detected features such as holes and markers are first projected from the image frame into the camera frame using camera intrinsics and depth data. Then they are transformed into the robot frame using a fixed camera-to-robot translation. Finally, the robot's odometry and orientation are used to convert these points into the global world frame, relative to the robot's starting position. Figure \ref{fig:robotframesall} shows the relative positions of the camera's mounting point with respect to the robot origin axis. 
 
 \begin{figure}[H]
     \centering
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.43\textwidth}
         \includegraphics[width=\textwidth]{Inspection/fig/robot_axis.png}
     \end{minipage}
-    \begin{minipage}[b]{0.45\textwidth}
+    \begin{minipage}[b]{0.43\textwidth}
         \includegraphics[width=\textwidth]{Inspection/fig/robot_axis_rviz.jpeg}
     \end{minipage}
     \caption{The camera's location with repsect to the robot base frames, in both schematics (left) and RViz configurations (right).}
@@ -106,14 +106,14 @@ Here, $f_x$ and $f_y$ are the camera's focal lengths, and $c_x$, $c_y$ are the o
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.7\linewidth]{Inspection/fig/camera_frame.png}
+    \includegraphics[width=0.6\linewidth]{Inspection/fig/camera_frame.png}
     \caption{Detection points with respect to the camera frames and its images.}
     \label{fig:cameraimgframe}
 \end{figure}
 
 % To refine the spatial understanding of feature positions, especially in the context of depth and perspective distortion, a secondary distance estimation is performed using Pythagorean calculations. For example, when estimating the depth difference between the center and edge of a hole, the Euclidean distance between the depth readings is computed. This geometric approximation helps validate depth reliability and provides redundancy in coordinate estimation, particularly in noisy or low-confidence areas of the depth map.
 
-After computing the point in the camera frame, a fixed transform was applied to convert it into the robot's base frame. This transform was defined as a static translation vector $[d_x, d_y, d_z] = [0.35, 0.2, 0.35]$ meters, representing the camera's offset relative to the robot's center, as shown in Figure \ref{fig:cameratorobot}. The transformed point reflects the feature's position in the robot's local frame of reference. To express the feature's location globally, the system computes the robot's displacement from its starting point using odometry data. The global yaw rotation was calculated from the orientation quaternion in the `/odom' topic and used to rotate and translate the local 3D point into the global frame. 
+After computing the point in the camera frame, a fixed transform was applied to convert it into the robot's base frame. This transform was defined as a static translation vector $[d_x, d_y, d_z] = [0.35, 0.2, 0.35]$ meters, representing the camera's offset relative to the robot's center, as shown in Figure \ref{fig:cameratorobot}. 
 
 \begin{figure}[H]
     \centering
@@ -121,6 +121,8 @@ After computing the point in the camera frame, a fixed transform was applied to 
     \caption{Location of the coordinates for the camera mounted on the front-left side of the Husky robot with respect to the robot coordinates. These coordinates can be easily changed for the cameras mounted on other locations of the robot.}
     \label{fig:cameratorobot}
 \end{figure}
+
+The transformed point reflects the feature's position in the robot's local frame of reference. To express the feature's location globally, the system computes the robot's displacement from its starting point using odometry data. The global yaw rotation was calculated from the orientation quaternion in the `/odom' topic and used to rotate and translate the local 3D point into the global frame. 
 
 \subsection{Odometry Tracking}
 
@@ -138,28 +140,61 @@ To evaluate the effectiveness and reliability of the proposed inspection system,
 
 \subsection{Detection Performance}
 
-To evaluate the performance of the RGB and depth-based YOLO models, confusion matrices were generated using annotated test sets. A confusion matrix provides a detailed breakdown of a model's classification outcomes, categorizing predictions into four classes: true positives (TP), false positives (FP), false negatives (FN), and true negatives (TN). In the context of hole detection, true positives represent correctly identified holes, while false positives correspond to incorrect detections (e.g., falsely detecting shadows or textures as holes). False negatives indicate missed holes, and true negatives are areas correctly classified as non-holes. The confusion matrices for both the RGB and depth model during training are shown in Figure %\ref{fig:confmatricestraining}.
+To evaluate the performance of the RGB and depth-based YOLO models, confusion matrices were generated using annotated test sets. A confusion matrix provides a detailed breakdown of a model's classification outcomes, categorizing predictions into four classes: true positives (TP), false positives (FP), false negatives (FN), and true negatives (TN). In the context of hole detection, true positives represent correctly identified holes, while false positives correspond to incorrect detections (e.g., falsely detecting shadows or textures as holes). False negatives indicate missed holes, and true negatives are areas correctly classified as non-holes. 
 
-
-
-Figure \ref{fig:confmatrices} shows the typical examples of the hole detections based on the different categories in the confusion matrix. These matrices form the basis for computing key performance metrics such as precision, recall, and F1-score \cite{Wu2022YOLOSLAMAS}. Recall is usually being referred to as the completion rate, indicates the proportion of correctly detected blastholes relative to the total number of actual blastholes. The accuracy of the detection models, also known as the accuracy rate, represents the percentage of all samples identified as blastholes that are indeed true blastholes \cite{PanShanHoleD}. The graph that presents the relationships between precision and recall is called the Precision-Recall (P-R) graph.
+Figure \ref{fig:confmatrices} shows the typical examples of the hole detections based on the different categories in the confusion matrix. These matrices form the basis for computing key performance metrics such as precision, recall, and F1-score \cite{Wu2022YOLOSLAMAS}. Recall is usually being referred to as the completion rate, indicates the proportion of correctly detected blastholes relative to the total number of actual blastholes. The accuracy of the detection models, also known as the accuracy rate, represents the percentage of all samples identified as blastholes that are indeed true blastholes \cite{PanShanHoleD}. These values can be calculated using Eq. \ref{eq:precision} and Eq. \ref{eq:recall} respectively.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.8\linewidth]{Inspection/fig/confmat_real1.png}
+    \includegraphics[width=0.78\linewidth]{Inspection/fig/confmat_real1.png}
     \caption{Examples of typical detections as per confusion matrix categories.}
     \label{fig:confmatrices}
 \end{figure}
 
-For the RGB model, precision was generally high in well-lit conditions, with most holes detected accurately across the test set. However, the model occasionally exhibited false positives when rock face textures or stains mimicked the circular structure of holes. In contrast, the depth-based model showed strong performance in dimly lit scenes or environments with low color contrast, thanks to its reliance on structural geometry rather than appearance. Nevertheless, its performance was more variable under bright lighting or when surfaces had poor reflectivity, causing inconsistent or missing depth returns. As a result, the depth model occasionally produced both false positives and false negatives in areas with shadows.
+To evaluate the trained YOLO models on a per-class basis, confusion matrices were generated for both the RGB and depth models. The confusion matrices for both the RGB and depth model during training are shown in Figure \ref{fig:confmatricestraining}. These matrices summarize the performance of the classifiers by comparing predicted labels against the actual ground truth labels. For the RGB model, the column totals correspond to 30 instances, while the depth model was evaluated on a slightly smaller set containing 22 instances. These numbers reflect the size of the labeled validation dataset used for assessment after training.
+
+\begin{equation}
+    \text{Precision} = \frac{\text{True Positives (TP)}}{\text{True Positives (TP)} + \text{False Positives (FP)}}
+    \label{eq:precision}
+\end{equation}
+
+\begin{equation}
+    \text{Recall} = \frac{\text{True Positives (TP)}}{\text{True Positives (TP)} + \text{False Negatives (FN)}}
+    \label{eq:recall}
+\end{equation}
+
+\begin{equation}
+    F_1 = 2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}
+    \label{eq:f1}
+\end{equation}
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[b]{0.48\textwidth}
+        \includegraphics[width=\textwidth]{Inspection/fig/rgb_v8_confusion_matrix.png}
+    \end{minipage}
+    \begin{minipage}[b]{0.48\textwidth}
+        \includegraphics[width=\textwidth]{Inspection/fig/depth_v8_confusion_matrix.png}
+    \end{minipage}
+    \caption{The confusion matrix for the RGB model (left) and depth model (right) using YOLOv8 during the training process.}
+    \label{fig:confmatricestraining}
+\end{figure}
+
+For the RGB model, the confusion matrix shows that out of 30 actual holes, 25 were correctly identified (TP), while 5 were missed and incorrectly predicted as background (FN). Additionally, 3 background areas were wrongly classified as holes (FP), but 27 were correctly ignored (TN). This results in a precision of 89.3\% and a recall of 83.3\%, indicating the model is highly accurate but still misses a few holes.
+
+For the depth model, out of 22 actual holes, 20 were correctly detected, with only 2 false negative. Among the 22 background instances, 1 was falsely identified as holes, while 21 were correctly rejected. This gives the depth model a precision of 95.5\% and a recall of 90.9\%. These results show the depth model performs slightly better in terms of recall, making it more sensitive to detecting holes, especially when darker or where RGB contrast is poor.
+
+In addition to precision and recall, the F1 score and mean Average Precision (mAP) were used as overall performance indicators. The F1 score is the harmonic mean of precision and recall, providing a balanced measure of the model's accuracy when both false positives and false negatives are considered. By using Eq. \ref{eq:f1}, for the RGB model, the F1 score was approximately 86.2\%, reflecting solid but slightly lower recall. The depth model achieved a higher F1 score of around 93.1\%, indicating better overall detection consistency.
+
+The mAP (mean Average Precision) metric further evaluates detection quality across varying confidence thresholds and Intersection over Union (IoU) values \cite{PanShanHoleD}. The best RGB model achieved an mAP of 0.895, while the best depth model scored 0.963, showing that both models performed well in localizing holes accurately, with the depth model having a slight edge in precision across varying detection thresholds. These results highlight the strength of combining both sources to balance across different environmental conditions.
 
 One observed trend was a bias in both models based on the color and surface properties of the rock face. For example, darker or uniformly colored rock surfaces reduced the RGB model's performance due to insufficient contrast, while light-colored or highly reflective areas introduced noise into the depth readings. This suggests that the models are somewhat environment-dependent, and their performance can vary significantly with visual or depth-based scene characteristics.
 
-It is also important to acknowledge that the dataset used for training and evaluation was collected in controlled, mock environments rather than actual underground tunnels. While the artificial rock faces and drilled holes were designed to simulate real mining conditions, they lacked the extreme darkness, dust, moisture, and structural complexity of true subterranean spaces. As such, these results likely overestimate the real-world accuracy of the models in operational underground mines. Furthermore, the models were not tuned on data captured in true underground environments, which may lead to reduced generalization when deployed in those scenarios. Addressing this limitation by collecting and labeling actual underground imagery is a critical step for future work to ensure the robustness and reliability of the detection system in its intended application domain.
+It is also important to note that the dataset used for training and evaluation was collected in controlled, mock environments rather than actual underground tunnels. While the artificial rock faces and drilled holes were designed to simulate real mining conditions, they lacked the extreme darkness, dust, moisture, and structural complexity of true subterranean spaces. As such, these results likely overestimate the real-world accuracy of the models in operational underground mines. Furthermore, the models were not tuned on data captured in true underground environments, which may lead to reduced generalization when deployed in those scenarios. Addressing this limitation by collecting and annotating actual underground imagery is a critical step for future work to ensure the robustness and reliability of the detection system in its intended application domain.
 
 \subsection{Localization Accuracy}
 
-To evaluate the localization accuracy of the system, controlled tests were conducted in a hallway with five man-made rock faces placed side by side along the wall, as shown in Figure \ref{fig:fakerocksnumbered}. Manually drilled holes and ArUco markers were affixed to the surfaces at precisely measured positions using a tape measure to serve as ground truth. During each run, the system aimed to detect and record the 3D positions of all visible holes and markers using the RGB-D camera, with global coordinates computed through camera-to-robot and odometry-based transformations. Detailed results are provided in \textbf{Appendix XX}.
+To evaluate the localization accuracy of the system, controlled tests were conducted in a hallway with five man-made rock faces placed side by side along the wall, as shown in Figure \ref{fig:fakerocksnumbered}. Manually drilled holes and ArUco markers were located on the surfaces at precisely measured positions using a tape measure to serve as ground truth. During each run, the system aimed to detect and record the 3D positions of all visible holes and markers using the RGB-D camera, with global coordinates computed through camera-to-robot and odometry-based transformations. Detailed results are provided in \textbf{Appendix XX}.
 
 \begin{figure}[H]
     \centering
@@ -352,25 +387,30 @@ The use of unique IDs is especially important in the context of navigation and l
 
 \subsection{Comparative Performance of YOLOv5 vs. YOLOv8 Models}
 
-To further optimize detection reliability in real-time inspection scenarios, both YOLOv5 and YOLOv8 models were trained and evaluated on the same RGB and depth datasets. While YOLOv5 served as the original baseline, YOLOv8 was introduced to test potential improvements in robustness, especially under challenging conditions such as fast motion or frame blur \cite{Terven2023ACR}. YOLOv8 introduces an updated architecture with improved detection head design and transformer-based enhancements that contribute to better generalization and faster convergence \cite{Terven2023ACR}.
+To further optimize detection reliability in real-time inspection scenarios, both YOLOv5 and YOLOv8 models were trained and evaluated on the same RGB and depth datasets. While YOLOv8 served as the original baseline, YOLOv5 was introduced to test potential improvements in robustness, especially under challenging conditions such as fast motion or frame blur \cite{Terven2023ACR}. YOLOv8 introduces an updated architecture with improved detection head design and transformer-based enhancements that contribute to better generalization and faster convergence \cite{Terven2023ACR}.
 
-The confusion matrices generated for each model reveal key performance differences. YOLOv8 achieved a higher recall, meaning it was better at identifying true holes, especially in frames where the robot was moving quickly or when the images were slightly blurred. However, this improvement came with a trade-off: YOLOv8 also showed a higher rate of false positives compared to YOLOv5. These false detections were typically associated with circular concaves or shadows on the rock face that visually resembled holes but were not actual blastholes.
-
-Precision-recall (P-R) analysis further supports this observation, as shown in Figure \ref{fig:PRrgbgraphs}. While YOLOv5 achieved a precision of approximately 93\% and recall of 78\%, YOLOv8 increased recall to around 94\%, but with a slight drop in precision to 88\%. This shift reflects YOLOv8's increased sensitivity, which is desirable in safety-critical or exploratory scenarios where missing a true hole is costlier than a false positive. However, in contexts requiring high confidence and minimal noise, more conservative outputs from YOLOv5 are still preferred.
+The confusion matrices generated for each model reveal key performance differences. YOLOv8 still achieved a higher recall, as shown in Figure \ref{fig:progress_results}, meaning it was better at identifying true holes, especially in frames where the robot was moving quickly or when the images were slightly blurred. However, this improvement came with a trade-off: YOLOv5 also showed a higher rate of false positives compared to YOLOv8. These false detections were typically associated with circular concaves or shadows on the rock face that visually resembled holes but were not actual blastholes. However, in contexts requiring high confidence and minimal noise, more conservative outputs from YOLOv8 are still preferred.
 
 \begin{figure}[H]
     \centering
-    \begin{minipage}[b]{0.48\textwidth}
-        \includegraphics[width=\textwidth]{Inspection/fig/PR_rgb_v5.png}
-    \end{minipage}
-    \begin{minipage}[b]{0.48\textwidth}
-        \includegraphics[width=\textwidth]{Inspection/fig/PR_rgb_v8.png}
-    \end{minipage}
-    \caption{The P-R graph for both YOLOv5 (left) and YOLOv8 (right) for the RGB model.}
-    \label{fig:PRrgbgraphs}
+    \includegraphics[width=0.95\linewidth]{Inspection/fig/results_depth_v8.png}
+    \caption{The various progress results during the training of the RGB model using YOLOv8.}
+    \label{fig:progress_results}
 \end{figure}
 
-Ultimately, the choice between YOLOv5 and YOLOv8 depends on the deployment context \cite{Li2024RGBDSLAMBO}. YOLOv8 offers better robustness in motion-heavy or visually degraded environments, making it ideal for real-time detection during autonomous movement. On the other hand, YOLOv5 remains valuable for applications where conservative detection and fewer false positives are preferred. These findings underscore the importance of detection models not only to the dataset but also to the operational dynamics of the robot platform.
+% \begin{figure}[H]
+%     \centering
+%     \begin{minipage}[b]{0.48\textwidth}
+%         \includegraphics[width=\textwidth]{Inspection/fig/PR_rgb_v5.png}
+%     \end{minipage}
+%     \begin{minipage}[b]{0.48\textwidth}
+%         \includegraphics[width=\textwidth]{Inspection/fig/PR_rgb_v8.png}
+%     \end{minipage}
+%     \caption{The P-R graph for both YOLOv5 (left) and YOLOv8 (right) for the RGB model.}
+%     \label{fig:PRrgbgraphs}
+% \end{figure}
+
+Ultimately, the choice between YOLOv5 and YOLOv8 depends on the deployment context \cite{Li2024RGBDSLAMBO}. YOLOv5 offers better robustness in visually degraded environments, making it ideal for real-time detection during autonomous movement. On the other hand, YOLOv8 remains valuable for applications where conservative detection and fewer false positives are preferred. These findings underscore the importance of detection models not only to the dataset but also to the operational dynamics of the robot platform.
 
 \subsection{Outputs and Visualization}
 

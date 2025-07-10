@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2025.5.19)  9 JUL 2025 17:21
+This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2025.5.19)  10 JUL 2025 18:00
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1566,150 +1566,159 @@ Package pdftex.def Info: Inspection/fig/marker_example1.jpg  used on input line 
 File: Inspection/fig/robot_axis.png Graphic file (type png)
 <use Inspection/fig/robot_axis.png>
 Package pdftex.def Info: Inspection/fig/robot_axis.png  used on input line 83.
-(pdftex.def)             Requested size: 204.85846pt x 183.2934pt.
+(pdftex.def)             Requested size: 195.75163pt x 175.1454pt.
 <Inspection/fig/robot_axis_rviz.jpeg, id=1592, 894.34125pt x 880.28876pt>
 File: Inspection/fig/robot_axis_rviz.jpeg Graphic file (type jpg)
 <use Inspection/fig/robot_axis_rviz.jpeg>
 Package pdftex.def Info: Inspection/fig/robot_axis_rviz.jpeg  used on input line 86.
-(pdftex.def)             Requested size: 204.85846pt x 201.62936pt.
+(pdftex.def)             Requested size: 195.75163pt x 192.67015pt.
  [86 <./Inspection/fig/robot_axis.png> <./Inspection/fig/robot_axis_rviz.jpeg>]
 <Inspection/fig/camera_frame.png, id=1604, 564.60938pt x 386.94562pt>
 File: Inspection/fig/camera_frame.png Graphic file (type png)
 <use Inspection/fig/camera_frame.png>
 Package pdftex.def Info: Inspection/fig/camera_frame.png  used on input line 109.
-(pdftex.def)             Requested size: 318.66948pt x 218.40031pt.
+(pdftex.def)             Requested size: 273.14923pt x 187.20195pt.
 <Inspection/fig/camera_tf.png, id=1606, 1003.49907pt x 398.99063pt>
 File: Inspection/fig/camera_tf.png Graphic file (type png)
 <use Inspection/fig/camera_tf.png>
 Package pdftex.def Info: Inspection/fig/camera_tf.png  used on input line 120.
 (pdftex.def)             Requested size: 432.48051pt x 171.95834pt.
- [87 <./Inspection/fig/camera_frame.png>] [88 <./Inspection/fig/camera_tf.png>]
-<Inspection/fig/confmat_real1.png, id=1622, 591.71063pt x 341.02406pt>
+ [87 <./Inspection/fig/camera_frame.png> <./Inspection/fig/camera_tf.png>] [88]
+<Inspection/fig/confmat_real1.png, id=1624, 591.71063pt x 341.02406pt>
 File: Inspection/fig/confmat_real1.png Graphic file (type png)
 <use Inspection/fig/confmat_real1.png>
 Package pdftex.def Info: Inspection/fig/confmat_real1.png  used on input line 149.
-(pdftex.def)             Requested size: 364.19667pt x 209.90286pt.
- [89 <./Inspection/fig/confmat_real1.png>]
-<Inspection/fig/panel1.png, id=1631, 1043.9pt x 583.17876pt>
+(pdftex.def)             Requested size: 355.08984pt x 204.65764pt.
+LaTeX Font Info:    Font shape `T1/Caladea-TLF/m/n' will be
+(Font)              scaled to size 7.68005pt on input line 157.
+LaTeX Font Info:    Font shape `T1/Caladea-TLF/m/n' will be
+(Font)              scaled to size 5.76004pt on input line 157.
+<Inspection/fig/rgb_v8_confusion_matrix.png, id=1626, 725.71124pt x 634.37pt>
+File: Inspection/fig/rgb_v8_confusion_matrix.png Graphic file (type png)
+<use Inspection/fig/rgb_v8_confusion_matrix.png>
+Package pdftex.def Info: Inspection/fig/rgb_v8_confusion_matrix.png  used on input line 174.
+(pdftex.def)             Requested size: 218.51521pt x 191.0094pt.
+<Inspection/fig/depth_v8_confusion_matrix.png, id=1627, 723.70375pt x 628.3475pt>
+File: Inspection/fig/depth_v8_confusion_matrix.png Graphic file (type png)
+<use Inspection/fig/depth_v8_confusion_matrix.png>
+Package pdftex.def Info: Inspection/fig/depth_v8_confusion_matrix.png  used on input line 177.
+(pdftex.def)             Requested size: 218.51521pt x 189.72334pt.
+ [89 <./Inspection/fig/confmat_real1.png>] [90 <./Inspection/fig/rgb_v8_confusion_matrix.png> <./Inspection/fig/depth_v8_confusion_matrix.png>]
+<Inspection/fig/panel1.png, id=1648, 1043.9pt x 583.17876pt>
 File: Inspection/fig/panel1.png Graphic file (type png)
 <use Inspection/fig/panel1.png>
-Package pdftex.def Info: Inspection/fig/panel1.png  used on input line 167.
+Package pdftex.def Info: Inspection/fig/panel1.png  used on input line 202.
 (pdftex.def)             Requested size: 218.51521pt x 122.07071pt.
-<Inspection/fig/panel2.png, id=1632, 1043.9pt x 583.17876pt>
+<Inspection/fig/panel2.png, id=1649, 1043.9pt x 583.17876pt>
 File: Inspection/fig/panel2.png Graphic file (type png)
 <use Inspection/fig/panel2.png>
-Package pdftex.def Info: Inspection/fig/panel2.png  used on input line 170.
+Package pdftex.def Info: Inspection/fig/panel2.png  used on input line 205.
 (pdftex.def)             Requested size: 218.51521pt x 122.07071pt.
-<Inspection/fig/panel3.png, id=1633, 1043.9pt x 583.17876pt>
+<Inspection/fig/panel3.png, id=1650, 1043.9pt x 583.17876pt>
 File: Inspection/fig/panel3.png Graphic file (type png)
 <use Inspection/fig/panel3.png>
-Package pdftex.def Info: Inspection/fig/panel3.png  used on input line 176.
+Package pdftex.def Info: Inspection/fig/panel3.png  used on input line 211.
 (pdftex.def)             Requested size: 218.51521pt x 122.07071pt.
-<Inspection/fig/panel4.png, id=1634, 1043.9pt x 583.17876pt>
+<Inspection/fig/panel4.png, id=1651, 1043.9pt x 583.17876pt>
 File: Inspection/fig/panel4.png Graphic file (type png)
 <use Inspection/fig/panel4.png>
-Package pdftex.def Info: Inspection/fig/panel4.png  used on input line 179.
+Package pdftex.def Info: Inspection/fig/panel4.png  used on input line 214.
 (pdftex.def)             Requested size: 218.51521pt x 122.07071pt.
- [90]
-<Inspection/fig/panel5.png, id=1640, 1041.8925pt x 587.19376pt>
+<Inspection/fig/panel5.png, id=1652, 1041.8925pt x 587.19376pt>
 File: Inspection/fig/panel5.png Graphic file (type png)
 <use Inspection/fig/panel5.png>
-Package pdftex.def Info: Inspection/fig/panel5.png  used on input line 187.
+Package pdftex.def Info: Inspection/fig/panel5.png  used on input line 222.
 (pdftex.def)             Requested size: 250.38564pt x 141.10857pt.
-<Inspection/fig/hole_marker_fr2.png, id=1642, 1284.8pt x 722.7pt>
+ [91 <./Inspection/fig/panel1.png> <./Inspection/fig/panel2.png> <./Inspection/fig/panel3.png> <./Inspection/fig/panel4.png>]
+<Inspection/fig/hole_marker_fr2.png, id=1664, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr2.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr2.png>
-Package pdftex.def Info: Inspection/fig/hole_marker_fr2.png  used on input line 199.
+Package pdftex.def Info: Inspection/fig/hole_marker_fr2.png  used on input line 234.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr1.png, id=1643, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr1.png, id=1665, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr1.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr1.png>
-Package pdftex.def Info: Inspection/fig/hole_marker_fr1.png  used on input line 202.
+Package pdftex.def Info: Inspection/fig/hole_marker_fr1.png  used on input line 237.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr3.png, id=1644, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr3.png, id=1666, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr3.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr3.png>
-Package pdftex.def Info: Inspection/fig/hole_marker_fr3.png  used on input line 208.
+Package pdftex.def Info: Inspection/fig/hole_marker_fr3.png  used on input line 243.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr4.png, id=1645, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr4.png, id=1667, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr4.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr4.png>
-Package pdftex.def Info: Inspection/fig/hole_marker_fr4.png  used on input line 211.
+Package pdftex.def Info: Inspection/fig/hole_marker_fr4.png  used on input line 246.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr5.png, id=1646, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr5.png, id=1668, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr5.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr5.png>
-Package pdftex.def Info: Inspection/fig/hole_marker_fr5.png  used on input line 218.
+Package pdftex.def Info: Inspection/fig/hole_marker_fr5.png  used on input line 253.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr6.png, id=1647, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr6.png, id=1669, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr6.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr6.png>
-Package pdftex.def Info: Inspection/fig/hole_marker_fr6.png  used on input line 222.
+Package pdftex.def Info: Inspection/fig/hole_marker_fr6.png  used on input line 257.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
- [91 <./Inspection/fig/panel1.png> <./Inspection/fig/panel2.png> <./Inspection/fig/panel3.png> <./Inspection/fig/panel4.png> <./Inspection/fig/panel5.png>]
-<Inspection/fig/hallwaymap2.png, id=1660, 531.9875pt x 861.2175pt>
+ [92 <./Inspection/fig/panel5.png> <./Inspection/fig/hole_marker_fr2.png (PNG copy)> <./Inspection/fig/hole_marker_fr1.png (PNG copy)> <./Inspection/fig/hole_marker_fr3.png (PNG copy)> <./Inspection/fig/hole_marker_fr4.png (PNG copy)> <./Inspection/fig/hole_marker_fr5.png (PNG copy)> <./Inspection/fig/hole_marker_fr6.png (PNG copy)>]
+<Inspection/fig/hallwaymap2.png, id=1678, 531.9875pt x 861.2175pt>
 File: Inspection/fig/hallwaymap2.png Graphic file (type png)
 <use Inspection/fig/hallwaymap2.png>
-Package pdftex.def Info: Inspection/fig/hallwaymap2.png  used on input line 236.
+Package pdftex.def Info: Inspection/fig/hallwaymap2.png  used on input line 271.
 (pdftex.def)             Requested size: 150.23138pt x 243.20241pt.
-<Inspection/fig/realhallway2.png, id=1661, 508.90125pt x 819.06pt>
+<Inspection/fig/realhallway2.png, id=1679, 508.90125pt x 819.06pt>
 File: Inspection/fig/realhallway2.png Graphic file (type png)
 <use Inspection/fig/realhallway2.png>
-Package pdftex.def Info: Inspection/fig/realhallway2.png  used on input line 239.
+Package pdftex.def Info: Inspection/fig/realhallway2.png  used on input line 274.
 (pdftex.def)             Requested size: 150.23138pt x 241.79558pt.
-<Inspection/fig/odompaths.jpg, id=1662, 533.995pt x 917.4275pt>
+<Inspection/fig/odompaths.jpg, id=1680, 533.995pt x 917.4275pt>
 File: Inspection/fig/odompaths.jpg Graphic file (type jpg)
 <use Inspection/fig/odompaths.jpg>
-Package pdftex.def Info: Inspection/fig/odompaths.jpg  used on input line 242.
+Package pdftex.def Info: Inspection/fig/odompaths.jpg  used on input line 277.
 (pdftex.def)             Requested size: 150.23138pt x 258.09584pt.
- [92 <./Inspection/fig/hole_marker_fr2.png (PNG copy)> <./Inspection/fig/hole_marker_fr1.png (PNG copy)> <./Inspection/fig/hole_marker_fr3.png (PNG copy)> <./Inspection/fig/hole_marker_fr4.png (PNG copy)> <./Inspection/fig/hole_marker_fr5.png (PNG copy)> <./Inspection/fig/hole_marker_fr6.png (PNG copy)>] [93 <./Inspection/fig/hallwaymap2.png> <./Inspection/fig/realhallway2.png> <./Inspection/fig/odompaths.jpg>]
-Overfull \hbox (4.06303pt too wide) in paragraph at lines 278--296
+ [93 <./Inspection/fig/hallwaymap2.png> <./Inspection/fig/realhallway2.png> <./Inspection/fig/odompaths.jpg>]
+Overfull \hbox (4.06303pt too wide) in paragraph at lines 313--331
  [][] 
  []
 
 [94] [95]
-<Inspection/fig/testmarkerrgb.jpeg, id=1688, 1133.23375pt x 718.685pt>
+<Inspection/fig/testmarkerrgb.jpeg, id=1701, 1133.23375pt x 718.685pt>
 File: Inspection/fig/testmarkerrgb.jpeg Graphic file (type jpg)
 <use Inspection/fig/testmarkerrgb.jpeg>
-Package pdftex.def Info: Inspection/fig/testmarkerrgb.jpeg  used on input line 309.
+Package pdftex.def Info: Inspection/fig/testmarkerrgb.jpeg  used on input line 344.
 (pdftex.def)             Requested size: 216.24373pt x 137.13277pt.
-<Inspection/fig/testmarkerrviz.jpeg, id=1689, 831.105pt x 520.94624pt>
+<Inspection/fig/testmarkerrviz.jpeg, id=1702, 831.105pt x 520.94624pt>
 File: Inspection/fig/testmarkerrviz.jpeg Graphic file (type jpg)
 <use Inspection/fig/testmarkerrviz.jpeg>
-Package pdftex.def Info: Inspection/fig/testmarkerrviz.jpeg  used on input line 312.
+Package pdftex.def Info: Inspection/fig/testmarkerrviz.jpeg  used on input line 347.
 (pdftex.def)             Requested size: 220.79367pt x 138.3919pt.
-<Inspection/fig/markersonmap.jpeg, id=1691, 1067.99pt x 500.87125pt>
+<Inspection/fig/markersonmap.jpeg, id=1704, 1067.99pt x 500.87125pt>
 File: Inspection/fig/markersonmap.jpeg Graphic file (type jpg)
 <use Inspection/fig/markersonmap.jpeg>
-Package pdftex.def Info: Inspection/fig/markersonmap.jpeg  used on input line 322.
+Package pdftex.def Info: Inspection/fig/markersonmap.jpeg  used on input line 357.
 (pdftex.def)             Requested size: 341.43307pt x 160.12921pt.
  [96 <./Inspection/fig/testmarkerrgb.jpeg> <./Inspection/fig/testmarkerrviz.jpeg> <./Inspection/fig/markersonmap.jpeg>]
-<Inspection/fig/beforemerge.jpeg, id=1699, 1267.73625pt x 634.37pt>
+<Inspection/fig/beforemerge.jpeg, id=1712, 1267.73625pt x 634.37pt>
 File: Inspection/fig/beforemerge.jpeg Graphic file (type jpg)
 <use Inspection/fig/beforemerge.jpeg>
-Package pdftex.def Info: Inspection/fig/beforemerge.jpeg  used on input line 342.
+Package pdftex.def Info: Inspection/fig/beforemerge.jpeg  used on input line 377.
 (pdftex.def)             Requested size: 223.07211pt x 111.61655pt.
-<Inspection/fig/aftermerge.jpeg, id=1700, 867.24pt x 453.695pt>
+<Inspection/fig/aftermerge.jpeg, id=1713, 867.24pt x 453.695pt>
 File: Inspection/fig/aftermerge.jpeg Graphic file (type jpg)
 <use Inspection/fig/aftermerge.jpeg>
-Package pdftex.def Info: Inspection/fig/aftermerge.jpeg  used on input line 345.
+Package pdftex.def Info: Inspection/fig/aftermerge.jpeg  used on input line 380.
 (pdftex.def)             Requested size: 213.96529pt x 111.93506pt.
  [97 <./Inspection/fig/beforemerge.jpeg> <./Inspection/fig/aftermerge.jpeg>]
-<Inspection/fig/PR_rgb_v5.png, id=1709, 379.4175pt x 372.64218pt>
-File: Inspection/fig/PR_rgb_v5.png Graphic file (type png)
-<use Inspection/fig/PR_rgb_v5.png>
-Package pdftex.def Info: Inspection/fig/PR_rgb_v5.png  used on input line 364.
-(pdftex.def)             Requested size: 218.51521pt x 214.61443pt.
-<Inspection/fig/PR_rgb_v8.png, id=1710, 377.15906pt x 368.87813pt>
-File: Inspection/fig/PR_rgb_v8.png Graphic file (type png)
-<use Inspection/fig/PR_rgb_v8.png>
-Package pdftex.def Info: Inspection/fig/PR_rgb_v8.png  used on input line 367.
-(pdftex.def)             Requested size: 218.51521pt x 213.71304pt.
- [98 <./Inspection/fig/PR_rgb_v5.png> <./Inspection/fig/PR_rgb_v8.png>]
-<Inspection/fig/csv_marker1.png, id=1722, 755.82375pt x 424.58624pt>
+<Inspection/fig/results_depth_v8.png, id=1722, 867.24pt x 433.62pt>
+File: Inspection/fig/results_depth_v8.png Graphic file (type png)
+<use Inspection/fig/results_depth_v8.png>
+Package pdftex.def Info: Inspection/fig/results_depth_v8.png  used on input line 396.
+(pdftex.def)             Requested size: 432.48051pt x 216.24045pt.
+ [98 <./Inspection/fig/results_depth_v8.png>]
+<Inspection/fig/csv_marker1.png, id=1733, 755.82375pt x 424.58624pt>
 File: Inspection/fig/csv_marker1.png Graphic file (type png)
 <use Inspection/fig/csv_marker1.png>
-Package pdftex.def Info: Inspection/fig/csv_marker1.png  used on input line 385.
+Package pdftex.def Info: Inspection/fig/csv_marker1.png  used on input line 425.
 (pdftex.def)             Requested size: 341.43307pt x 191.8006pt.
  [99 <./Inspection/fig/csv_marker1.png>]) (./conclusion/conclusion.tex [100]
 Chapter 7.
@@ -1752,21 +1761,21 @@ See the caption package documentation for explanation.
 
 ] (./stellenbosch_ee_report.aux)
 Package rerunfilecheck Info: File `stellenbosch_ee_report.out' has not changed.
-(rerunfilecheck)             Checksum: 223738170B0A39E52C0FBC931ACBEA05;12577.
+(rerunfilecheck)             Checksum: C780AA22316EAF1FC581843A91CAC648;12577.
  ) 
 Here is how much of TeX's memory you used:
- 35384 strings out of 479142
- 723042 string characters out of 5875662
- 968169 words of memory out of 5000000
- 51901 multiletter control sequences out of 15000+600000
- 610056 words of font info for 341 fonts, out of 8000000 for 9000
+ 35411 strings out of 479142
+ 723934 string characters out of 5875662
+ 971478 words of memory out of 5000000
+ 51915 multiletter control sequences out of 15000+600000
+ 617720 words of font info for 347 fonts, out of 8000000 for 9000
  725 hyphenation exceptions out of 8191
  99i,15n,117p,1457b,969s stack positions out of 5000i,500n,10000p,200000b,80000s
 {/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/caladea/cld_cb3g7n.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/caladea/cld_fjy5hl.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/carlito/crlt_csjzgd.enc}</usr/share/texlive/texmf-dist/fonts/type1/huerta/caladea/Caladea-Bold.pfb></usr/share/texlive/texmf-dist/fonts/type1/huerta/caladea/Caladea-Italic.pfb></usr/share/texlive/texmf-dist/fonts/type1/huerta/caladea/Caladea-Regular.pfb></usr/share/texlive/texmf-dist/fonts/type1/typoland/carlito/Carlito-Bold.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi12.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi8.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb>
-Output written on stellenbosch_ee_report.pdf (124 pages, 36331028 bytes).
+Output written on stellenbosch_ee_report.pdf (124 pages, 36571700 bytes).
 PDF statistics:
- 2036 PDF objects out of 2073 (max. 8388607)
- 1679 compressed objects within 17 object streams
- 415 named destinations out of 1000 (max. 500000)
- 68332 words of extra memory for PDF output out of 74296 (max. 10000000)
+ 2047 PDF objects out of 2073 (max. 8388607)
+ 1688 compressed objects within 17 object streams
+ 419 named destinations out of 1000 (max. 500000)
+ 72433 words of extra memory for PDF output out of 74296 (max. 10000000)
 
