@@ -19,76 +19,77 @@
 \contentsline {section}{\numberline {2.2}Robotic Platforms}{12}{section.2.2}%
 \contentsline {subsection}{\numberline {2.2.1}Various Platforms}{12}{subsection.2.2.1}%
 \contentsline {subsection}{\numberline {2.2.2}Wheeled Robotics}{14}{subsection.2.2.2}%
-\contentsline {section}{\numberline {2.3}Sensor Pack}{16}{section.2.3}%
-\contentsline {subsection}{\numberline {2.3.1}RGB Camera}{17}{subsection.2.3.1}%
-\contentsline {subsection}{\numberline {2.3.2}RGB-D Camera}{18}{subsection.2.3.2}%
-\contentsline {subsection}{\numberline {2.3.3}IMU}{20}{subsection.2.3.3}%
-\contentsline {subsection}{\numberline {2.3.4}3D LiDAR}{22}{subsection.2.3.4}%
-\contentsline {subsection}{\numberline {2.3.5}2D LiDAR}{23}{subsection.2.3.5}%
-\contentsline {subsection}{\numberline {2.3.6}Rotating 2D LiDAR}{25}{subsection.2.3.6}%
-\contentsline {section}{\numberline {2.4}Algorithms}{26}{section.2.4}%
-\contentsline {subsection}{\numberline {2.4.1}SLAM}{27}{subsection.2.4.1}%
-\contentsline {subsection}{\numberline {2.4.2}Sensor Fusion}{28}{subsection.2.4.2}%
-\contentsline {subsection}{\numberline {2.4.3}Navigation and Exploration}{29}{subsection.2.4.3}%
-\contentsline {subsection}{\numberline {2.4.4}Feature Identification}{31}{subsection.2.4.4}%
-\contentsline {subsection}{\numberline {2.4.5}Object Detection}{33}{subsection.2.4.5}%
-\contentsline {section}{\numberline {2.5}Underground Robots}{35}{section.2.5}%
-\contentsline {chapter}{\numberline {3}Methodology}{38}{chapter.3}%
-\contentsline {section}{\numberline {3.1}System Overview}{38}{section.3.1}%
-\contentsline {subsection}{\numberline {3.1.1}Hardware Platform}{38}{subsection.3.1.1}%
-\contentsline {subsection}{\numberline {3.1.2}Hardware Setup}{41}{subsection.3.1.2}%
-\contentsline {section}{\numberline {3.2}Software Architecture}{42}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Simulation Environment}{42}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Experimental Setup}{44}{section.3.4}%
-\contentsline {section}{\numberline {3.5}Summary}{46}{section.3.5}%
-\contentsline {chapter}{\numberline {4}Development of a 3D LiDAR: Rotating 2D LiDAR}{47}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Design Motivation}{47}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Simulation}{48}{section.4.2}%
-\contentsline {subsection}{\numberline {4.2.1}Kinematic Model}{48}{subsection.4.2.1}%
-\contentsline {subsection}{\numberline {4.2.2}System Simulation}{50}{subsection.4.2.2}%
-\contentsline {subsubsection}{Variation of Pivoting Angles}{51}{subsubsection*.44}%
-\contentsline {subsubsection}{Variation of Rotating Speed}{54}{subsubsection*.52}%
-\contentsline {subsubsection}{Variation of Moving Speed}{55}{subsubsection*.56}%
-\contentsline {section}{\numberline {4.3}Prototype Development}{56}{section.4.3}%
-\contentsline {subsection}{\numberline {4.3.1}Mechanical Design}{56}{subsection.4.3.1}%
-\contentsline {subsection}{\numberline {4.3.2}Electrical Design}{59}{subsection.4.3.2}%
-\contentsline {subsection}{\numberline {4.3.3}Programming and Integration}{61}{subsection.4.3.3}%
-\contentsline {section}{\numberline {4.4}Testing Results}{61}{section.4.4}%
-\contentsline {subsection}{\numberline {4.4.1}Transform Broadcasting}{61}{subsection.4.4.1}%
-\contentsline {subsection}{\numberline {4.4.2}Static Testing}{62}{subsection.4.4.2}%
-\contentsline {section}{\numberline {4.5}Summary}{64}{section.4.5}%
-\contentsline {chapter}{\numberline {5}Mapping and Autonomous Exploration}{65}{chapter.5}%
-\contentsline {section}{\numberline {5.1}2D SLAM}{65}{section.5.1}%
-\contentsline {subsection}{\numberline {5.1.1}2D SLAM Algorithms}{66}{subsection.5.1.1}%
-\contentsline {subsection}{\numberline {5.1.2}2D Mapping Tests}{68}{subsection.5.1.2}%
-\contentsline {section}{\numberline {5.2}3D SLAM}{71}{section.5.2}%
-\contentsline {subsection}{\numberline {5.2.1}3D SLAM Algorithms}{71}{subsection.5.2.1}%
-\contentsline {subsection}{\numberline {5.2.2}3D Mapping Tests}{73}{subsection.5.2.2}%
-\contentsline {section}{\numberline {5.3}Autonomous Exploration}{74}{section.5.3}%
-\contentsline {subsection}{\numberline {5.3.1}Frontier-Based Exploration}{75}{subsection.5.3.1}%
-\contentsline {subsubsection}{Frontier Detection}{75}{subsubsection*.77}%
-\contentsline {subsubsection}{Goal Selection}{76}{subsubsection*.78}%
-\contentsline {subsubsection}{Navigation Execution}{77}{subsubsection*.80}%
-\contentsline {subsubsection}{Iterative Exploration}{77}{subsubsection*.81}%
-\contentsline {subsection}{\numberline {5.3.2}Frontier-based Exploration Tests}{78}{subsection.5.3.2}%
-\contentsline {section}{\numberline {5.4}Summary}{80}{section.5.4}%
-\contentsline {chapter}{\numberline {6}Feature Identification and Inspection}{81}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Blasthole Detection}{81}{section.6.1}%
-\contentsline {subsection}{\numberline {6.1.1}Dataset and Training Data}{82}{subsection.6.1.1}%
-\contentsline {subsection}{\numberline {6.1.2}Overlapping Detection Fusion}{83}{subsection.6.1.2}%
-\contentsline {section}{\numberline {6.2}ArUco Marker Detection}{84}{section.6.2}%
-\contentsline {section}{\numberline {6.3}Coordinates Transformation}{86}{section.6.3}%
-\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{86}{subsection.6.3.1}%
-\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{88}{subsection.6.3.2}%
-\contentsline {section}{\numberline {6.4}Testing and Results}{88}{section.6.4}%
-\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{88}{subsection.6.4.1}%
-\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{91}{subsection.6.4.2}%
-\contentsline {subsection}{\numberline {6.4.3}3D Map Validation using RTAB-Map}{95}{subsection.6.4.3}%
-\contentsline {subsection}{\numberline {6.4.4}Merging Strategies}{97}{subsection.6.4.4}%
-\contentsline {subsection}{\numberline {6.4.5}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{98}{subsection.6.4.5}%
-\contentsline {subsection}{\numberline {6.4.6}Outputs and Visualization}{99}{subsection.6.4.6}%
-\contentsline {section}{\numberline {6.5}Summary}{100}{section.6.5}%
-\contentsline {chapter}{\numberline {7}Conclusion}{101}{chapter.7}%
+\contentsline {subsection}{\numberline {2.2.3}Underground Robots}{16}{subsection.2.2.3}%
+\contentsline {section}{\numberline {2.3}Sensor Pack}{19}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}RGB Camera}{20}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}RGB-D Camera}{21}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}IMU}{23}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}3D LiDAR}{24}{subsection.2.3.4}%
+\contentsline {subsection}{\numberline {2.3.5}2D LiDAR}{25}{subsection.2.3.5}%
+\contentsline {subsection}{\numberline {2.3.6}Rotating 2D LiDAR}{27}{subsection.2.3.6}%
+\contentsline {section}{\numberline {2.4}Algorithms}{28}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}SLAM}{29}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Sensor Fusion}{31}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.4.3}Navigation and Exploration}{32}{subsection.2.4.3}%
+\contentsline {subsection}{\numberline {2.4.4}Feature Identification}{33}{subsection.2.4.4}%
+\contentsline {subsection}{\numberline {2.4.5}Object Detection}{35}{subsection.2.4.5}%
+\contentsline {chapter}{\numberline {3}Methodology}{37}{chapter.3}%
+\contentsline {section}{\numberline {3.1}System Overview}{37}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Hardware Platform}{37}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Hardware Setup}{40}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}Software Architecture}{41}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Simulation Environment}{41}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Experimental Setup}{43}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Summary}{45}{section.3.5}%
+\contentsline {chapter}{\numberline {4}Development of a 3D LiDAR: Rotating 2D LiDAR}{46}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Design Motivation}{46}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Simulation}{47}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Kinematic Model}{47}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}System Simulation}{49}{subsection.4.2.2}%
+\contentsline {subsubsection}{Variation of Pivoting Angles}{50}{subsubsection*.44}%
+\contentsline {subsubsection}{Variation of Rotating Speed}{53}{subsubsection*.52}%
+\contentsline {subsubsection}{Variation of Moving Speed}{54}{subsubsection*.56}%
+\contentsline {section}{\numberline {4.3}Prototype Development}{55}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Mechanical Design}{55}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Electrical Design}{58}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}Programming and Integration}{60}{subsection.4.3.3}%
+\contentsline {section}{\numberline {4.4}Testing Results}{60}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Transform Broadcasting}{60}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Static Testing}{61}{subsection.4.4.2}%
+\contentsline {section}{\numberline {4.5}Summary}{63}{section.4.5}%
+\contentsline {chapter}{\numberline {5}Mapping and Autonomous Exploration}{64}{chapter.5}%
+\contentsline {section}{\numberline {5.1}2D SLAM}{64}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}2D SLAM Algorithms}{65}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}2D Mapping Tests}{67}{subsection.5.1.2}%
+\contentsline {section}{\numberline {5.2}3D SLAM}{70}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}3D SLAM Algorithms}{70}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}3D Mapping Tests}{72}{subsection.5.2.2}%
+\contentsline {section}{\numberline {5.3}Autonomous Exploration}{73}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Frontier-Based Exploration}{74}{subsection.5.3.1}%
+\contentsline {subsubsection}{Frontier Detection}{74}{subsubsection*.77}%
+\contentsline {subsubsection}{Goal Selection}{75}{subsubsection*.78}%
+\contentsline {subsubsection}{Navigation Execution}{76}{subsubsection*.80}%
+\contentsline {subsubsection}{Iterative Exploration}{76}{subsubsection*.81}%
+\contentsline {subsection}{\numberline {5.3.2}Frontier-based Exploration Tests}{77}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}Summary}{79}{section.5.4}%
+\contentsline {chapter}{\numberline {6}Feature Identification and Inspection}{80}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Blasthole Detection}{80}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Dataset and Training Data}{81}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}Overlapping Detection Fusion}{82}{subsection.6.1.2}%
+\contentsline {section}{\numberline {6.2}ArUco Marker Detection}{83}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Coordinates Transformation}{85}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{85}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{87}{subsection.6.3.2}%
+\contentsline {section}{\numberline {6.4}Testing and Results}{87}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{87}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{90}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}3D Map Validation using RTAB-Map}{94}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Merging Strategies}{96}{subsection.6.4.4}%
+\contentsline {subsection}{\numberline {6.4.5}Comparative Performance of YOLOv5 vs. YOLOv8 Models}{97}{subsection.6.4.5}%
+\contentsline {subsection}{\numberline {6.4.6}Outputs and Visualization}{98}{subsection.6.4.6}%
+\contentsline {section}{\numberline {6.5}Summary}{99}{section.6.5}%
+\contentsline {chapter}{\numberline {7}Discussion}{100}{chapter.7}%
+\contentsline {chapter}{\numberline {8}Conclusion}{101}{chapter.8}%
 \contentsline {chapter}{Bibliography}{102}{chapter*.104}%
 \contentsline {chapter}{\numberline {A}Project Planning Schedule}{112}{appendix.A}%
 \contentsline {chapter}{\numberline {B}Outcomes Compliance}{113}{appendix.B}%

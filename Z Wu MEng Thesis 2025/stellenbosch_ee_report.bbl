@@ -324,6 +324,34 @@ H.~Docs, ``Modular ugv for mixed indoor and outdoor applications,'' 2025,
   \url{https://husarion.com/manuals/lynx/overview/}
 \BIBentrySTDinterwordspacing
 
+\bibitem{Menendez2018}
+E.~Menendez, J.~Victores, R.~Montero, S.~Martinez, and C.~Balaguer, ``Tunnel
+  structural inspection and assessment using an autonomous robotic system,''
+  \emph{Automation in Construction}, vol.~87, pp. 117--126, 03 2018.
+
+\bibitem{Kim2023DevelopmentOA}
+\BIBentryALTinterwordspacing
+H.~Kim and Y.~Choi, ``Development of autonomous driving patrol robot for
+  improving underground mine safety,'' \emph{Applied Sciences}, 2023. [Online].
+  Available: \url{https://doi.org/10.3390/app13063717}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Green2012UndergroundMR}
+\BIBentryALTinterwordspacing
+J.~J. Green, ``Underground mining robot: A csir project,'' \emph{2012 IEEE
+  International Symposium on Safety, Security, and Rescue Robotics (SSRR)}, pp.
+  1--6, 2012. [Online]. Available:
+  \url{https://doi.org/10.1109/SSRR.2012.6523868}
+\BIBentrySTDinterwordspacing
+
+\bibitem{ros2cite}
+\BIBentryALTinterwordspacing
+S.~Macenski, T.~Foote, B.~Gerkey, C.~Lalancette, and W.~Woodall, ``Robot
+  operating system 2: Design, architecture, and uses in the wild,''
+  \emph{Science Robotics}, vol.~7, no.~66, p. eabm6074, 2022. [Online].
+  Available: \url{https://www.science.org/doi/abs/10.1126/scirobotics.abm6074}
+\BIBentrySTDinterwordspacing
+
 \bibitem{Servi2024ComparativeEO}
 \BIBentryALTinterwordspacing
 M.~Servi, A.~Profili, R.~Furferi, and Y.~Volpe, ``Comparative evaluation of
@@ -590,14 +618,6 @@ T.~M. S.~Macenski, ``From the desks of ros maintainers: A survey of modern and
   capable mobile robotics algorithms in the robot operating system 2,''
   \emph{Robotics and Autonomous Systems}, 2023.
 
-\bibitem{ros2cite}
-\BIBentryALTinterwordspacing
-S.~Macenski, T.~Foote, B.~Gerkey, C.~Lalancette, and W.~Woodall, ``Robot
-  operating system 2: Design, architecture, and uses in the wild,''
-  \emph{Science Robotics}, vol.~7, no.~66, p. eabm6074, 2022. [Online].
-  Available: \url{https://www.science.org/doi/abs/10.1126/scirobotics.abm6074}
-\BIBentrySTDinterwordspacing
-
 \bibitem{topiwala2018frontierbasedexplorationautonomous}
 \BIBentryALTinterwordspacing
 A.~Topiwala, P.~Inani, and A.~Kathpal, ``Frontier based exploration for
@@ -672,26 +692,6 @@ M.~Al-Dory, ``Perception methods for hole detection in mining,'' \emph{Umea
 S.~Pan, Z.~Tian, Y.~Qin, Z.~Yue, and T.~Yu, ``Intelligent blasthole detection
   of roadway working face based on improved yolov7 network,'' \emph{Applied
   Sciences}, vol.~13, p. 6587, 05 2023.
-
-\bibitem{Menendez2018}
-E.~Menendez, J.~Victores, R.~Montero, S.~Martinez, and C.~Balaguer, ``Tunnel
-  structural inspection and assessment using an autonomous robotic system,''
-  \emph{Automation in Construction}, vol.~87, pp. 117--126, 03 2018.
-
-\bibitem{Kim2023DevelopmentOA}
-\BIBentryALTinterwordspacing
-H.~Kim and Y.~Choi, ``Development of autonomous driving patrol robot for
-  improving underground mine safety,'' \emph{Applied Sciences}, 2023. [Online].
-  Available: \url{https://doi.org/10.3390/app13063717}
-\BIBentrySTDinterwordspacing
-
-\bibitem{Green2012UndergroundMR}
-\BIBentryALTinterwordspacing
-J.~J. Green, ``Underground mining robot: A csir project,'' \emph{2012 IEEE
-  International Symposium on Safety, Security, and Rescue Robotics (SSRR)}, pp.
-  1--6, 2012. [Online]. Available:
-  \url{https://doi.org/10.1109/SSRR.2012.6523868}
-\BIBentrySTDinterwordspacing
 
 \bibitem{SystemsMegacavern}
 \BIBentryALTinterwordspacing

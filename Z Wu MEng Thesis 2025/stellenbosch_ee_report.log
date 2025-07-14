@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2025.5.19)  10 JUL 2025 18:00
+This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2025.5.19)  14 JUL 2025 11:43
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -904,7 +904,7 @@ LaTeX Info: Redefining \nameref on input line 119.
 \openout4 = `stellenbosch_ee_report.out'.
 
  (./frontmatter/title_page.tex
-<frontmatter/fig//stb-thesis-frntp.pdf, id=344, 597.50786pt x 845.04686pt>
+<frontmatter/fig//stb-thesis-frntp.pdf, id=348, 597.50786pt x 845.04686pt>
 File: frontmatter/fig//stb-thesis-frntp.pdf Graphic file (type pdf)
 <use frontmatter/fig//stb-thesis-frntp.pdf>
 Package pdftex.def Info: frontmatter/fig//stb-thesis-frntp.pdf  used on input line 7.
@@ -994,12 +994,7 @@ LaTeX Font Info:    Font shape `T1/Carlito-LF/b/n' will be
 (Font)              scaled to size 11.52008pt on input line 2.
  [6
 
-] [7]
-Overfull \hbox (1.29018pt too wide) detected at line 90
- [][][]\T1/Caladea-TLF/m/n/12 100[][]
- []
-
-)
+] [7])
 \tf@toc=\write5
 \openout5 = `stellenbosch_ee_report.toc'.
 
@@ -1025,7 +1020,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 39--131
 
 [10] (./introduction/introduction.tex
 Chapter 1.
-<introduction/fig/Digging-Deeper-Exploring-the-Fascinating-World-of-Underground-Mining-and-Exploration.jpg, id=583, 1003.75pt x 669.50125pt>
+<introduction/fig/Digging-Deeper-Exploring-the-Fascinating-World-of-Underground-Mining-and-Exploration.jpg, id=589, 1003.75pt x 669.50125pt>
 File: introduction/fig/Digging-Deeper-Exploring-the-Fascinating-World-of-Underground-Mining-and-Exploration.jpg Graphic file (type jpg)
 <use introduction/fig/Digging-Deeper-Exploring-the-Fascinating-World-of-Underground-Mining-and-Exploration.jpg>
 Package pdftex.def Info: introduction/fig/Digging-Deeper-Exploring-the-Fascinating-World-of-Underground-Mining-and-Exploration.jpg  used on input line 10.
@@ -1041,19 +1036,19 @@ LaTeX Font Info:    Font shape `T1/Carlito-LF/b/n' will be
 [1
 
  <./introduction/fig/Digging-Deeper-Exploring-the-Fascinating-World-of-Underground-Mining-and-Exploration.jpg>] [2] [3]
-<introduction/fig/thesis_layout_new.png, id=624, 891.33pt x 320.19624pt>
-File: introduction/fig/thesis_layout_new.png Graphic file (type png)
-<use introduction/fig/thesis_layout_new.png>
-Package pdftex.def Info: introduction/fig/thesis_layout_new.png  used on input line 60.
-(pdftex.def)             Requested size: 432.48051pt x 155.36339pt.
-) (./Literature/literature.tex [4 <./introduction/fig/thesis_layout_new.png>]
+<introduction/fig/flowchart.png, id=630, 933.4875pt x 398.48875pt>
+File: introduction/fig/flowchart.png Graphic file (type png)
+<use introduction/fig/flowchart.png>
+Package pdftex.def Info: introduction/fig/flowchart.png  used on input line 62.
+(pdftex.def)             Requested size: 432.48051pt x 184.62042pt.
+) (./Literature/literature.tex [4 <./introduction/fig/flowchart.png>]
 Chapter 2.
-<Literature/fig/openpitblast.jpeg, id=633, 3083.52pt x 2312.64pt>
+<Literature/fig/openpitblast.jpeg, id=639, 3083.52pt x 2312.64pt>
 File: Literature/fig/openpitblast.jpeg Graphic file (type jpg)
 <use Literature/fig/openpitblast.jpeg>
 Package pdftex.def Info: Literature/fig/openpitblast.jpeg  used on input line 11.
 (pdftex.def)             Requested size: 187.56174pt x 140.65796pt.
-<Literature/fig/undermining.png, id=634, 810.02625pt x 455.7025pt>
+<Literature/fig/undermining.png, id=640, 810.02625pt x 455.7025pt>
 File: Literature/fig/undermining.png Graphic file (type png)
 <use Literature/fig/undermining.png>
 Package pdftex.def Info: Literature/fig/undermining.png  used on input line 14.
@@ -1064,527 +1059,527 @@ Package pdftex.def Info: Literature/fig/undermining.png  used on input line 14.
 LaTeX Font Info:    Font shape `T1/Carlito-LF/b/n' will be
 (Font)              scaled to size 13.82408pt on input line 29.
  [6]
-<Literature/fig/gold-mine-underground-tunnel.png, id=678, 602.25pt x 401.5pt>
+<Literature/fig/gold-mine-underground-tunnel.png, id=684, 602.25pt x 401.5pt>
 File: Literature/fig/gold-mine-underground-tunnel.png Graphic file (type png)
 <use Literature/fig/gold-mine-underground-tunnel.png>
 Package pdftex.def Info: Literature/fig/gold-mine-underground-tunnel.png  used on input line 49.
 (pdftex.def)             Requested size: 318.66948pt x 212.4509pt.
  [7 <./Literature/fig/gold-mine-underground-tunnel.png>] [8]
-<Literature/fig/BMMC-Ed-Mining-main-option-4.png, id=697, 1284.8pt x 745.78625pt>
+<Literature/fig/BMMC-Ed-Mining-main-option-4.png, id=703, 1284.8pt x 745.78625pt>
 File: Literature/fig/BMMC-Ed-Mining-main-option-4.png Graphic file (type png)
 <use Literature/fig/BMMC-Ed-Mining-main-option-4.png>
 Package pdftex.def Info: Literature/fig/BMMC-Ed-Mining-main-option-4.png  used on input line 71.
 (pdftex.def)             Requested size: 364.19667pt x 211.40193pt.
  [9 <./Literature/fig/BMMC-Ed-Mining-main-option-4.png>] [10] [11]
-<Literature/fig/different_mobile_robots.png, id=732, 1392.20125pt x 486.81876pt>
+<Literature/fig/different_mobile_robots.png, id=738, 1392.20125pt x 486.81876pt>
 File: Literature/fig/different_mobile_robots.png Graphic file (type png)
 <use Literature/fig/different_mobile_robots.png>
 Package pdftex.def Info: Literature/fig/different_mobile_robots.png  used on input line 113.
 (pdftex.def)             Requested size: 446.13727pt x 156.0006pt.
  [12 <./Literature/fig/different_mobile_robots.png>] [13]
-<Literature/fig/wheeledrobot.jpg, id=765, 770.88pt x 514.17094pt>
+<Literature/fig/wheeledrobot.jpg, id=771, 770.88pt x 514.17094pt>
 File: Literature/fig/wheeledrobot.jpg Graphic file (type jpg)
 <use Literature/fig/wheeledrobot.jpg>
 Package pdftex.def Info: Literature/fig/wheeledrobot.jpg  used on input line 135.
 (pdftex.def)             Requested size: 295.90588pt x 197.36407pt.
  [14 <./Literature/fig/wheeledrobot.jpg>]
-<Literature/fig/clearpathplats.png, id=776, 1258.7025pt x 445.665pt>
+<Literature/fig/clearpathplats.png, id=782, 1258.7025pt x 445.665pt>
 File: Literature/fig/clearpathplats.png Graphic file (type png)
 <use Literature/fig/clearpathplats.png>
 Package pdftex.def Info: Literature/fig/clearpathplats.png  used on input line 148.
 (pdftex.def)             Requested size: 455.24411pt x 161.1873pt.
-<Literature/fig/Lynx.png, id=783, 1408.26125pt x 1055.945pt>
+ [15 <./Literature/fig/clearpathplats.png>]
+<Literature/fig/Lynx.png, id=799, 1408.26125pt x 1055.945pt>
 File: Literature/fig/Lynx.png Graphic file (type png)
 <use Literature/fig/Lynx.png>
-Package pdftex.def Info: Literature/fig/Lynx.png  used on input line 159.
+Package pdftex.def Info: Literature/fig/Lynx.png  used on input line 161.
 (pdftex.def)             Requested size: 227.62206pt x 170.66257pt.
- [15 <./Literature/fig/clearpathplats.png>] [16 <./Literature/fig/Lynx.png>]
-<Literature/fig/sensor_list.png, id=803, 1259.70625pt x 830.10126pt>
+ [16 <./Literature/fig/Lynx.png>]
+<Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg, id=813, 650.43pt x 490.7133pt>
+File: Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg Graphic file (type jpg)
+<use Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg>
+Package pdftex.def Info: Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg  used on input line 177.
+(pdftex.def)             Requested size: 364.19667pt x 274.7751pt.
+ [17 <./Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg>] [18]
+<Literature/fig/sensor_list.png, id=836, 1259.70625pt x 830.10126pt>
 File: Literature/fig/sensor_list.png Graphic file (type png)
 <use Literature/fig/sensor_list.png>
-Package pdftex.def Info: Literature/fig/sensor_list.png  used on input line 175.
+Package pdftex.def Info: Literature/fig/sensor_list.png  used on input line 201.
 (pdftex.def)             Requested size: 432.48051pt x 284.99194pt.
- [17 <./Literature/fig/sensor_list.png>]
-Overfull \hbox (2.75923pt too wide) in paragraph at lines 217--225
+ [19 <./Literature/fig/sensor_list.png>] [20]
+Overfull \hbox (2.75923pt too wide) in paragraph at lines 244--252
  [][] 
  []
 
-[18]
-<Literature/fig/Toshiba RGB-Z 1606_01_2.jpg, id=824, 589.20125pt x 308.15125pt>
+[21]
+<Literature/fig/Toshiba RGB-Z 1606_01_2.jpg, id=865, 589.20125pt x 308.15125pt>
 File: Literature/fig/Toshiba RGB-Z 1606_01_2.jpg Graphic file (type jpg)
 <use Literature/fig/Toshiba RGB-Z 1606_01_2.jpg>
-Package pdftex.def Info: Literature/fig/Toshiba RGB-Z 1606_01_2.jpg  used on input line 233.
+Package pdftex.def Info: Literature/fig/Toshiba RGB-Z 1606_01_2.jpg  used on input line 260.
 (pdftex.def)             Requested size: 418.82375pt x 219.04752pt.
- [19 <./Literature/fig/Toshiba RGB-Z 1606_01_2.jpg>]
-<Literature/fig/ImuConfig.png, id=839, 1280.785pt x 527.9725pt>
+ [22 <./Literature/fig/Toshiba RGB-Z 1606_01_2.jpg>]
+<Literature/fig/ImuConfig.png, id=879, 1280.785pt x 527.9725pt>
 File: Literature/fig/ImuConfig.png Graphic file (type png)
 <use Literature/fig/ImuConfig.png>
-Package pdftex.def Info: Literature/fig/ImuConfig.png  used on input line 249.
+Package pdftex.def Info: Literature/fig/ImuConfig.png  used on input line 276.
 (pdftex.def)             Requested size: 409.71692pt x 168.8902pt.
- [20 <./Literature/fig/ImuConfig.png>]
 LaTeX Font Info:    Font shape `TS1/Caladea-TLF/b/n' will be
-(Font)              scaled to size 11.52008pt on input line 262.
- [21] [22]
-<Literature/fig/2dvs3d.png, id=879, 1102.1175pt x 616.55344pt>
+(Font)              scaled to size 11.52008pt on input line 289.
+ [23 <./Literature/fig/ImuConfig.png>] [24] [25]
+<Literature/fig/2dvs3d.png, id=919, 1102.1175pt x 616.55344pt>
 File: Literature/fig/2dvs3d.png Graphic file (type png)
 <use Literature/fig/2dvs3d.png>
-Package pdftex.def Info: Literature/fig/2dvs3d.png  used on input line 340.
+Package pdftex.def Info: Literature/fig/2dvs3d.png  used on input line 367.
 (pdftex.def)             Requested size: 432.48051pt x 241.9413pt.
- [23] [24 <./Literature/fig/2dvs3d.png>]
-<Literature/fig/rotating2d_sketch.png, id=904, 688.5725pt x 412.54124pt>
+ [26 <./Literature/fig/2dvs3d.png>]
+<Literature/fig/rotating2d_sketch.png, id=937, 688.5725pt x 412.54124pt>
 File: Literature/fig/rotating2d_sketch.png Graphic file (type png)
 <use Literature/fig/rotating2d_sketch.png>
-Package pdftex.def Info: Literature/fig/rotating2d_sketch.png  used on input line 371.
-(pdftex.def)             Requested size: 318.66948pt x 190.92323pt.
- [25 <./Literature/fig/rotating2d_sketch.png>] [26]
-<Literature/fig/VSLAMExp.png, id=936, 853.1875pt x 513.92pt>
+Package pdftex.def Info: Literature/fig/rotating2d_sketch.png  used on input line 396.
+(pdftex.def)             Requested size: 273.14923pt x 163.64758pt.
+ [27 <./Literature/fig/rotating2d_sketch.png>] [28]
+<Literature/fig/VSLAMExp.png, id=970, 853.1875pt x 513.92pt>
 File: Literature/fig/VSLAMExp.png Graphic file (type png)
 <use Literature/fig/VSLAMExp.png>
-Package pdftex.def Info: Literature/fig/VSLAMExp.png  used on input line 423.
+Package pdftex.def Info: Literature/fig/VSLAMExp.png  used on input line 450.
 (pdftex.def)             Requested size: 218.51521pt x 131.62422pt.
-<Literature/fig/LiDARSLAMEg.jpeg, id=937, 365.365pt x 223.83624pt>
+<Literature/fig/LiDARSLAMEg.jpeg, id=971, 365.365pt x 223.83624pt>
 File: Literature/fig/LiDARSLAMEg.jpeg Graphic file (type jpg)
 <use Literature/fig/LiDARSLAMEg.jpeg>
-Package pdftex.def Info: Literature/fig/LiDARSLAMEg.jpeg  used on input line 426.
+Package pdftex.def Info: Literature/fig/LiDARSLAMEg.jpeg  used on input line 453.
 (pdftex.def)             Requested size: 215.78526pt x 132.19885pt.
- [27 <./Literature/fig/VSLAMExp.png> <./Literature/fig/LiDARSLAMEg.jpeg>]
-Underfull \hbox (badness 3838) in paragraph at lines 446--446
+ [29 <./Literature/fig/VSLAMExp.png> <./Literature/fig/LiDARSLAMEg.jpeg>]
+Underfull \hbox (badness 3838) in paragraph at lines 473--473
 []|\T1/Caladea-TLF/m/n/12 (+20) Primarily in-door and land-mark
  []
 
 
-Underfull \hbox (badness 1540) in paragraph at lines 447--447
+Underfull \hbox (badness 1540) in paragraph at lines 474--474
 \T1/Caladea-TLF/m/n/12 (+20) con-di-tions, also more ro-bust to
  []
 
-[28]
-<Literature/fig/LiDAR-camera-fusion.png, id=982, 204.765pt x 53.4798pt>
+[30]
+<Literature/fig/LiDAR-camera-fusion.png, id=1015, 204.765pt x 53.4798pt>
 File: Literature/fig/LiDAR-camera-fusion.png Graphic file (type png)
 <use Literature/fig/LiDAR-camera-fusion.png>
-Package pdftex.def Info: Literature/fig/LiDAR-camera-fusion.png  used on input line 467.
+Package pdftex.def Info: Literature/fig/LiDAR-camera-fusion.png  used on input line 494.
 (pdftex.def)             Requested size: 432.48051pt x 112.96124pt.
- [29 <./Literature/fig/LiDAR-camera-fusion.png>]
-<Literature/fig/vennofslam.png, id=1001, 247.25708pt x 165.95334pt>
+ [31 <./Literature/fig/LiDAR-camera-fusion.png>]
+<Literature/fig/vennofslam.png, id=1032, 247.25708pt x 165.95334pt>
 File: Literature/fig/vennofslam.png Graphic file (type png)
 <use Literature/fig/vennofslam.png>
-Package pdftex.def Info: Literature/fig/vennofslam.png  used on input line 487.
+Package pdftex.def Info: Literature/fig/vennofslam.png  used on input line 512.
 (pdftex.def)             Requested size: 318.66948pt x 213.88823pt.
- [30 <./Literature/fig/vennofslam.png>] [31]
-Underfull \hbox (badness 10000) in paragraph at lines 539--539
+ [32 <./Literature/fig/vennofslam.png>] [33]
+Underfull \hbox (badness 10000) in paragraph at lines 562--562
 []|\T1/Caladea-TLF/m/n/12 (+20) Feature-Based
  []
 
-[32]
-<Literature/fig/yolo_detection.png, id=1046, 702.625pt x 471.7625pt>
+[34] [35]
+<Literature/fig/yolo_detection.png, id=1088, 702.625pt x 471.7625pt>
 File: Literature/fig/yolo_detection.png Graphic file (type png)
 <use Literature/fig/yolo_detection.png>
-Package pdftex.def Info: Literature/fig/yolo_detection.png  used on input line 557.
+Package pdftex.def Info: Literature/fig/yolo_detection.png  used on input line 586.
 (pdftex.def)             Requested size: 318.66948pt x 213.9684pt.
- [33] [34 <./Literature/fig/yolo_detection.png (PNG copy)>]
-<Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg, id=1079, 650.43pt x 490.7133pt>
-File: Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg Graphic file (type jpg)
-<use Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg>
-Package pdftex.def Info: Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg  used on input line 583.
-(pdftex.def)             Requested size: 364.19667pt x 274.7751pt.
- [35] [36 <./Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg>]) (./methodology/methodology.tex [37]
+) (./methodology/methodology.tex [36 <./Literature/fig/yolo_detection.png (PNG copy)>]
 Chapter 3.
-<methodology/fig/huskybefore.jpeg, id=1104, 1035.87pt x 776.9025pt>
+<methodology/fig/huskybefore.jpeg, id=1107, 1035.87pt x 776.9025pt>
 File: methodology/fig/huskybefore.jpeg Graphic file (type jpg)
 <use methodology/fig/huskybefore.jpeg>
 Package pdftex.def Info: methodology/fig/huskybefore.jpeg  used on input line 19.
 (pdftex.def)             Requested size: 250.38564pt x 187.78812pt.
-<methodology/fig/huskyafter.jpeg, id=1105, 902.37125pt x 924.45375pt>
+<methodology/fig/huskyafter.jpeg, id=1108, 902.37125pt x 924.45375pt>
 File: methodology/fig/huskyafter.jpeg Graphic file (type jpg)
 <use methodology/fig/huskyafter.jpeg>
 Package pdftex.def Info: methodology/fig/huskyafter.jpeg  used on input line 22.
 (pdftex.def)             Requested size: 183.00485pt x 187.48297pt.
-[38
+[37
 
 ]
-<methodology/fig/huskysensorafter.png, id=1113, 1054.94125pt x 558.085pt>
+<methodology/fig/huskysensorafter.png, id=1115, 1054.94125pt x 558.085pt>
 File: methodology/fig/huskysensorafter.png Graphic file (type png)
 <use methodology/fig/huskysensorafter.png>
 Package pdftex.def Info: methodology/fig/huskysensorafter.png  used on input line 32.
 (pdftex.def)             Requested size: 446.13727pt x 236.01208pt.
- [39 <./methodology/fig/huskybefore.jpeg> <./methodology/fig/huskyafter.jpeg> <./methodology/fig/huskysensorafter.png>]
-<methodology/fig/huskybatteryconfig.png, id=1121, 1057.9525pt x 636.3775pt>
+ [38 <./methodology/fig/huskybefore.jpeg> <./methodology/fig/huskyafter.jpeg> <./methodology/fig/huskysensorafter.png>]
+<methodology/fig/huskybatteryconfig.png, id=1124, 1057.9525pt x 636.3775pt>
 File: methodology/fig/huskybatteryconfig.png Graphic file (type png)
 <use methodology/fig/huskybatteryconfig.png>
 Package pdftex.def Info: methodology/fig/huskybatteryconfig.png  used on input line 43.
 (pdftex.def)             Requested size: 446.13727pt x 268.35457pt.
- [40 <./methodology/fig/huskybatteryconfig.png>]
-<methodology/fig/networkconfig.png, id=1129, 819.06pt x 481.8pt>
+ [39 <./methodology/fig/huskybatteryconfig.png>]
+<methodology/fig/networkconfig.png, id=1132, 819.06pt x 481.8pt>
 File: methodology/fig/networkconfig.png Graphic file (type png)
 <use methodology/fig/networkconfig.png>
 Package pdftex.def Info: methodology/fig/networkconfig.png  used on input line 54.
 (pdftex.def)             Requested size: 432.48051pt x 254.4044pt.
- [41 <./methodology/fig/networkconfig.png>] [42]
-<methodology/fig/subtwhole.png, id=1148, 978.65625pt x 534.99875pt>
+ [40 <./methodology/fig/networkconfig.png>] [41]
+<methodology/fig/subtwhole.png, id=1151, 978.65625pt x 534.99875pt>
 File: methodology/fig/subtwhole.png Graphic file (type png)
 <use methodology/fig/subtwhole.png>
 Package pdftex.def Info: methodology/fig/subtwhole.png  used on input line 83.
 (pdftex.def)             Requested size: 409.71692pt x 223.97955pt.
-<methodology/fig/subtenvironment.png, id=1149, 1606.0pt x 903.375pt>
+<methodology/fig/subtenvironment.png, id=1152, 1606.0pt x 903.375pt>
 File: methodology/fig/subtenvironment.png Graphic file (type png)
 <use methodology/fig/subtenvironment.png>
 Package pdftex.def Info: methodology/fig/subtenvironment.png  used on input line 90.
 (pdftex.def)             Requested size: 409.71692pt x 230.46095pt.
- [43 <./methodology/fig/subtwhole.png> <./methodology/fig/subtenvironment.png>]
-<methodology/fig/realhusky.jpeg, id=1161, 1284.8pt x 963.6pt>
+ [42 <./methodology/fig/subtwhole.png> <./methodology/fig/subtenvironment.png>]
+<methodology/fig/realhusky.jpeg, id=1164, 1284.8pt x 963.6pt>
 File: methodology/fig/realhusky.jpeg Graphic file (type jpg)
 <use methodology/fig/realhusky.jpeg>
 Package pdftex.def Info: methodology/fig/realhusky.jpeg  used on input line 100.
 (pdftex.def)             Requested size: 191.20169pt x 143.3869pt.
-<methodology/fig/huskyrobotsim.png, id=1162, 763.85374pt x 463.7325pt>
+<methodology/fig/huskyrobotsim.png, id=1165, 763.85374pt x 463.7325pt>
 File: methodology/fig/huskyrobotsim.png Graphic file (type png)
 <use methodology/fig/huskyrobotsim.png>
 Package pdftex.def Info: methodology/fig/huskyrobotsim.png  used on input line 103.
 (pdftex.def)             Requested size: 236.72888pt x 143.71312pt.
- [44 <./methodology/fig/realhusky.jpeg> <./methodology/fig/huskyrobotsim.png>]
-<methodology/fig/labmap2.png, id=1172, 994.71625pt x 630.355pt>
+ [43 <./methodology/fig/realhusky.jpeg> <./methodology/fig/huskyrobotsim.png>]
+<methodology/fig/labmap2.png, id=1174, 994.71625pt x 630.355pt>
 File: methodology/fig/labmap2.png Graphic file (type png)
 <use methodology/fig/labmap2.png>
 Package pdftex.def Info: methodology/fig/labmap2.png  used on input line 122.
 (pdftex.def)             Requested size: 409.71692pt x 259.63991pt.
-<methodology/fig/fakerockface1.png, id=1176, 979.66pt x 549.05125pt>
+<methodology/fig/fakerockface1.png, id=1178, 979.66pt x 549.05125pt>
 File: methodology/fig/fakerockface1.png Graphic file (type png)
 <use methodology/fig/fakerockface1.png>
 Package pdftex.def Info: methodology/fig/fakerockface1.png  used on input line 131.
 (pdftex.def)             Requested size: 409.71692pt x 229.61974pt.
- [45 <./methodology/fig/labmap2.png>]) (./Rotating_2D/simulation.tex [46 <./methodology/fig/fakerockface1.png>]
+ [44 <./methodology/fig/labmap2.png>]) (./Rotating_2D/simulation.tex [45 <./methodology/fig/fakerockface1.png>]
 Chapter 4.
-[47
+[46
 
-] [48]
-<Rotating_2D/fig/lidarconfig1.png, id=1204, 973.6375pt x 538.01pt>
+] [47]
+<Rotating_2D/fig/lidarconfig1.png, id=1207, 973.6375pt x 538.01pt>
 File: Rotating_2D/fig/lidarconfig1.png Graphic file (type png)
 <use Rotating_2D/fig/lidarconfig1.png>
 Package pdftex.def Info: Rotating_2D/fig/lidarconfig1.png  used on input line 43.
 (pdftex.def)             Requested size: 409.71692pt x 226.39775pt.
- [49 <./Rotating_2D/fig/lidarconfig1.png>] [50]
-<Rotating_2D/fig/zoomtopts.png, id=1229, 1072.005pt x 827.09pt>
+ [48 <./Rotating_2D/fig/lidarconfig1.png>] [49]
+<Rotating_2D/fig/zoomtopts.png, id=1231, 1072.005pt x 827.09pt>
 File: Rotating_2D/fig/zoomtopts.png Graphic file (type png)
 <use Rotating_2D/fig/zoomtopts.png>
 Package pdftex.def Info: Rotating_2D/fig/zoomtopts.png  used on input line 118.
 (pdftex.def)             Requested size: 318.66948pt x 245.85724pt.
- [51 <./Rotating_2D/fig/zoomtopts.png>]
-<Rotating_2D/fig/15deg60rpmtop.jpg, id=1239, 572.1375pt x 414.54875pt>
+ [50 <./Rotating_2D/fig/zoomtopts.png>]
+<Rotating_2D/fig/15deg60rpmtop.jpg, id=1242, 572.1375pt x 414.54875pt>
 File: Rotating_2D/fig/15deg60rpmtop.jpg Graphic file (type jpg)
 <use Rotating_2D/fig/15deg60rpmtop.jpg>
 Package pdftex.def Info: Rotating_2D/fig/15deg60rpmtop.jpg  used on input line 129.
 (pdftex.def)             Requested size: 204.85846pt x 148.4341pt.
-<Rotating_2D/fig/15deg60rpm.jpg, id=1240, 572.1375pt x 414.54875pt>
+<Rotating_2D/fig/15deg60rpm.jpg, id=1243, 572.1375pt x 414.54875pt>
 File: Rotating_2D/fig/15deg60rpm.jpg Graphic file (type jpg)
 <use Rotating_2D/fig/15deg60rpm.jpg>
 Package pdftex.def Info: Rotating_2D/fig/15deg60rpm.jpg  used on input line 132.
 (pdftex.def)             Requested size: 204.85846pt x 148.4341pt.
-<Rotating_2D/fig/30deg60rpmtop.png, id=1241, 358.4592pt x 294.8616pt>
+<Rotating_2D/fig/30deg60rpmtop.png, id=1244, 358.4592pt x 294.8616pt>
 File: Rotating_2D/fig/30deg60rpmtop.png Graphic file (type png)
 <use Rotating_2D/fig/30deg60rpmtop.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg60rpmtop.png  used on input line 141.
 (pdftex.def)             Requested size: 191.20169pt x 157.27922pt.
-<Rotating_2D/fig/30deg60rpm.png, id=1242, 320.8788pt x 277.035pt>
+<Rotating_2D/fig/30deg60rpm.png, id=1245, 320.8788pt x 277.035pt>
 File: Rotating_2D/fig/30deg60rpm.png Graphic file (type png)
 <use Rotating_2D/fig/30deg60rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg60rpm.png  used on input line 144.
 (pdftex.def)             Requested size: 191.20169pt x 165.0767pt.
-<Rotating_2D/fig/45deg60rpmtop.png, id=1243, 352.6776pt x 290.5254pt>
+<Rotating_2D/fig/45deg60rpmtop.png, id=1246, 352.6776pt x 290.5254pt>
 File: Rotating_2D/fig/45deg60rpmtop.png Graphic file (type png)
 <use Rotating_2D/fig/45deg60rpmtop.png>
 Package pdftex.def Info: Rotating_2D/fig/45deg60rpmtop.png  used on input line 153.
 (pdftex.def)             Requested size: 191.20169pt x 157.50644pt.
-<Rotating_2D/fig/45deg60rpm.png, id=1244, 301.125pt x 274.1442pt>
+<Rotating_2D/fig/45deg60rpm.png, id=1247, 301.125pt x 274.1442pt>
 File: Rotating_2D/fig/45deg60rpm.png Graphic file (type png)
 <use Rotating_2D/fig/45deg60rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/45deg60rpm.png  used on input line 156.
 (pdftex.def)             Requested size: 191.20169pt x 174.07542pt.
-<Rotating_2D/fig/60deg60rpmtop.png, id=1245, 352.6776pt x 290.5254pt>
+<Rotating_2D/fig/60deg60rpmtop.png, id=1248, 352.6776pt x 290.5254pt>
 File: Rotating_2D/fig/60deg60rpmtop.png Graphic file (type png)
 <use Rotating_2D/fig/60deg60rpmtop.png>
 Package pdftex.def Info: Rotating_2D/fig/60deg60rpmtop.png  used on input line 165.
 (pdftex.def)             Requested size: 191.20169pt x 157.50644pt.
-<Rotating_2D/fig/60deg60rpm.jpg, id=1246, 467.7475pt x 386.44376pt>
+<Rotating_2D/fig/60deg60rpm.jpg, id=1249, 467.7475pt x 386.44376pt>
 File: Rotating_2D/fig/60deg60rpm.jpg Graphic file (type jpg)
 <use Rotating_2D/fig/60deg60rpm.jpg>
 Package pdftex.def Info: Rotating_2D/fig/60deg60rpm.jpg  used on input line 168.
 (pdftex.def)             Requested size: 191.20169pt x 157.96533pt.
- [52 <./Rotating_2D/fig/15deg60rpmtop.jpg> <./Rotating_2D/fig/15deg60rpm.jpg> <./Rotating_2D/fig/30deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/30deg60rpm.png (PNG copy)> <./Rotating_2D/fig/45deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/45deg60rpm.png (PNG copy)>]
-<Rotating_2D/fig/75deg60rpmtop.png, id=1253, 352.6776pt x 290.5254pt>
+ [51 <./Rotating_2D/fig/15deg60rpmtop.jpg> <./Rotating_2D/fig/15deg60rpm.jpg> <./Rotating_2D/fig/30deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/30deg60rpm.png (PNG copy)> <./Rotating_2D/fig/45deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/45deg60rpm.png (PNG copy)>]
+<Rotating_2D/fig/75deg60rpmtop.png, id=1256, 352.6776pt x 290.5254pt>
 File: Rotating_2D/fig/75deg60rpmtop.png Graphic file (type png)
 <use Rotating_2D/fig/75deg60rpmtop.png>
 Package pdftex.def Info: Rotating_2D/fig/75deg60rpmtop.png  used on input line 177.
 (pdftex.def)             Requested size: 191.20169pt x 157.50644pt.
-<Rotating_2D/fig/75deg60rpm.png, id=1254, 306.9066pt x 273.1806pt>
+<Rotating_2D/fig/75deg60rpm.png, id=1257, 306.9066pt x 273.1806pt>
 File: Rotating_2D/fig/75deg60rpm.png Graphic file (type png)
 <use Rotating_2D/fig/75deg60rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/75deg60rpm.png  used on input line 180.
 (pdftex.def)             Requested size: 191.20169pt x 170.19554pt.
-<Rotating_2D/fig/90deg60rpmtop.png, id=1255, 352.6776pt x 290.5254pt>
+<Rotating_2D/fig/90deg60rpmtop.png, id=1258, 352.6776pt x 290.5254pt>
 File: Rotating_2D/fig/90deg60rpmtop.png Graphic file (type png)
 <use Rotating_2D/fig/90deg60rpmtop.png>
 Package pdftex.def Info: Rotating_2D/fig/90deg60rpmtop.png  used on input line 189.
 (pdftex.def)             Requested size: 191.20169pt x 157.50644pt.
-<Rotating_2D/fig/90deg60rpm.png, id=1256, 305.4612pt x 274.1442pt>
+<Rotating_2D/fig/90deg60rpm.png, id=1259, 305.4612pt x 274.1442pt>
 File: Rotating_2D/fig/90deg60rpm.png Graphic file (type png)
 <use Rotating_2D/fig/90deg60rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/90deg60rpm.png  used on input line 192.
 (pdftex.def)             Requested size: 191.20169pt x 171.59904pt.
- [53 <./Rotating_2D/fig/60deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/60deg60rpm.jpg> <./Rotating_2D/fig/75deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/75deg60rpm.png (PNG copy)> <./Rotating_2D/fig/90deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/90deg60rpm.png (PNG copy)>]
-<Rotating_2D/fig/30deg10rpm.png, id=1265, 330.5148pt x 278.4804pt>
+ [52 <./Rotating_2D/fig/60deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/60deg60rpm.jpg> <./Rotating_2D/fig/75deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/75deg60rpm.png (PNG copy)> <./Rotating_2D/fig/90deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/90deg60rpm.png (PNG copy)>]
+<Rotating_2D/fig/30deg10rpm.png, id=1268, 330.5148pt x 278.4804pt>
 File: Rotating_2D/fig/30deg10rpm.png Graphic file (type png)
 <use Rotating_2D/fig/30deg10rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg10rpm.png  used on input line 207.
 (pdftex.def)             Requested size: 191.20169pt x 161.10655pt.
-<Rotating_2D/fig/30deg30rpm.png, id=1266, 340.6326pt x 277.035pt>
+<Rotating_2D/fig/30deg30rpm.png, id=1269, 340.6326pt x 277.035pt>
 File: Rotating_2D/fig/30deg30rpm.png Graphic file (type png)
 <use Rotating_2D/fig/30deg30rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg30rpm.png  used on input line 210.
 (pdftex.def)             Requested size: 191.20169pt x 155.5063pt.
-<Rotating_2D/fig/30deg120rpm.jpg, id=1267, 562.1pt x 421.575pt>
+<Rotating_2D/fig/30deg120rpm.jpg, id=1270, 562.1pt x 421.575pt>
 File: Rotating_2D/fig/30deg120rpm.jpg Graphic file (type jpg)
 <use Rotating_2D/fig/30deg120rpm.jpg>
 Package pdftex.def Info: Rotating_2D/fig/30deg120rpm.jpg  used on input line 219.
 (pdftex.def)             Requested size: 191.20169pt x 143.39792pt.
-<Rotating_2D/fig/30deg500rpm.png, id=1268, 340.6326pt x 277.035pt>
+<Rotating_2D/fig/30deg500rpm.png, id=1271, 340.6326pt x 277.035pt>
 File: Rotating_2D/fig/30deg500rpm.png Graphic file (type png)
 <use Rotating_2D/fig/30deg500rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg500rpm.png  used on input line 222.
 (pdftex.def)             Requested size: 191.20169pt x 155.5063pt.
- [54 <./Rotating_2D/fig/30deg10rpm.png (PNG copy)> <./Rotating_2D/fig/30deg30rpm.png (PNG copy)> <./Rotating_2D/fig/30deg120rpm.jpg> <./Rotating_2D/fig/30deg500rpm.png (PNG copy)>]
-<Rotating_2D/fig/30deg150rpm.png, id=1277, 335.3328pt x 272.6988pt>
+ [53 <./Rotating_2D/fig/30deg10rpm.png (PNG copy)> <./Rotating_2D/fig/30deg30rpm.png (PNG copy)> <./Rotating_2D/fig/30deg120rpm.jpg> <./Rotating_2D/fig/30deg500rpm.png (PNG copy)>]
+<Rotating_2D/fig/30deg150rpm.png, id=1280, 335.3328pt x 272.6988pt>
 File: Rotating_2D/fig/30deg150rpm.png Graphic file (type png)
 <use Rotating_2D/fig/30deg150rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg150rpm.png  used on input line 235.
 (pdftex.def)             Requested size: 191.20169pt x 155.48985pt.
-<Rotating_2D/fig/30deg300rpm.png, id=1278, 340.6326pt x 277.035pt>
+<Rotating_2D/fig/30deg300rpm.png, id=1281, 340.6326pt x 277.035pt>
 File: Rotating_2D/fig/30deg300rpm.png Graphic file (type png)
 <use Rotating_2D/fig/30deg300rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg300rpm.png  used on input line 238.
 (pdftex.def)             Requested size: 191.20169pt x 155.5063pt.
-<Rotating_2D/fig/30deg10rpm1mps.png, id=1281, 671.50874pt x 461.725pt>
+<Rotating_2D/fig/30deg10rpm1mps.png, id=1284, 671.50874pt x 461.725pt>
 File: Rotating_2D/fig/30deg10rpm1mps.png Graphic file (type png)
 <use Rotating_2D/fig/30deg10rpm1mps.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg10rpm1mps.png  used on input line 255.
 (pdftex.def)             Requested size: 191.20169pt x 131.46617pt.
-<Rotating_2D/fig/30deg100rpm1mps.png, id=1282, 671.50874pt x 459.7175pt>
+<Rotating_2D/fig/30deg100rpm1mps.png, id=1285, 671.50874pt x 459.7175pt>
 File: Rotating_2D/fig/30deg100rpm1mps.png Graphic file (type png)
 <use Rotating_2D/fig/30deg100rpm1mps.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg100rpm1mps.png  used on input line 258.
 (pdftex.def)             Requested size: 191.20169pt x 130.89458pt.
- [55 <./Rotating_2D/fig/30deg150rpm.png (PNG copy)> <./Rotating_2D/fig/30deg300rpm.png (PNG copy)>] [56 <./Rotating_2D/fig/30deg10rpm1mps.png> <./Rotating_2D/fig/30deg100rpm1mps.png>] [57]
-<Rotating_2D/fig/slip_ring.png, id=1305, 335.2525pt x 601.24625pt>
+ [54 <./Rotating_2D/fig/30deg150rpm.png (PNG copy)> <./Rotating_2D/fig/30deg300rpm.png (PNG copy)>] [55 <./Rotating_2D/fig/30deg10rpm1mps.png> <./Rotating_2D/fig/30deg100rpm1mps.png>] [56]
+<Rotating_2D/fig/slip_ring.png, id=1308, 335.2525pt x 601.24625pt>
 File: Rotating_2D/fig/slip_ring.png Graphic file (type png)
 <use Rotating_2D/fig/slip_ring.png>
 Package pdftex.def Info: Rotating_2D/fig/slip_ring.png  used on input line 285.
 (pdftex.def)             Requested size: 159.33821pt x 285.76006pt.
-<Rotating_2D/fig/fullbodyactual.jpeg, id=1306, 901.3675pt x 1195.46625pt>
+<Rotating_2D/fig/fullbodyactual.jpeg, id=1309, 901.3675pt x 1195.46625pt>
 File: Rotating_2D/fig/fullbodyactual.jpeg Graphic file (type jpg)
 <use Rotating_2D/fig/fullbodyactual.jpeg>
 Package pdftex.def Info: Rotating_2D/fig/fullbodyactual.jpeg  used on input line 288.
 (pdftex.def)             Requested size: 213.96529pt x 283.76201pt.
- [58 <./Rotating_2D/fig/slip_ring.png> <./Rotating_2D/fig/fullbodyactual.jpeg>]
-<Rotating_2D/fig/FinalDesignLidarSystem.jpeg, id=1314, 462.22687pt x 577.40718pt>
+ [57 <./Rotating_2D/fig/slip_ring.png> <./Rotating_2D/fig/fullbodyactual.jpeg>]
+<Rotating_2D/fig/FinalDesignLidarSystem.jpeg, id=1317, 462.22687pt x 577.40718pt>
 File: Rotating_2D/fig/FinalDesignLidarSystem.jpeg Graphic file (type jpg)
 <use Rotating_2D/fig/FinalDesignLidarSystem.jpeg>
 Package pdftex.def Info: Rotating_2D/fig/FinalDesignLidarSystem.jpeg  used on input line 301.
 (pdftex.def)             Requested size: 204.85846pt x 255.90134pt.
-<Rotating_2D/fig/lidarnewreal.jpeg, id=1315, 329.23pt x 564.1075pt>
+<Rotating_2D/fig/lidarnewreal.jpeg, id=1318, 329.23pt x 564.1075pt>
 File: Rotating_2D/fig/lidarnewreal.jpeg Graphic file (type jpg)
 <use Rotating_2D/fig/lidarnewreal.jpeg>
 Package pdftex.def Info: Rotating_2D/fig/lidarnewreal.jpeg  used on input line 304.
 (pdftex.def)             Requested size: 163.88815pt x 280.81355pt.
-<Rotating_2D/fig/lidarelectrical.png, id=1319, 626.34pt x 696.6025pt>
+<Rotating_2D/fig/lidarelectrical.png, id=1322, 626.34pt x 696.6025pt>
 File: Rotating_2D/fig/lidarelectrical.png Graphic file (type png)
 <use Rotating_2D/fig/lidarelectrical.png>
 Package pdftex.def Info: Rotating_2D/fig/lidarelectrical.png  used on input line 321.
 (pdftex.def)             Requested size: 273.14923pt x 303.79558pt.
- [59 <./Rotating_2D/fig/FinalDesignLidarSystem.jpeg> <./Rotating_2D/fig/lidarnewreal.jpeg>] [60 <./Rotating_2D/fig/lidarelectrical.png>] [61]
-<Rotating_2D/fig/oscillate.png, id=1340, 480.79625pt x 504.88625pt>
+ [58 <./Rotating_2D/fig/FinalDesignLidarSystem.jpeg> <./Rotating_2D/fig/lidarnewreal.jpeg>] [59 <./Rotating_2D/fig/lidarelectrical.png>] [60]
+<Rotating_2D/fig/oscillate.png, id=1343, 480.79625pt x 504.88625pt>
 File: Rotating_2D/fig/oscillate.png Graphic file (type png)
 <use Rotating_2D/fig/oscillate.png>
 Package pdftex.def Info: Rotating_2D/fig/oscillate.png  used on input line 354.
 (pdftex.def)             Requested size: 182.09486pt x 191.21933pt.
-<Rotating_2D/fig/2D.png, id=1341, 511.9125pt x 537.00626pt>
+<Rotating_2D/fig/2D.png, id=1344, 511.9125pt x 537.00626pt>
 File: Rotating_2D/fig/2D.png Graphic file (type png)
 <use Rotating_2D/fig/2D.png>
 Package pdftex.def Info: Rotating_2D/fig/2D.png  used on input line 357.
 (pdftex.def)             Requested size: 182.09486pt x 191.01958pt.
-<Rotating_2D/fig/matlab1.jpg, id=1347, 572.1375pt x 414.54875pt>
+<Rotating_2D/fig/matlab1.jpg, id=1350, 572.1375pt x 414.54875pt>
 File: Rotating_2D/fig/matlab1.jpg Graphic file (type jpg)
 <use Rotating_2D/fig/matlab1.jpg>
 Package pdftex.def Info: Rotating_2D/fig/matlab1.jpg  used on input line 374.
 (pdftex.def)             Requested size: 273.14749pt x 197.91212pt.
- [62 <./Rotating_2D/fig/oscillate.png> <./Rotating_2D/fig/2D.png>]
-<Rotating_2D/fig/kitchenreal.jpeg, id=1358, 1128.215pt x 903.375pt>
+ [61 <./Rotating_2D/fig/oscillate.png> <./Rotating_2D/fig/2D.png>]
+<Rotating_2D/fig/kitchenreal.jpeg, id=1360, 1128.215pt x 903.375pt>
 File: Rotating_2D/fig/kitchenreal.jpeg Graphic file (type jpg)
 <use Rotating_2D/fig/kitchenreal.jpeg>
 Package pdftex.def Info: Rotating_2D/fig/kitchenreal.jpeg  used on input line 383.
 (pdftex.def)             Requested size: 204.85846pt x 164.02026pt.
-<Rotating_2D/fig/kitchenpts.jpeg, id=1359, 758.835pt x 594.22pt>
+<Rotating_2D/fig/kitchenpts.jpeg, id=1361, 758.835pt x 594.22pt>
 File: Rotating_2D/fig/kitchenpts.jpeg Graphic file (type jpg)
 <use Rotating_2D/fig/kitchenpts.jpeg>
 Package pdftex.def Info: Rotating_2D/fig/kitchenpts.jpeg  used on input line 386.
 (pdftex.def)             Requested size: 209.41534pt x 163.98676pt.
-<Rotating_2D/fig/hallwayreal.png, id=1360, 880.28876pt x 661.47125pt>
+<Rotating_2D/fig/hallwayreal.png, id=1362, 880.28876pt x 661.47125pt>
 File: Rotating_2D/fig/hallwayreal.png Graphic file (type png)
 <use Rotating_2D/fig/hallwayreal.png>
 Package pdftex.def Info: Rotating_2D/fig/hallwayreal.png  used on input line 395.
 (pdftex.def)             Requested size: 206.67844pt x 155.29436pt.
-<Rotating_2D/fig/hallwaypts.jpeg, id=1361, 861.2175pt x 641.39626pt>
+<Rotating_2D/fig/hallwaypts.jpeg, id=1363, 861.2175pt x 641.39626pt>
 File: Rotating_2D/fig/hallwaypts.jpeg Graphic file (type jpg)
 <use Rotating_2D/fig/hallwaypts.jpeg>
 Package pdftex.def Info: Rotating_2D/fig/hallwaypts.jpeg  used on input line 398.
 (pdftex.def)             Requested size: 211.68684pt x 157.64748pt.
- [63 <./Rotating_2D/fig/matlab1.jpg> <./Rotating_2D/fig/kitchenreal.jpeg> <./Rotating_2D/fig/kitchenpts.jpeg> <./Rotating_2D/fig/hallwayreal.png> <./Rotating_2D/fig/hallwaypts.jpeg>]) (./Mapping/mapping.tex [64]
+ [62 <./Rotating_2D/fig/matlab1.jpg> <./Rotating_2D/fig/kitchenreal.jpeg> <./Rotating_2D/fig/kitchenpts.jpeg> <./Rotating_2D/fig/hallwayreal.png> <./Rotating_2D/fig/hallwaypts.jpeg>]) (./Mapping/mapping.tex [63]
 Chapter 5.
-[65
+[64
 
 ]
-<Mapping/fig/toolbox.png, id=1382, 280.04625pt x 250.9375pt>
+<Mapping/fig/toolbox.png, id=1385, 280.04625pt x 250.9375pt>
 File: Mapping/fig/toolbox.png Graphic file (type png)
 <use Mapping/fig/toolbox.png>
 Package pdftex.def Info: Mapping/fig/toolbox.png  used on input line 23.
 (pdftex.def)             Requested size: 195.75163pt x 175.40999pt.
-<Mapping/fig/subenvironment2.png, id=1383, 864.22874pt x 634.37pt>
+<Mapping/fig/subenvironment2.png, id=1386, 864.22874pt x 634.37pt>
 File: Mapping/fig/subenvironment2.png Graphic file (type png)
 <use Mapping/fig/subenvironment2.png>
 Package pdftex.def Info: Mapping/fig/subenvironment2.png  used on input line 26.
 (pdftex.def)             Requested size: 241.27881pt x 177.09967pt.
- [66 <./Mapping/fig/toolbox.png> <./Mapping/fig/subenvironment2.png>]
-<Mapping/fig/cartographer.png, id=1400, 804.00375pt x 818.05624pt>
+ [65 <./Mapping/fig/toolbox.png> <./Mapping/fig/subenvironment2.png>]
+<Mapping/fig/cartographer.png, id=1403, 804.00375pt x 818.05624pt>
 File: Mapping/fig/cartographer.png Graphic file (type png)
 <use Mapping/fig/cartographer.png>
 Package pdftex.def Info: Mapping/fig/cartographer.png  used on input line 41.
 (pdftex.def)             Requested size: 186.65175pt x 189.90901pt.
-<Mapping/fig/GMapping.png, id=1401, 753.5653pt x 657.95813pt>
+<Mapping/fig/GMapping.png, id=1404, 753.5653pt x 657.95813pt>
 File: Mapping/fig/GMapping.png Graphic file (type png)
 <use Mapping/fig/GMapping.png>
 Package pdftex.def Info: Mapping/fig/GMapping.png  used on input line 44.
 (pdftex.def)             Requested size: 216.69525pt x 189.19662pt.
- [67 <./Mapping/fig/cartographer.png> <./Mapping/fig/gmapping.png>] [68]
-<Mapping/fig/mapmeasures.png, id=1420, 1063.975pt x 665.48625pt>
+ [66 <./Mapping/fig/cartographer.png> <./Mapping/fig/gmapping.png>] [67]
+<Mapping/fig/mapmeasures.png, id=1422, 1063.975pt x 665.48625pt>
 File: Mapping/fig/mapmeasures.png Graphic file (type png)
 <use Mapping/fig/mapmeasures.png>
 Package pdftex.def Info: Mapping/fig/mapmeasures.png  used on input line 77.
 (pdftex.def)             Requested size: 446.13727pt x 279.04536pt.
-<Mapping/fig/slamtoolboxmeasured.png, id=1421, 1072.005pt x 634.37pt>
+<Mapping/fig/slamtoolboxmeasured.png, id=1423, 1072.005pt x 634.37pt>
 File: Mapping/fig/slamtoolboxmeasured.png Graphic file (type png)
 <use Mapping/fig/slamtoolboxmeasured.png>
 Package pdftex.def Info: Mapping/fig/slamtoolboxmeasured.png  used on input line 84.
 (pdftex.def)             Requested size: 409.71692pt x 242.4473pt.
- [69 <./Mapping/fig/mapmeasures.png> <./Mapping/fig/slamtoolboxmeasured.png>]
-<Mapping/fig/eslfrontdoor.jpeg, id=1432, 912.40875pt x 689.57625pt>
+ [68 <./Mapping/fig/mapmeasures.png> <./Mapping/fig/slamtoolboxmeasured.png>]
+<Mapping/fig/eslfrontdoor.jpeg, id=1435, 912.40875pt x 689.57625pt>
 File: Mapping/fig/eslfrontdoor.jpeg Graphic file (type jpg)
 <use Mapping/fig/eslfrontdoor.jpeg>
 Package pdftex.def Info: Mapping/fig/eslfrontdoor.jpeg  used on input line 96.
 (pdftex.def)             Requested size: 239.45883pt x 180.96912pt.
-<Mapping/fig/hallwayreal.jpeg, id=1433, 901.3675pt x 1002.74625pt>
+<Mapping/fig/hallwayreal.jpeg, id=1436, 901.3675pt x 1002.74625pt>
 File: Mapping/fig/hallwayreal.jpeg Graphic file (type jpg)
 <use Mapping/fig/hallwayreal.jpeg>
 Package pdftex.def Info: Mapping/fig/hallwayreal.jpeg  used on input line 99.
 (pdftex.def)             Requested size: 163.88815pt x 182.30731pt.
-<Mapping/fig/workshopentrance.jpeg, id=1434, 1043.9pt x 903.375pt>
+<Mapping/fig/workshopentrance.jpeg, id=1437, 1043.9pt x 903.375pt>
 File: Mapping/fig/workshopentrance.jpeg Graphic file (type jpg)
 <use Mapping/fig/workshopentrance.jpeg>
 Package pdftex.def Info: Mapping/fig/workshopentrance.jpeg  used on input line 108.
 (pdftex.def)             Requested size: 213.96529pt x 185.15172pt.
-<Mapping/fig/emergencyexit.jpeg, id=1435, 916.42375pt x 886.31125pt>
+<Mapping/fig/emergencyexit.jpeg, id=1438, 916.42375pt x 886.31125pt>
 File: Mapping/fig/emergencyexit.jpeg Graphic file (type jpg)
 <use Mapping/fig/emergencyexit.jpeg>
 Package pdftex.def Info: Mapping/fig/emergencyexit.jpeg  used on input line 111.
 (pdftex.def)             Requested size: 191.20169pt x 184.9137pt.
- [70 <./Mapping/fig/eslfrontdoor.jpeg> <./Mapping/fig/hallwayreal.jpeg> <./Mapping/fig/workshopentrance.jpeg> <./Mapping/fig/emergencyexit.jpeg>] [71]
-<Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png, id=1452, 199.2243pt x 173.448pt>
+ [69 <./Mapping/fig/eslfrontdoor.jpeg> <./Mapping/fig/hallwayreal.jpeg> <./Mapping/fig/workshopentrance.jpeg> <./Mapping/fig/emergencyexit.jpeg>] [70]
+<Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png, id=1455, 199.2243pt x 173.448pt>
 File: Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png Graphic file (type png)
 <use Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png>
 Package pdftex.def Info: Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png  used on input line 134.
 (pdftex.def)             Requested size: 227.62206pt x 198.17474pt.
-<Mapping/fig/rtabmapexample.jpeg, id=1458, 1157.07281pt x 586.44093pt>
+<Mapping/fig/rtabmapexample.jpeg, id=1461, 1157.07281pt x 586.44093pt>
 File: Mapping/fig/rtabmapexample.jpeg Graphic file (type jpg)
 <use Mapping/fig/rtabmapexample.jpeg>
 Package pdftex.def Info: Mapping/fig/rtabmapexample.jpeg  used on input line 143.
 (pdftex.def)             Requested size: 386.96027pt x 196.12112pt.
- [72 <./Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png> <./Mapping/fig/rtabmapexample.jpeg>] [73]
-<Mapping/fig/3dlabrtabmap1.png, id=1477, 1181.41376pt x 661.47125pt>
+ [71 <./Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png> <./Mapping/fig/rtabmapexample.jpeg>] [72]
+<Mapping/fig/3dlabrtabmap1.png, id=1480, 1181.41376pt x 661.47125pt>
 File: Mapping/fig/3dlabrtabmap1.png Graphic file (type png)
 <use Mapping/fig/3dlabrtabmap1.png>
 Package pdftex.def Info: Mapping/fig/3dlabrtabmap1.png  used on input line 175.
 (pdftex.def)             Requested size: 446.13727pt x 249.78714pt.
- [74 <./Mapping/fig/3dlabrtabmap1.png>]
-<Mapping/fig/occupancygrids.png, id=1489, 956.57375pt x 490.83376pt>
+ [73 <./Mapping/fig/3dlabrtabmap1.png>]
+<Mapping/fig/occupancygrids.png, id=1491, 956.57375pt x 490.83376pt>
 File: Mapping/fig/occupancygrids.png Graphic file (type png)
 <use Mapping/fig/occupancygrids.png>
 Package pdftex.def Info: Mapping/fig/occupancygrids.png  used on input line 202.
 (pdftex.def)             Requested size: 409.71692pt x 210.23055pt.
- [75 <./Mapping/fig/occupancygrids.png>]
-<Mapping/fig/frontierdetected.png, id=1501, 660.4675pt x 619.31375pt>
+ [74 <./Mapping/fig/occupancygrids.png>]
+<Mapping/fig/frontierdetected.png, id=1504, 660.4675pt x 619.31375pt>
 File: Mapping/fig/frontierdetected.png Graphic file (type png)
 <use Mapping/fig/frontierdetected.png>
 Package pdftex.def Info: Mapping/fig/frontierdetected.png  used on input line 224.
 (pdftex.def)             Requested size: 273.14923pt x 256.13156pt.
- [76 <./Mapping/fig/frontierdetected.png>] [77]
-<Mapping/fig/autoexplorelab1.png, id=1518, 1262.7175pt x 797.98125pt>
+ [75 <./Mapping/fig/frontierdetected.png>] [76]
+<Mapping/fig/autoexplorelab1.png, id=1521, 1262.7175pt x 797.98125pt>
 File: Mapping/fig/autoexplorelab1.png Graphic file (type png)
 <use Mapping/fig/autoexplorelab1.png>
 Package pdftex.def Info: Mapping/fig/autoexplorelab1.png  used on input line 281.
 (pdftex.def)             Requested size: 400.61703pt x 253.1675pt.
- [78 <./Mapping/fig/autoexplorelab1.png>]
-<Mapping/fig/misintepretedpath.png, id=1526, 816.04875pt x 574.145pt>
+ [77 <./Mapping/fig/autoexplorelab1.png>]
+<Mapping/fig/misintepretedpath.png, id=1529, 816.04875pt x 574.145pt>
 File: Mapping/fig/misintepretedpath.png Graphic file (type png)
 <use Mapping/fig/misintepretedpath.png>
 Package pdftex.def Info: Mapping/fig/misintepretedpath.png  used on input line 294.
 (pdftex.def)             Requested size: 409.71692pt x 288.26326pt.
- [79 <./Mapping/fig/misintepretedpath.png>]) (./Inspection/inspection.tex [80]
+ [78 <./Mapping/fig/misintepretedpath.png>]) (./Inspection/inspection.tex [79]
 Chapter 6.
-[81
+[80
 
 ]
-<Inspection/fig/hole_rgbanddepth.jpg, id=1550, 1284.8pt x 481.8pt>
+<Inspection/fig/hole_rgbanddepth.jpg, id=1553, 1284.8pt x 481.8pt>
 File: Inspection/fig/hole_rgbanddepth.jpg Graphic file (type jpg)
 <use Inspection/fig/hole_rgbanddepth.jpg>
 Package pdftex.def Info: Inspection/fig/hole_rgbanddepth.jpg  used on input line 20.
 (pdftex.def)             Requested size: 364.19667pt x 136.5719pt.
-<Inspection/fig/roboflow_1.png, id=1553, 1200.485pt x 786.94pt>
+<Inspection/fig/roboflow_1.png, id=1556, 1200.485pt x 786.94pt>
 File: Inspection/fig/roboflow_1.png Graphic file (type png)
 <use Inspection/fig/roboflow_1.png>
 Package pdftex.def Info: Inspection/fig/roboflow_1.png  used on input line 31.
 (pdftex.def)             Requested size: 364.19667pt x 238.73752pt.
- [82 <./Inspection/fig/hole_rgbanddepth.jpg> <./Inspection/fig/roboflow_1.png>]
-<Inspection/fig/hole_overlap.png, id=1566, 822.07124pt x 377.41pt>
+ [81 <./Inspection/fig/hole_rgbanddepth.jpg> <./Inspection/fig/roboflow_1.png>]
+<Inspection/fig/hole_overlap.png, id=1569, 822.07124pt x 377.41pt>
 File: Inspection/fig/hole_overlap.png Graphic file (type png)
 <use Inspection/fig/hole_overlap.png>
 Package pdftex.def Info: Inspection/fig/hole_overlap.png  used on input line 48.
 (pdftex.def)             Requested size: 318.66948pt x 146.29669pt.
- [83 <./Inspection/fig/hole_overlap.png>] [84]
-<Inspection/fig/marker_example1.jpg, id=1583, 965.10562pt x 530.73282pt>
+ [82 <./Inspection/fig/hole_overlap.png>] [83]
+<Inspection/fig/marker_example1.jpg, id=1586, 965.10562pt x 530.73282pt>
 File: Inspection/fig/marker_example1.jpg Graphic file (type jpg)
 <use Inspection/fig/marker_example1.jpg>
 Package pdftex.def Info: Inspection/fig/marker_example1.jpg  used on input line 69.
 (pdftex.def)             Requested size: 364.19667pt x 200.27956pt.
- [85 <./Inspection/fig/marker_example1.jpg>]
-<Inspection/fig/robot_axis.png, id=1591, 357.58594pt x 319.94531pt>
+ [84 <./Inspection/fig/marker_example1.jpg>]
+<Inspection/fig/robot_axis.png, id=1595, 357.58594pt x 319.94531pt>
 File: Inspection/fig/robot_axis.png Graphic file (type png)
 <use Inspection/fig/robot_axis.png>
 Package pdftex.def Info: Inspection/fig/robot_axis.png  used on input line 83.
 (pdftex.def)             Requested size: 195.75163pt x 175.1454pt.
-<Inspection/fig/robot_axis_rviz.jpeg, id=1592, 894.34125pt x 880.28876pt>
+<Inspection/fig/robot_axis_rviz.jpeg, id=1596, 894.34125pt x 880.28876pt>
 File: Inspection/fig/robot_axis_rviz.jpeg Graphic file (type jpg)
 <use Inspection/fig/robot_axis_rviz.jpeg>
 Package pdftex.def Info: Inspection/fig/robot_axis_rviz.jpeg  used on input line 86.
 (pdftex.def)             Requested size: 195.75163pt x 192.67015pt.
- [86 <./Inspection/fig/robot_axis.png> <./Inspection/fig/robot_axis_rviz.jpeg>]
-<Inspection/fig/camera_frame.png, id=1604, 564.60938pt x 386.94562pt>
+ [85 <./Inspection/fig/robot_axis.png> <./Inspection/fig/robot_axis_rviz.jpeg>]
+<Inspection/fig/camera_frame.png, id=1606, 564.60938pt x 386.94562pt>
 File: Inspection/fig/camera_frame.png Graphic file (type png)
 <use Inspection/fig/camera_frame.png>
 Package pdftex.def Info: Inspection/fig/camera_frame.png  used on input line 109.
 (pdftex.def)             Requested size: 273.14923pt x 187.20195pt.
-<Inspection/fig/camera_tf.png, id=1606, 1003.49907pt x 398.99063pt>
+<Inspection/fig/camera_tf.png, id=1608, 1003.49907pt x 398.99063pt>
 File: Inspection/fig/camera_tf.png Graphic file (type png)
 <use Inspection/fig/camera_tf.png>
 Package pdftex.def Info: Inspection/fig/camera_tf.png  used on input line 120.
 (pdftex.def)             Requested size: 432.48051pt x 171.95834pt.
- [87 <./Inspection/fig/camera_frame.png> <./Inspection/fig/camera_tf.png>] [88]
-<Inspection/fig/confmat_real1.png, id=1624, 591.71063pt x 341.02406pt>
+ [86 <./Inspection/fig/camera_frame.png> <./Inspection/fig/camera_tf.png>] [87]
+<Inspection/fig/confmat_real1.png, id=1627, 591.71063pt x 341.02406pt>
 File: Inspection/fig/confmat_real1.png Graphic file (type png)
 <use Inspection/fig/confmat_real1.png>
 Package pdftex.def Info: Inspection/fig/confmat_real1.png  used on input line 149.
@@ -1593,135 +1588,139 @@ LaTeX Font Info:    Font shape `T1/Caladea-TLF/m/n' will be
 (Font)              scaled to size 7.68005pt on input line 157.
 LaTeX Font Info:    Font shape `T1/Caladea-TLF/m/n' will be
 (Font)              scaled to size 5.76004pt on input line 157.
-<Inspection/fig/rgb_v8_confusion_matrix.png, id=1626, 725.71124pt x 634.37pt>
+<Inspection/fig/rgb_v8_confusion_matrix.png, id=1629, 725.71124pt x 634.37pt>
 File: Inspection/fig/rgb_v8_confusion_matrix.png Graphic file (type png)
 <use Inspection/fig/rgb_v8_confusion_matrix.png>
 Package pdftex.def Info: Inspection/fig/rgb_v8_confusion_matrix.png  used on input line 174.
 (pdftex.def)             Requested size: 218.51521pt x 191.0094pt.
-<Inspection/fig/depth_v8_confusion_matrix.png, id=1627, 723.70375pt x 628.3475pt>
+<Inspection/fig/depth_v8_confusion_matrix.png, id=1630, 723.70375pt x 628.3475pt>
 File: Inspection/fig/depth_v8_confusion_matrix.png Graphic file (type png)
 <use Inspection/fig/depth_v8_confusion_matrix.png>
 Package pdftex.def Info: Inspection/fig/depth_v8_confusion_matrix.png  used on input line 177.
 (pdftex.def)             Requested size: 218.51521pt x 189.72334pt.
- [89 <./Inspection/fig/confmat_real1.png>] [90 <./Inspection/fig/rgb_v8_confusion_matrix.png> <./Inspection/fig/depth_v8_confusion_matrix.png>]
-<Inspection/fig/panel1.png, id=1648, 1043.9pt x 583.17876pt>
+ [88 <./Inspection/fig/confmat_real1.png>] [89 <./Inspection/fig/rgb_v8_confusion_matrix.png> <./Inspection/fig/depth_v8_confusion_matrix.png>]
+<Inspection/fig/panel1.png, id=1651, 1043.9pt x 583.17876pt>
 File: Inspection/fig/panel1.png Graphic file (type png)
 <use Inspection/fig/panel1.png>
 Package pdftex.def Info: Inspection/fig/panel1.png  used on input line 202.
 (pdftex.def)             Requested size: 218.51521pt x 122.07071pt.
-<Inspection/fig/panel2.png, id=1649, 1043.9pt x 583.17876pt>
+<Inspection/fig/panel2.png, id=1652, 1043.9pt x 583.17876pt>
 File: Inspection/fig/panel2.png Graphic file (type png)
 <use Inspection/fig/panel2.png>
 Package pdftex.def Info: Inspection/fig/panel2.png  used on input line 205.
 (pdftex.def)             Requested size: 218.51521pt x 122.07071pt.
-<Inspection/fig/panel3.png, id=1650, 1043.9pt x 583.17876pt>
+<Inspection/fig/panel3.png, id=1653, 1043.9pt x 583.17876pt>
 File: Inspection/fig/panel3.png Graphic file (type png)
 <use Inspection/fig/panel3.png>
 Package pdftex.def Info: Inspection/fig/panel3.png  used on input line 211.
 (pdftex.def)             Requested size: 218.51521pt x 122.07071pt.
-<Inspection/fig/panel4.png, id=1651, 1043.9pt x 583.17876pt>
+<Inspection/fig/panel4.png, id=1654, 1043.9pt x 583.17876pt>
 File: Inspection/fig/panel4.png Graphic file (type png)
 <use Inspection/fig/panel4.png>
 Package pdftex.def Info: Inspection/fig/panel4.png  used on input line 214.
 (pdftex.def)             Requested size: 218.51521pt x 122.07071pt.
-<Inspection/fig/panel5.png, id=1652, 1041.8925pt x 587.19376pt>
+<Inspection/fig/panel5.png, id=1655, 1041.8925pt x 587.19376pt>
 File: Inspection/fig/panel5.png Graphic file (type png)
 <use Inspection/fig/panel5.png>
 Package pdftex.def Info: Inspection/fig/panel5.png  used on input line 222.
 (pdftex.def)             Requested size: 250.38564pt x 141.10857pt.
- [91 <./Inspection/fig/panel1.png> <./Inspection/fig/panel2.png> <./Inspection/fig/panel3.png> <./Inspection/fig/panel4.png>]
-<Inspection/fig/hole_marker_fr2.png, id=1664, 1284.8pt x 722.7pt>
+ [90 <./Inspection/fig/panel1.png> <./Inspection/fig/panel2.png> <./Inspection/fig/panel3.png> <./Inspection/fig/panel4.png>]
+<Inspection/fig/hole_marker_fr2.png, id=1667, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr2.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr2.png>
 Package pdftex.def Info: Inspection/fig/hole_marker_fr2.png  used on input line 234.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr1.png, id=1665, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr1.png, id=1668, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr1.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr1.png>
 Package pdftex.def Info: Inspection/fig/hole_marker_fr1.png  used on input line 237.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr3.png, id=1666, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr3.png, id=1669, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr3.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr3.png>
 Package pdftex.def Info: Inspection/fig/hole_marker_fr3.png  used on input line 243.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr4.png, id=1667, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr4.png, id=1670, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr4.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr4.png>
 Package pdftex.def Info: Inspection/fig/hole_marker_fr4.png  used on input line 246.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr5.png, id=1668, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr5.png, id=1671, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr5.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr5.png>
 Package pdftex.def Info: Inspection/fig/hole_marker_fr5.png  used on input line 253.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr6.png, id=1669, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr6.png, id=1672, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr6.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr6.png>
 Package pdftex.def Info: Inspection/fig/hole_marker_fr6.png  used on input line 257.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
- [92 <./Inspection/fig/panel5.png> <./Inspection/fig/hole_marker_fr2.png (PNG copy)> <./Inspection/fig/hole_marker_fr1.png (PNG copy)> <./Inspection/fig/hole_marker_fr3.png (PNG copy)> <./Inspection/fig/hole_marker_fr4.png (PNG copy)> <./Inspection/fig/hole_marker_fr5.png (PNG copy)> <./Inspection/fig/hole_marker_fr6.png (PNG copy)>]
-<Inspection/fig/hallwaymap2.png, id=1678, 531.9875pt x 861.2175pt>
+ [91 <./Inspection/fig/panel5.png> <./Inspection/fig/hole_marker_fr2.png (PNG copy)> <./Inspection/fig/hole_marker_fr1.png (PNG copy)> <./Inspection/fig/hole_marker_fr3.png (PNG copy)> <./Inspection/fig/hole_marker_fr4.png (PNG copy)> <./Inspection/fig/hole_marker_fr5.png (PNG copy)> <./Inspection/fig/hole_marker_fr6.png (PNG copy)>]
+<Inspection/fig/hallwaymap2.png, id=1680, 531.9875pt x 861.2175pt>
 File: Inspection/fig/hallwaymap2.png Graphic file (type png)
 <use Inspection/fig/hallwaymap2.png>
 Package pdftex.def Info: Inspection/fig/hallwaymap2.png  used on input line 271.
 (pdftex.def)             Requested size: 150.23138pt x 243.20241pt.
-<Inspection/fig/realhallway2.png, id=1679, 508.90125pt x 819.06pt>
+<Inspection/fig/realhallway2.png, id=1681, 508.90125pt x 819.06pt>
 File: Inspection/fig/realhallway2.png Graphic file (type png)
 <use Inspection/fig/realhallway2.png>
 Package pdftex.def Info: Inspection/fig/realhallway2.png  used on input line 274.
 (pdftex.def)             Requested size: 150.23138pt x 241.79558pt.
-<Inspection/fig/odompaths.jpg, id=1680, 533.995pt x 917.4275pt>
+<Inspection/fig/odompaths.jpg, id=1682, 533.995pt x 917.4275pt>
 File: Inspection/fig/odompaths.jpg Graphic file (type jpg)
 <use Inspection/fig/odompaths.jpg>
 Package pdftex.def Info: Inspection/fig/odompaths.jpg  used on input line 277.
 (pdftex.def)             Requested size: 150.23138pt x 258.09584pt.
- [93 <./Inspection/fig/hallwaymap2.png> <./Inspection/fig/realhallway2.png> <./Inspection/fig/odompaths.jpg>]
+ [92 <./Inspection/fig/hallwaymap2.png> <./Inspection/fig/realhallway2.png> <./Inspection/fig/odompaths.jpg>]
 Overfull \hbox (4.06303pt too wide) in paragraph at lines 313--331
  [][] 
  []
 
-[94] [95]
-<Inspection/fig/testmarkerrgb.jpeg, id=1701, 1133.23375pt x 718.685pt>
+[93] [94]
+<Inspection/fig/testmarkerrgb.jpeg, id=1704, 1133.23375pt x 718.685pt>
 File: Inspection/fig/testmarkerrgb.jpeg Graphic file (type jpg)
 <use Inspection/fig/testmarkerrgb.jpeg>
 Package pdftex.def Info: Inspection/fig/testmarkerrgb.jpeg  used on input line 344.
 (pdftex.def)             Requested size: 216.24373pt x 137.13277pt.
-<Inspection/fig/testmarkerrviz.jpeg, id=1702, 831.105pt x 520.94624pt>
+<Inspection/fig/testmarkerrviz.jpeg, id=1705, 831.105pt x 520.94624pt>
 File: Inspection/fig/testmarkerrviz.jpeg Graphic file (type jpg)
 <use Inspection/fig/testmarkerrviz.jpeg>
 Package pdftex.def Info: Inspection/fig/testmarkerrviz.jpeg  used on input line 347.
 (pdftex.def)             Requested size: 220.79367pt x 138.3919pt.
-<Inspection/fig/markersonmap.jpeg, id=1704, 1067.99pt x 500.87125pt>
+<Inspection/fig/markersonmap.jpeg, id=1707, 1067.99pt x 500.87125pt>
 File: Inspection/fig/markersonmap.jpeg Graphic file (type jpg)
 <use Inspection/fig/markersonmap.jpeg>
 Package pdftex.def Info: Inspection/fig/markersonmap.jpeg  used on input line 357.
 (pdftex.def)             Requested size: 341.43307pt x 160.12921pt.
- [96 <./Inspection/fig/testmarkerrgb.jpeg> <./Inspection/fig/testmarkerrviz.jpeg> <./Inspection/fig/markersonmap.jpeg>]
-<Inspection/fig/beforemerge.jpeg, id=1712, 1267.73625pt x 634.37pt>
+ [95 <./Inspection/fig/testmarkerrgb.jpeg> <./Inspection/fig/testmarkerrviz.jpeg> <./Inspection/fig/markersonmap.jpeg>]
+<Inspection/fig/beforemerge.jpeg, id=1715, 1267.73625pt x 634.37pt>
 File: Inspection/fig/beforemerge.jpeg Graphic file (type jpg)
 <use Inspection/fig/beforemerge.jpeg>
 Package pdftex.def Info: Inspection/fig/beforemerge.jpeg  used on input line 377.
 (pdftex.def)             Requested size: 223.07211pt x 111.61655pt.
-<Inspection/fig/aftermerge.jpeg, id=1713, 867.24pt x 453.695pt>
+<Inspection/fig/aftermerge.jpeg, id=1716, 867.24pt x 453.695pt>
 File: Inspection/fig/aftermerge.jpeg Graphic file (type jpg)
 <use Inspection/fig/aftermerge.jpeg>
 Package pdftex.def Info: Inspection/fig/aftermerge.jpeg  used on input line 380.
 (pdftex.def)             Requested size: 213.96529pt x 111.93506pt.
- [97 <./Inspection/fig/beforemerge.jpeg> <./Inspection/fig/aftermerge.jpeg>]
-<Inspection/fig/results_depth_v8.png, id=1722, 867.24pt x 433.62pt>
+ [96 <./Inspection/fig/beforemerge.jpeg> <./Inspection/fig/aftermerge.jpeg>]
+<Inspection/fig/results_depth_v8.png, id=1725, 867.24pt x 433.62pt>
 File: Inspection/fig/results_depth_v8.png Graphic file (type png)
 <use Inspection/fig/results_depth_v8.png>
 Package pdftex.def Info: Inspection/fig/results_depth_v8.png  used on input line 396.
 (pdftex.def)             Requested size: 432.48051pt x 216.24045pt.
- [98 <./Inspection/fig/results_depth_v8.png>]
-<Inspection/fig/csv_marker1.png, id=1733, 755.82375pt x 424.58624pt>
+ [97 <./Inspection/fig/results_depth_v8.png>]
+<Inspection/fig/csv_marker1.png, id=1735, 755.82375pt x 424.58624pt>
 File: Inspection/fig/csv_marker1.png Graphic file (type png)
 <use Inspection/fig/csv_marker1.png>
 Package pdftex.def Info: Inspection/fig/csv_marker1.png  used on input line 425.
 (pdftex.def)             Requested size: 341.43307pt x 191.8006pt.
- [99 <./Inspection/fig/csv_marker1.png>]) (./conclusion/conclusion.tex [100]
+ [98 <./Inspection/fig/csv_marker1.png>]) (./discussion/discussion.tex [99]
 Chapter 7.
+) (./conclusion/conclusion.tex [100
+
+]
+Chapter 8.
 ) (./stellenbosch_ee_report.bbl [101
 
 ]
@@ -1761,21 +1760,21 @@ See the caption package documentation for explanation.
 
 ] (./stellenbosch_ee_report.aux)
 Package rerunfilecheck Info: File `stellenbosch_ee_report.out' has not changed.
-(rerunfilecheck)             Checksum: C780AA22316EAF1FC581843A91CAC648;12577.
+(rerunfilecheck)             Checksum: 61DBD884AFD012C4A931ED2562F71CF1;12678.
  ) 
 Here is how much of TeX's memory you used:
- 35411 strings out of 479142
- 723934 string characters out of 5875662
- 971478 words of memory out of 5000000
- 51915 multiletter control sequences out of 15000+600000
- 617720 words of font info for 347 fonts, out of 8000000 for 9000
+ 35427 strings out of 479142
+ 724237 string characters out of 5875662
+ 971520 words of memory out of 5000000
+ 51920 multiletter control sequences out of 15000+600000
+ 618446 words of font info for 351 fonts, out of 8000000 for 9000
  725 hyphenation exceptions out of 8191
  99i,15n,117p,1457b,969s stack positions out of 5000i,500n,10000p,200000b,80000s
 {/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/caladea/cld_cb3g7n.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/caladea/cld_fjy5hl.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/carlito/crlt_csjzgd.enc}</usr/share/texlive/texmf-dist/fonts/type1/huerta/caladea/Caladea-Bold.pfb></usr/share/texlive/texmf-dist/fonts/type1/huerta/caladea/Caladea-Italic.pfb></usr/share/texlive/texmf-dist/fonts/type1/huerta/caladea/Caladea-Regular.pfb></usr/share/texlive/texmf-dist/fonts/type1/typoland/carlito/Carlito-Bold.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi12.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi8.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb>
-Output written on stellenbosch_ee_report.pdf (124 pages, 36571700 bytes).
+Output written on stellenbosch_ee_report.pdf (124 pages, 36572546 bytes).
 PDF statistics:
- 2047 PDF objects out of 2073 (max. 8388607)
- 1688 compressed objects within 17 object streams
- 419 named destinations out of 1000 (max. 500000)
- 72433 words of extra memory for PDF output out of 74296 (max. 10000000)
+ 2054 PDF objects out of 2073 (max. 8388607)
+ 1695 compressed objects within 17 object streams
+ 420 named destinations out of 1000 (max. 500000)
+ 72441 words of extra memory for PDF output out of 74296 (max. 10000000)
 
