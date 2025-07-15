@@ -194,7 +194,7 @@ It is also important to note that the dataset used for training and evaluation w
 
 \subsection{Localization Accuracy}
 
-To evaluate the localization accuracy of the system, controlled tests were conducted in a hallway with five man-made rock faces placed side by side along the wall, as shown in Figure \ref{fig:fakerocksnumbered}. Manually drilled holes and ArUco markers were located on the surfaces at precisely measured positions using a tape measure to serve as ground truth. During each run, the system aimed to detect and record the 3D positions of all visible holes and markers using the RGB-D camera, with global coordinates computed through camera-to-robot and odometry-based transformations. Detailed results are provided in \textbf{Appendix XX}.
+To evaluate the localization accuracy of the system, controlled tests were conducted in a hallway with five man-made rock faces placed side by side along the wall, as shown in Figure \ref{fig:fakerocksnumbered}. Manually drilled holes and ArUco markers were located on the surfaces at precisely measured positions using a tape measure to serve as ground truth. During each run, the system aimed to detect and record the 3D positions of all visible holes and markers using the RGB-D camera, with global coordinates computed through camera-to-robot and odometry-based transformations. Detailed results are provided in Appendix C \textbf{(TBC)}.
 
 \begin{figure}[H]
     \centering
@@ -385,7 +385,7 @@ For ArUco marker detections, merging was handled differently. Since each marker 
 
 The use of unique IDs is especially important in the context of navigation and localization. Having distinguishable, non-repeating markers enables robots to unambiguously identify their location, even in symmetrical or repetitive environments. It also allows for future expansions such as route planning, map stitching, and inter-robot communication using shared marker landmarks. By enforcing ID-based uniqueness and applying careful merging thresholds, the system ensures both spatial clarity and semantic consistency in its output, forming a reliable basis for downstream inspection and mapping tasks.
 
-\subsection{Comparative Performance of YOLOv5 vs. YOLOv8 Models}
+\subsection{Comparative Performance of Different Models}
 
 To further optimize detection reliability in real-time inspection scenarios, both YOLOv5 and YOLOv8 models were trained and evaluated on the same RGB and depth datasets. While YOLOv8 served as the original baseline, YOLOv5 was introduced to test potential improvements in robustness, especially under challenging conditions such as fast motion or frame blur \cite{Terven2023ACR}. YOLOv8 introduces an updated architecture with improved detection head design and transformer-based enhancements that contribute to better generalization and faster convergence \cite{Terven2023ACR}.
 

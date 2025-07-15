@@ -11,51 +11,50 @@ Database file #1: mybib.bib
 -- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
 -- http://www.michaelshell.org/tex/ieeetran/bibtex/
 -- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
-Warning--empty booktitle in Taylor2014RateTC
 Warning--empty author in 2024ComparativeAO
 Warning--empty journal in Horner2016
 Warning--empty booktitle in Gengoccupancygrid
 
 Done.
-You've used 102 entries,
+You've used 97 entries,
             4087 wiz_defined-function locations,
-            1468 strings with 32968 characters,
-and the built_in function-call counts, 69742 in all, are:
-= -- 5570
-> -- 2061
-< -- 380
-+ -- 1094
-- -- 435
-* -- 3414
-:= -- 11094
-add.period$ -- 207
-call.type$ -- 102
-change.case$ -- 110
-chr.to.int$ -- 870
-cite$ -- 106
-duplicate$ -- 5074
-empty$ -- 5393
-format.name$ -- 501
-if$ -- 15989
+            1436 strings with 31848 characters,
+and the built_in function-call counts, 66784 in all, are:
+= -- 5336
+> -- 1975
+< -- 369
++ -- 1050
+- -- 416
+* -- 3265
+:= -- 10589
+add.period$ -- 197
+call.type$ -- 97
+change.case$ -- 105
+chr.to.int$ -- 849
+cite$ -- 100
+duplicate$ -- 4848
+empty$ -- 5149
+format.name$ -- 479
+if$ -- 15321
 int.to.chr$ -- 0
-int.to.str$ -- 102
-missing$ -- 988
-newline$ -- 487
-num.names$ -- 101
-pop$ -- 2508
+int.to.str$ -- 97
+missing$ -- 944
+newline$ -- 464
+num.names$ -- 96
+pop$ -- 2398
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 2
-skip$ -- 5307
+skip$ -- 5081
 stack$ -- 0
-substring$ -- 2245
-swap$ -- 3913
-text.length$ -- 90
+substring$ -- 2191
+swap$ -- 3756
+text.length$ -- 86
 text.prefix$ -- 0
 top$ -- 5
-type$ -- 102
-warning$ -- 4
-while$ -- 235
-width$ -- 105
-write$ -- 1147
-(There were 4 warnings)
+type$ -- 97
+warning$ -- 3
+while$ -- 227
+width$ -- 99
+write$ -- 1092
+(There were 3 warnings)
