@@ -88,8 +88,8 @@
 \contentsline {subsection}{\numberline {6.4.6}Outputs and Visualization}{95}{subsection.6.4.6}%
 \contentsline {section}{\numberline {6.5}Summary}{96}{section.6.5}%
 \contentsline {chapter}{\numberline {7}Discussion and Recommendations}{97}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Conclusion and Future Work}{99}{chapter.8}%
-\contentsline {chapter}{Bibliography}{100}{chapter*.103}%
-\contentsline {chapter}{\numberline {A}Project Planning Schedule}{110}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Outcomes Compliance}{111}{appendix.B}%
-\contentsline {chapter}{\numberline {C}Additional Data}{112}{appendix.C}%
+\contentsline {chapter}{\numberline {8}Conclusion}{99}{chapter.8}%
+\contentsline {chapter}{Bibliography}{101}{chapter*.103}%
+\contentsline {chapter}{\numberline {A}Project Planning Schedule}{111}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Outcomes Compliance}{112}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Additional Data}{113}{appendix.C}%
