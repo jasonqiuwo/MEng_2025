@@ -74,22 +74,22 @@
 \contentsline {chapter}{\numberline {6}Feature Identification and Inspection}{77}{chapter.6}%
 \contentsline {section}{\numberline {6.1}Blasthole Detection}{77}{section.6.1}%
 \contentsline {subsection}{\numberline {6.1.1}Dataset and Training Data}{78}{subsection.6.1.1}%
-\contentsline {subsection}{\numberline {6.1.2}Overlapping Detection Fusion}{79}{subsection.6.1.2}%
-\contentsline {section}{\numberline {6.2}ArUco Marker Detection}{80}{section.6.2}%
+\contentsline {subsection}{\numberline {6.1.2}Overlapping Detection Fusion}{80}{subsection.6.1.2}%
+\contentsline {section}{\numberline {6.2}ArUco Marker Detection}{81}{section.6.2}%
 \contentsline {section}{\numberline {6.3}Coordinates Transformation}{82}{section.6.3}%
-\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{82}{subsection.6.3.1}%
-\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{84}{subsection.6.3.2}%
-\contentsline {section}{\numberline {6.4}Testing and Results}{84}{section.6.4}%
-\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{84}{subsection.6.4.1}%
-\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{87}{subsection.6.4.2}%
-\contentsline {subsection}{\numberline {6.4.3}3D Map Validation using RTAB-Map}{91}{subsection.6.4.3}%
-\contentsline {subsection}{\numberline {6.4.4}Merging Strategies}{93}{subsection.6.4.4}%
-\contentsline {subsection}{\numberline {6.4.5}Comparative Performance of Different Models}{94}{subsection.6.4.5}%
-\contentsline {subsection}{\numberline {6.4.6}Outputs and Visualization}{95}{subsection.6.4.6}%
-\contentsline {section}{\numberline {6.5}Summary}{96}{section.6.5}%
-\contentsline {chapter}{\numberline {7}Discussion and Recommendations}{97}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Conclusion}{99}{chapter.8}%
-\contentsline {chapter}{Bibliography}{101}{chapter*.103}%
-\contentsline {chapter}{\numberline {A}Project Planning Schedule}{111}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Outcomes Compliance}{112}{appendix.B}%
-\contentsline {chapter}{\numberline {C}Additional Data}{113}{appendix.C}%
+\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{83}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{85}{subsection.6.3.2}%
+\contentsline {section}{\numberline {6.4}Testing and Results}{85}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{85}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{88}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}3D Map Validation using RTAB-Map}{92}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Merging Strategies}{94}{subsection.6.4.4}%
+\contentsline {subsection}{\numberline {6.4.5}Comparative Performance of Different Models}{95}{subsection.6.4.5}%
+\contentsline {subsection}{\numberline {6.4.6}Outputs and Visualization}{96}{subsection.6.4.6}%
+\contentsline {section}{\numberline {6.5}Summary}{97}{section.6.5}%
+\contentsline {chapter}{\numberline {7}Discussion and Recommendations}{98}{chapter.7}%
+\contentsline {chapter}{\numberline {8}Conclusion}{101}{chapter.8}%
+\contentsline {chapter}{Bibliography}{104}{chapter*.103}%
+\contentsline {chapter}{\numberline {A}Project Planning Schedule}{114}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Outcomes Compliance}{115}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Additional Data}{116}{appendix.C}%

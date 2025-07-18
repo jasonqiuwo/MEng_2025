@@ -1,14 +1,12 @@
-This is BibTeX, Version 0.99d
+This is BibTeX, Version 0.99d (TeX Live 2022/dev/Debian)
 Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: stellenbosch_ee_report.aux
-Reallocating 'name_of_file' (item size: 1) to 9 items.
 The style file: IEEEtran.bst
-Reallocating 'name_of_file' (item size: 1) to 6 items.
-Reallocating 'singl_function' (item size: 4) to 100 items.
-Reallocating 'singl_function' (item size: 4) to 100 items.
-Reallocating 'singl_function' (item size: 4) to 100 items.
-Reallocating 'wiz_functions' (item size: 4) to 6000 items.
-Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
 Database file #1: mybib.bib
 -- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
 -- http://www.michaelshell.org/tex/ieeetran/bibtex/
@@ -18,45 +16,45 @@ Warning--empty journal in Horner2016
 Warning--empty booktitle in Gengoccupancygrid
 
 Done.
-You've used 97 entries,
+You've used 100 entries,
             4087 wiz_defined-function locations,
-            1436 strings with 31848 characters,
-and the built_in function-call counts, 66784 in all, are:
-= -- 5336
-> -- 1975
-< -- 369
-+ -- 1050
-- -- 416
-* -- 3265
-:= -- 10589
-add.period$ -- 197
-call.type$ -- 97
-change.case$ -- 105
-chr.to.int$ -- 849
-cite$ -- 100
-duplicate$ -- 4848
-empty$ -- 5149
-format.name$ -- 479
-if$ -- 15321
+            1456 strings with 32586 characters,
+and the built_in function-call counts, 69787 in all, are:
+= -- 5577
+> -- 2066
+< -- 397
++ -- 1106
+- -- 438
+* -- 3423
+:= -- 11024
+add.period$ -- 203
+call.type$ -- 100
+change.case$ -- 108
+chr.to.int$ -- 921
+cite$ -- 103
+duplicate$ -- 5042
+empty$ -- 5355
+format.name$ -- 498
+if$ -- 16015
 int.to.chr$ -- 0
-int.to.str$ -- 97
-missing$ -- 944
-newline$ -- 464
-num.names$ -- 96
-pop$ -- 2398
+int.to.str$ -- 100
+missing$ -- 976
+newline$ -- 479
+num.names$ -- 99
+pop$ -- 2474
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 2
-skip$ -- 5081
+skip$ -- 5302
 stack$ -- 0
-substring$ -- 2191
-swap$ -- 3756
-text.length$ -- 86
+substring$ -- 2378
+swap$ -- 3934
+text.length$ -- 90
 text.prefix$ -- 0
 top$ -- 5
-type$ -- 97
+type$ -- 100
 warning$ -- 3
-while$ -- 227
-width$ -- 99
-write$ -- 1092
+while$ -- 236
+width$ -- 103
+write$ -- 1129
 (There were 3 warnings)
