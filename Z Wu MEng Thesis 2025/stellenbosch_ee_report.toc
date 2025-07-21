@@ -5,7 +5,7 @@
 \contentsline {chapter}{Opsomming}{iii}{chapter*.3}%
 \babel@toc {english}{}\relax 
 \contentsline {chapter}{Acknowledgements}{iv}{chapter*.4}%
-\contentsline {chapter}{Nomenclature}{viii}{chapter*.6}%
+\contentsline {chapter}{Nomenclature}{viii}{chapter*.7}%
 \contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Background and Motivation}{2}{section.1.1}%
 \contentsline {section}{\numberline {1.2}Aims and Objectives}{2}{section.1.2}%
@@ -46,9 +46,9 @@
 \contentsline {section}{\numberline {4.2}Simulation}{44}{section.4.2}%
 \contentsline {subsection}{\numberline {4.2.1}Kinematic Model}{44}{subsection.4.2.1}%
 \contentsline {subsection}{\numberline {4.2.2}System Simulation}{46}{subsection.4.2.2}%
-\contentsline {subsubsection}{Variation of Pivoting Angles}{47}{subsubsection*.43}%
-\contentsline {subsubsection}{Variation of Rotating Speed}{50}{subsubsection*.51}%
-\contentsline {subsubsection}{Variation of Moving Speed}{51}{subsubsection*.55}%
+\contentsline {subsubsection}{Variation of Pivoting Angles}{47}{subsubsection*.44}%
+\contentsline {subsubsection}{Variation of Rotating Speed}{50}{subsubsection*.52}%
+\contentsline {subsubsection}{Variation of Moving Speed}{51}{subsubsection*.56}%
 \contentsline {section}{\numberline {4.3}Prototype Development}{52}{section.4.3}%
 \contentsline {subsection}{\numberline {4.3.1}Mechanical Design}{52}{subsection.4.3.1}%
 \contentsline {subsection}{\numberline {4.3.2}Electrical Design}{55}{subsection.4.3.2}%
@@ -66,10 +66,10 @@
 \contentsline {subsection}{\numberline {5.2.2}3D Mapping Tests}{69}{subsection.5.2.2}%
 \contentsline {section}{\numberline {5.3}Autonomous Exploration}{70}{section.5.3}%
 \contentsline {subsection}{\numberline {5.3.1}Frontier-Based Exploration}{71}{subsection.5.3.1}%
-\contentsline {subsubsection}{Frontier Detection}{71}{subsubsection*.76}%
-\contentsline {subsubsection}{Goal Selection}{72}{subsubsection*.77}%
-\contentsline {subsubsection}{Navigation Execution}{73}{subsubsection*.79}%
-\contentsline {subsubsection}{Iterative Exploration}{73}{subsubsection*.80}%
+\contentsline {subsubsection}{Frontier Detection}{71}{subsubsection*.77}%
+\contentsline {subsubsection}{Goal Selection}{72}{subsubsection*.78}%
+\contentsline {subsubsection}{Navigation Execution}{73}{subsubsection*.80}%
+\contentsline {subsubsection}{Iterative Exploration}{73}{subsubsection*.81}%
 \contentsline {subsection}{\numberline {5.3.2}Frontier-based Exploration Tests}{74}{subsection.5.3.2}%
 \contentsline {section}{\numberline {5.4}Summary}{76}{section.5.4}%
 \contentsline {chapter}{\numberline {6}Feature Identification and Inspection}{77}{chapter.6}%
@@ -90,7 +90,7 @@
 \contentsline {section}{\numberline {6.5}Summary}{97}{section.6.5}%
 \contentsline {chapter}{\numberline {7}Discussion and Recommendations}{98}{chapter.7}%
 \contentsline {chapter}{\numberline {8}Conclusion}{101}{chapter.8}%
-\contentsline {chapter}{Bibliography}{104}{chapter*.103}%
+\contentsline {chapter}{Bibliography}{104}{chapter*.104}%
 \contentsline {chapter}{\numberline {A}Project Planning Schedule}{114}{appendix.A}%
 \contentsline {chapter}{\numberline {B}Outcomes Compliance}{115}{appendix.B}%
 \contentsline {chapter}{\numberline {C}Additional Data}{116}{appendix.C}%

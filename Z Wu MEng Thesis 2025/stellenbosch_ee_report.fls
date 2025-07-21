@@ -1410,6 +1410,16 @@ INPUT frontmatter/acknowledgements.tex
 INPUT ./frontmatter/acknowledgements.tex
 INPUT ./frontmatter/acknowledgements.tex
 INPUT frontmatter/acknowledgements.tex
+INPUT ./frontmatter/fig/ESL_logo.png
+INPUT ./frontmatter/fig/ESL_logo.png
+INPUT frontmatter/fig/ESL_logo.png
+INPUT ./frontmatter/fig/ESL_logo.png
+INPUT ./frontmatter/fig/ESL_logo.png
+INPUT ./frontmatter/fig/Enaex-Africa.jpg
+INPUT ./frontmatter/fig/Enaex-Africa.jpg
+INPUT frontmatter/fig/Enaex-Africa.jpg
+INPUT ./frontmatter/fig/Enaex-Africa.jpg
+INPUT ./frontmatter/fig/Enaex-Africa.jpg
 INPUT ./stellenbosch_ee_report.toc
 INPUT stellenbosch_ee_report.toc
 INPUT stellenbosch_ee_report.toc

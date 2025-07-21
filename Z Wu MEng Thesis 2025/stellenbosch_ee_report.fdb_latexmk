@@ -1,12 +1,12 @@
 # Fdb version 3
-["bibtex stellenbosch_ee_report"] 1752851336 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1752851485
+["bibtex stellenbosch_ee_report"] 1753088935 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1753089002
   "./IEEEtran.bst" 1747816166 57748 7c8250ecf02814ce6ddc0cdbb63df1dd ""
   "mybib.bib" 1752828389 46008 333c2fe58ad6375b467497106a36c65b ""
-  "stellenbosch_ee_report.aux" 1752851484 58284 b7d1ffd3f4ea241c9604a0f589900fbd "pdflatex"
+  "stellenbosch_ee_report.aux" 1753089002 58288 62e196ac4f0b2e32d3555c3e673e0a3c "pdflatex"
   (generated)
   "stellenbosch_ee_report.bbl"
   "stellenbosch_ee_report.blg"
-["pdflatex"] 1752851477 "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1752851485
+["pdflatex"] 1753088995 "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1753089002
   "/etc/texmf/web2c/texmf.cnf" 1722846339 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" 1752581285 4584 e552c76e763018f22020d6472c680930 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/caladea/cld_cb3g7n.enc" 1408564761 3303 fd48c49ada53e2716120e30f37b0a143 ""
@@ -358,9 +358,11 @@
   "conclusion/conclusion.tex" 1752826152 7522 d15e7948d20f2893d8ac2077077803ee ""
   "discussion/discussion.tex" 1752827328 6766 92475bd9f8dc3dee589fb23671cbe76f ""
   "frontmatter/abstract.tex" 1752851477 3170 45ad9b02e13b36ed412a35ddc8b6a0dc ""
-  "frontmatter/acknowledgements.tex" 1752851328 201 761672b6e577f925ce9ac28bb1406cf9 ""
+  "frontmatter/acknowledgements.tex" 1753088994 2262 f52e21b2e2a378b6f7ad5c30e76f3ff4 ""
   "frontmatter/declaration.tex" 1752506436 3851 d704eeca81ad01c32f6fb3ac15877ed6 ""
   "frontmatter/fig//stb-thesis-frntp.pdf" 1747816166 10779 eb59620f3b7a90e77ae505e52128d31f ""
+  "frontmatter/fig/ESL_logo.png" 1753088676 36142 d19eba971dc56b5d8e3e18e7a1105ddd ""
+  "frontmatter/fig/Enaex-Africa.jpg" 1753088665 15016 85f65e1218c705a21d8adc99d25a7297 ""
   "frontmatter/fig/Plagiarism_Declaration.pdf" 1752505506 233319 ac58473d0fda036ed4b4732d58baa8f6 ""
   "frontmatter/nomenclature.tex" 1747816166 3178 323e5f1db21cfc4fc50f4a4c19136822 ""
   "frontmatter/title_page.tex" 1752486825 1627 25620e5772379c09eae338e0608df7d9 ""
@@ -379,11 +381,11 @@
   "methodology/fig/subtenvironment.png" 1747816166 1261191 6c0a3f9b76ec1ae5a42eba5a74380949 ""
   "methodology/fig/subtwhole.png" 1747816166 153157 58c0daceb3fbc64cbfc98a7c0acdf461 ""
   "methodology/methodology.tex" 1751275020 19866 a0932d27c8314b881c2eef37268aa570 ""
-  "stellenbosch_ee_report.aux" 1752851484 58284 b7d1ffd3f4ea241c9604a0f589900fbd "pdflatex"
-  "stellenbosch_ee_report.bbl" 1752851336 33685 3bae05ef993a615b7f4aaae6a00e971a "bibtex stellenbosch_ee_report"
-  "stellenbosch_ee_report.out" 1752851484 12869 e7744ca261f2ca23fcf594c1266e0788 "pdflatex"
+  "stellenbosch_ee_report.aux" 1753089002 58288 62e196ac4f0b2e32d3555c3e673e0a3c "pdflatex"
+  "stellenbosch_ee_report.bbl" 1753088935 33685 3bae05ef993a615b7f4aaae6a00e971a "bibtex stellenbosch_ee_report"
+  "stellenbosch_ee_report.out" 1753089002 12869 100303cc46f016ec84655cab90a743f4 "pdflatex"
   "stellenbosch_ee_report.tex" 1752581285 4584 e552c76e763018f22020d6472c680930 ""
-  "stellenbosch_ee_report.toc" 1752851484 7692 76cd2ab9300f7f396e67ccb79b8cc3ca "pdflatex"
+  "stellenbosch_ee_report.toc" 1753089002 7692 77b8f850d10bc4c5feffc37fd6b0b54c "pdflatex"
   (generated)
   "stellenbosch_ee_report.aux"
   "stellenbosch_ee_report.log"
