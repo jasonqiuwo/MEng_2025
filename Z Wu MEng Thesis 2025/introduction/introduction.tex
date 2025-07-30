@@ -2,13 +2,13 @@
 
 \chapter{Introduction}
 \label{chap:introduction}
-
-Underground environments, such as tunnels, mines, and caves, present significant challenges for human operation due to poor visibility, structural instability, and confined spaces \cite{NandaReview}. Ensuring the safety and the ability to navigate within such environments requires continuous inspection, which is a traditionally labor-intensive, time-consuming, and dangerous task. Autonomous robotic systems \cite{Lsch2018DesignOA} offer a promising solution by enabling remote inspection and real-time environmental monitoring while minimizing risk to human workers. With recent advances in SLAM \cite{TAHERI2021104032}, sensor fusion \cite{liosam2020shan, Xiong2024LiDARInertialVF, Sun2024ALI}, these robust mobile platforms \cite{MontanoOlivan2024FromUM} are being deployed underground more frequently to map complex areas, monitor hazards, and support various maintenance operations. Figure \ref{fig:introimg} shows a typical underground mining environment with an operating vehicle. 
+ 
+Underground environments, such as tunnels, mines, and caves, present significant challenges for human operation due to poor visibility, structural instability, and confined spaces \cite{NandaReview}. Ensuring the safety within such environments requires continuous inspection, which is a traditionally labor-intensive, time-consuming, and dangerous task. Autonomous robotic systems \cite{Lsch2018DesignOA} offer a promising solution by enabling remote inspection and real-time environmental monitoring while minimizing risk to human workers. With recent advances in SLAM \cite{TAHERI2021104032}, and sensor fusion \cite{liosam2020shan, Xiong2024LiDARInertialVF, Sun2024ALI}, these robust mobile platforms \cite{MontanoOlivan2024FromUM} are being deployed underground more frequently to map complex areas, monitor hazards, and support various maintenance operations. Figure \ref{fig:introimg} shows a typical underground mining environment with an operating vehicle. 
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\linewidth]{introduction/fig/Digging-Deeper-Exploring-the-Fascinating-World-of-Underground-Mining-and-Exploration.jpg}
-    \caption{Typically underground environment with operating vehicle in the tunnel \cite{GYAIntroImage}.}
+    \includegraphics[width=0.95\linewidth]{introduction/fig/NRE.png}
+    \caption{Typically underground environment with operating vehicle in the confined space \cite{GYAIntroImage}.}
     \label{fig:introimg}
 \end{figure}
 
@@ -53,13 +53,11 @@ The system also faced initial computational challenges. During the early stages,
 
 This thesis begins with an introduction to the background, objectives, and limitations of this research. Then, chapter 2 presents a review of the relevant literature, focusing on the general mining background, as well as the existing research and robotic systems developed for underground mapping and inspection. Chapter 3 describes the overall methodology, including system design, hardware setup, and software architecture used for the project. 
 
-Chapter 4 discusses the development of a rotating 2D LiDAR system, including both simulation and real-world testing to evaluate and verify its performance. Chapter 5 focuses on the implementation of the 2D mapping and exploration algorithms used to autonomously navigate and build a map of the environment. Chapter 6 covers the development of the feature extraction algorithms and the detection system, and how these elements are integrated with the 3D mapping framework. 
-
-Chapter 7 discusses the overall results and makes recommendations for potential improvement. Chapter 8 concludes the thesis and mentions the possible directions for future work. Figure \ref{fig:thesislayout} provides a visual summary of the thesis structure.
+Chapter 4 discusses the development of a rotating 2D LiDAR system, including both simulation and real-world testing to evaluate and verify its performance. Chapter 5 focuses on the implementation of the 2D mapping and exploration algorithms used to autonomously navigate and build a map of the environment. Chapter 6 covers the development of the feature extraction algorithms and the detection system, and how these elements are integrated with the 3D mapping framework. Chapter 7 discusses the overall results, makes recommendations for potential improvement, and concludes the thesis. Figure \ref{fig:thesislayout} provides a visual summary of the thesis structure.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\linewidth]{introduction/fig/flowchart.png}
+    \includegraphics[width=0.95\linewidth]{introduction/fig/thesis_layout_new.png}
     \caption{Layout of the thesis.}
     \label{fig:thesislayout}
 \end{figure}

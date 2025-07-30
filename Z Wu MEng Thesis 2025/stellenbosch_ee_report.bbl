@@ -73,9 +73,9 @@ L.~Montano-Oliv'an, J.~A. Placed, L.~Montano, and M.~T. L{\'a}zaro, ``From
 
 \bibitem{GYAIntroImage}
 \BIBentryALTinterwordspacing
-GYA, ``Digging deeper: Exploring the fascinating world of underground mining
-  and exploration,'' 2023, accessed: Apr 14, 2025. [Online]. Available:
-  \url{https://hetherington.net.au/wp-content/uploads/2023/06/Digging-Deeper-Exploring-the-Fascinating-World-of-Underground-Mining-and-Exploration.jpg}
+Dok-Ing, ``Underground mining: Nre drill rig at glance,'' 2023, accessed: Jul
+  30, 2025. [Online]. Available:
+  \url{https://dok-ing.hr/wp-content/uploads/2022/03/NRE-Narrow-Reef-Equipment-ULP-Cycle.webp}
 \BIBentrySTDinterwordspacing
 
 \bibitem{Zhang2024ResearchOT}
@@ -400,6 +400,22 @@ C.~Wang and Y.~Wu, ``Research on laser slam algorithm for multi sensor fusion
   2023. [Online]. Available: \url{https://doi.org/10.1109/frse58934.2023.00054}
 \BIBentrySTDinterwordspacing
 
+\bibitem{Cooper2018RangeIC}
+\BIBentryALTinterwordspacing
+M.~A. Cooper, J.~F. Raquet, and R.~B. Patton, ``Range information
+  characterization of the hokuyo ust-20lx lidar sensor,'' \emph{Photonics},
+  vol.~5, p.~12, 2018. [Online]. Available:
+  \url{https://doi.org/10.3390/PHOTONICS5020012}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Ikhtiar2023DesignAC}
+\BIBentryALTinterwordspacing
+A.~Ikhtiar, D.~Qurban, and S.~Samo, ``Design and control of a self-driving
+  vehicle using rp lidar,'' \emph{2023 International Conference on Robotics and
+  Automation in Industry (ICRAI)}, pp. 1--5, 2023. [Online]. Available:
+  \url{https://doi.org/10.1109/ICRAI57502.2023.10089600}
+\BIBentrySTDinterwordspacing
+
 \bibitem{3dlidarcompare}
 S.~Cattini, D.~Cassanelli, L.~Di~Cecilia, L.~Ferrari, and L.~Rovati, ``A
   procedure for the characterization and comparison of 3-d lidar systems,''
@@ -421,6 +437,13 @@ N.~Ramadhania, M.~N. Cahyadi, T.~Asfihani, and H.~F. Suhandri, ``Integration of
   Available: \url{https://doi.org/10.1088/1755-1315%2F1418%2F1%2F012025}
 \BIBentrySTDinterwordspacing
 
+\bibitem{2Dand3DLiDAR}
+\BIBentryALTinterwordspacing
+RoboSense, ``The intelligent evolution of agv is short of a 3d lidar?'' 2022,
+  accessed: Mar 31, 2025. [Online]. Available:
+  \url{https://www.robosense.ai/en/tech-show-93}
+\BIBentrySTDinterwordspacing
+
 \bibitem{VeloVSLivox}
 \BIBentryALTinterwordspacing
 C.~Kelly, B.~Wilkinson, A.~Abd-Elrahman, O.~Cordero, and H.~A. Lassiter,
@@ -435,29 +458,6 @@ C.~Kelly, B.~Wilkinson, A.~Abd-Elrahman, O.~Cordero, and H.~A. Lassiter,
 Y.~Zhang, P.~Shi, and J.~Li, ``3d lidar slam: A survey,'' \emph{The
   Photogrammetric Record}, vol.~39, pp. 457 -- 517, 2024. [Online]. Available:
   \url{https://api.semanticscholar.org/CorpusID:269826738}
-\BIBentrySTDinterwordspacing
-
-\bibitem{2Dand3DLiDAR}
-\BIBentryALTinterwordspacing
-RoboSense, ``The intelligent evolution of agv is short of a 3d lidar?'' 2022,
-  accessed: Mar 31, 2025. [Online]. Available:
-  \url{https://www.robosense.ai/en/tech-show-93}
-\BIBentrySTDinterwordspacing
-
-\bibitem{Cooper2018RangeIC}
-\BIBentryALTinterwordspacing
-M.~A. Cooper, J.~F. Raquet, and R.~B. Patton, ``Range information
-  characterization of the hokuyo ust-20lx lidar sensor,'' \emph{Photonics},
-  vol.~5, p.~12, 2018. [Online]. Available:
-  \url{https://doi.org/10.3390/PHOTONICS5020012}
-\BIBentrySTDinterwordspacing
-
-\bibitem{Ikhtiar2023DesignAC}
-\BIBentryALTinterwordspacing
-A.~Ikhtiar, D.~Qurban, and S.~Samo, ``Design and control of a self-driving
-  vehicle using rp lidar,'' \emph{2023 International Conference on Robotics and
-  Automation in Industry (ICRAI)}, pp. 1--5, 2023. [Online]. Available:
-  \url{https://doi.org/10.1109/ICRAI57502.2023.10089600}
 \BIBentrySTDinterwordspacing
 
 \bibitem{UlHassan20233DMF}
