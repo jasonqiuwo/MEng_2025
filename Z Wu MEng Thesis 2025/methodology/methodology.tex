@@ -25,7 +25,7 @@ The robotic system was developed on the Clearpath Husky platform \cite{clearpath
     \label{fig:huskyb4andafter}
 \end{figure}
 
-The system utilizes reliable, off-the-shelf components for the sensors to ensure efficient integration and data processing. The core configuration used throughout this research included a single SICK TIM 571 2D LiDAR and two Intel RealSense D435i depth cameras mounted at the front of the robot, as shown in Figure \ref{fig:sensorafter}. The TIM 571, with a maximum range of 20 meters and an angular resolution of 0.33 degrees, provides accurate distance measurements, making it well-suited for 2D mapping and navigation in confined underground spaces. The two front-facing RealSense cameras capture both RGB and depth data, enabling the system to perform tasks such as hole detection and basic 3D mapping.
+The system utilizes reliable, off-the-shelf components for the sensors to ensure efficient integration and data processing. The core configuration used throughout this research included two SICK TIM 571 2D LiDARs and four Intel RealSense D435i depth cameras mounted at the front of the robot, as shown in Figure \ref{fig:sensorafter}. The TIM 571, with a maximum range of 20 meters and an angular resolution of 0.33 degrees, provides accurate distance measurements, making it well-suited for 2D mapping and navigation in confined underground spaces. The front-facing RealSense camera captures both RGB and depth data for basic mapping, with the cameras on the sides enabling the system to perform tasks such as hole detection. 
 
 \begin{figure}[H]
     \centering
@@ -34,14 +34,14 @@ The system utilizes reliable, off-the-shelf components for the sensors to ensure
     \label{fig:sensorafter}
 \end{figure}
 
-These initial sensors formed the basis for all experiments and evaluations discussed in this work. However, additional sensing components have recently been integrated to support future developments. A second SICK TIM 571 LiDAR has been added, allowing one to remain fixed for standard 2D mapping, while the other is mounted on a rotating mechanism to approximate 3D scanning and enhance spatial understanding. Furthermore, three more RealSense D435i cameras have been installed on the left, right, and back sides of the robot to enable 360-degree visual coverage. A fifth depth camera, positioned at the front and angled downward, has also been added to support terrain classification in future phases of the project. These enhancements are intended to expand the robot's perception capabilities for more complex and dynamic environments beyond the scope of this current research.
+These initial sensors formed the basis for all experiments and evaluations discussed in this work. However, additional sensing components have recently been integrated to support future developments. The additional SICK TIM 571 LiDAR has been added, allowing one to remain fixed for standard 2D mapping, while the other is mounted on a rotating mechanism to approximate 3D scanning and enhance spatial understanding. Furthermore, RealSense D435i cameras have been installed on the left and right side of the robot to enable 360-degree visual coverage. Another depth camera, positioned at the front and angled downward, has also been added to support terrain classification in future phases of the project. These enhancements are intended to expand the robot's perception capabilities for more complex and dynamic environments beyond the scope of this current research.
 
 For processing, two Intel NUC i7 PCs act as the main computational units. These devices are responsible for interfacing with all sensors, running real-time algorithms, and recording data. This dual-computer setup helps distribute the processing load and increases overall system robustness. Due to the payload capacity and physical space constraints of the Husky, careful consideration was given to the selection and arrangement of the batteries. As shown in Figure \ref{fig:batteryconfig} below, two Solar Gel deep-cycled 12 V batteries of 33 Ah were connected in series to provide sufficient voltage to the dual NUC i7 computers, which each require a regulated 19 V input at 6.35 A. This high power demand required a custom battery setup that could balance the power output with size and weight limits imposed by the robot platform itself. Additionally, one of the batteries is configured with regulated 5 V and 12 V outputs, which are used to power other essential components like the WiFi router, LiDAR sensors, and USB hubs. This setup ensures a rather clean and organized power distribution system, enabling a continuous and stable operation in the field.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.98\linewidth]{methodology/fig/huskybatteryconfig.png} 
-    \caption{Updated battery configuration for the overall project.}
+    \caption{Updated battery configuration for the overall project. The white top plate was removed to see the electronics inside the Husky robot.}
     \label{fig:batteryconfig}
 \end{figure}
 
@@ -51,7 +51,7 @@ The system architecture shown in Figure \ref{fig:networkconfig} demonstrates the
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\linewidth]{methodology/fig/networkconfig.png}
+    \includegraphics[width=0.95\linewidth]{methodology/fig/systemintegration.pdf}
     \caption{Overview of the network configuration for the system.}
     \label{fig:networkconfig}
 \end{figure}
@@ -66,9 +66,9 @@ The robot operates using ROS 2 (Robot Operating System) with Humble distribution
 
 % Mapping and exploration were handled using the SLAM toolbox \cite{Macenski2021SLAMTS} and frontier-based exploration algorithms \cite{topiwala2018frontierbasedexplorationautonomous}. Global path planning is achieved through the A* algorithm, whereas local path planning uses pure pursuit. Both paths are further refined and interpolated using the B-spline method to ensure relatively smoother motion, especially in narrow spaces and clustered corridors. 
 
-The autonomous mapping and exploration capabilities were developed, which allow the robot to navigate and build maps of unknown environments without human intervention. To ensure the data transferring speed and support real-time monitoring and analysis, a digital twin was created using Unity. This interactive visualization runs over WiFi and provides a live view of the robot's position and speed, mapped environment, and other possible sensor data. By offloading visualization to an external system, the digital twin minimizes the computational load on the robot itself, allowing its onboard computers to focus more efficiently on critical tasks.
+The autonomous mapping and exploration capabilities were developed, which allow the robot to navigate and build maps of unknown environments without human intervention. To ensure the data transfer speed and support real-time monitoring and analysis, a digital twin was created using Unity. This interactive visualization runs over WiFi and provides a live view of the robot's position and speed, mapped environment, and other possible sensor data. By offloading visualization to an external system, the twin minimizes the computational load on the robot itself, allowing its onboard computers to focus more efficiently on critical tasks.
 
-For feature inspections, the system used a combination of vision-based algorithms to detect, localize, and log information about the features, such as blast holes and ArUco markers. Detected features are filtered using depth data and clustered to improve reliability and reduce repeated data. Odometry and transform data from the robot are used to calculate the positions of the detected features in a global 3D map, which allows them to be saved locally and localized in the real-world coordinates. 
+For feature inspections, the system used a combination of vision-based algorithms to detect, localize, and log information about the features, such as blast holes and ArUco markers. Detected features were filtered using depth data and clustered to improve reliability and reduce repeated data. Odometry and transform data from the robot are used to calculate the positions of the detected features in a global 3D map, which allows them to be saved locally and localized in the real-world coordinates. 
 
 All core functions, SLAM, exploration, inspection, and localization, are tightly integrated and run concurrently on the two onboard computers. Shared topics and synchronized transforms allow these modules to communicate efficiently while reducing delays. This design ensures that the robot can explore autonomously while simultaneously detecting and localizing key features in its environment. More detailed approaches will be addressed in Chapter \ref{chap:mapandexplore} and Chapter \ref{chap:inspection}.
 
@@ -115,7 +115,7 @@ Following the MATLAB simulation of the rotating 2D LiDAR, a physical prototype o
 
 The indoor testing served as a critical step in identifying system limitations and refining operational parameters before any potential field deployment. Factors such as lighting variability, reflective surfaces, and confined space geometry provided realistic challenges that helped evaluate the robustness of the SLAM, exploration, and inspection algorithms. 
 
-The indoor testing was conducted within the research lab where the project was developed; a map of the lab is depicted in Figure \ref{fig:labmapedit}. The space highlighted in blue is the maximum allowable space for the robot to traverse and navigate in. The space covered in light green is usually more clustered with people or chairs, which does not count towards the traversable areas. This controlled environment provided a suitable space for initial experiments involving 2D mapping and was closed enough for autonomous exploration using the Husky robot. The lab setting allowed for repeatable tests and safer monitoring of various components, and the algorithms were tested while the robot started from different starting points within the lab environment. With the sensors and processing units securely mounted on the Husky platform, the robot was able to navigate the lab environment autonomously while generating accurate 2D maps in real time.
+The indoor testing was conducted within the research lab where the project was developed; a map of the lab is depicted in Figure \ref{fig:labmapedit}. The space highlighted in blue is the maximum allowable space for the robot to traverse and navigate in. The space covered in light green is usually more clustered with people or chairs, which does not count towards the traversable areas. This controlled environment provided a suitable space for initial experiments involving 2D mapping and the autonomous exploration using the Husky robot. The lab setting allowed for repeatable tests and safer monitoring of various components, and the algorithms were tested while the robot started from different starting points within the lab environment. With the sensors and processing units securely mounted on the Husky platform, the robot was able to navigate the lab environment autonomously while generating accurate 2D maps in real time.
 
 \begin{figure}[H]
     \centering
@@ -126,14 +126,16 @@ The indoor testing was conducted within the research lab where the project was d
 
 Further inspection testing was carried out in a hallway within the same lab as marked in Figure \ref{fig:labmapedit}, which was specifically prepared for this. This hallway included man-made rock faces built from cement and stones, designed to stimulate rather realistic underground surfaces for inspection, as shown in Figure \ref{fig:rockface1}. Drilled holes were added at random locations to test the performance of the hole detection system using the depth cameras, circled in blue in Figure \ref{fig:rockface1}. Additionally, printed ArUco markers were placed throughout the rock faces, as shown within the red circles in the figure below. This is to evaluate the accuracy and robustness of the marker detection and localization algorithms. This mixed testing environment provided a practical and reliable setup for validating the robot's localization as well as the inspection capabilities in real-world environments.
 
-\begin{figure}[H]
+\begin{figure}[h]
     \centering
     \includegraphics[width=0.9\linewidth]{methodology/fig/fakerockface1.png}
     \caption{Man-made rock faces used for inspection testing.}
     \label{fig:rockface1}
 \end{figure}
 
-To evaluate the accuracy of the detection and localization algorithms, the physical positions of all drilled holes and printed ArUco markers in the hallway were manually measured using a tape measure. These measurements were taken relative to a fixed reference point on the ground, which also served as the robot's starting position during each test run. By aligning the robot's initial pose with this predefined set point, the recorded ground truth positions could be directly compared with the coordinate data outputted by the detection algorithms. This setup enabled a reliable and consistent method for validating the system's accuracy.
+% To evaluate the accuracy of the detection and localization algorithms, the physical positions of all drilled holes and printed ArUco markers in the hallway were manually measured using a tape measure. These measurements were taken relative to a fixed reference point on the ground, which also served as the robot's starting position during each test run. By aligning the robot's initial pose with this predefined set point, the recorded ground truth positions could be directly compared with the coordinate data outputted by the detection algorithms. This setup enabled a reliable and consistent method for validating the system's accuracy.
+
+To evaluate the accuracy of the detection and localization algorithms, the physical positions of all drilled holes and printed ArUco markers in the hallway were manually measured using a tape measure. These measurements were taken relative to a fixed reference point on the ground, which also served as the robot's starting position during each test run. By aligning the robot's initial pose with this predefined set point, the recorded ground truth positions could be directly compared with the coordinate data outputted by the detection algorithms. This setup enabled a reliable and consistent method for validating the system's accuracy. The manual measurements are estimated to have an accuracy within 5 mm, accounting for potential human error in tape alignment and reading, which is acceptable for validating detection algorithms operating within necessary precision.
 
 % \section{Project Goals}
 

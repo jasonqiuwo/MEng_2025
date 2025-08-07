@@ -695,6 +695,12 @@ OpenRobotics. (2021, October) Systemsmegacavern. Open Robotics. [Online].
   \url{https://fuel.gazebosim.org/1.0/OpenRobotics/models/COSTAR_HUSKY_SENSOR_CONFIG_1}
 \BIBentrySTDinterwordspacing
 
+\bibitem{wu2025lidar}
+Z.~Wu, C.~Fisher, J.~Muller, B.~Buchanan, M.~McDermott, and J.~Barnard,
+  ``Development of a low-cost rotating 2d lidar for close quarters mapping on
+  mobile platforms,'' 2025, manuscript submitted for review to \textit{IEEE
+  Sensors}, September 2025.
+
 \bibitem{Zeng2018AnIC}
 \BIBentryALTinterwordspacing
 Y.~Zeng, H.~Yu, H.~Dai, S.~Song, M.~Lin, B.~Sun, W.~Jiang, and M.~Q. Meng, ``An
