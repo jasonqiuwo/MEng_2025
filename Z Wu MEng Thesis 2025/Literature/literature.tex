@@ -200,7 +200,7 @@ Rhino, developed at West Virginia University \cite{Tatsch2023RhinoAA}, is a four
 
 These recent developments show a growing trend in leveraging autonomous robotics for safer and more efficient underground operations. From detailed structural inspections in transportation tunnels to real-time environmental monitoring in mines, robotic systems are proving their importance in environments that pose significant risk to human workers. Projects like ROBO-SPECT, the Scout Mini patrol robot, CSIR Mine Safety Platform, and Rhino demonstrate the importance of sensor fusion and localization in GPS-denied spaces, as well as autonomous navigation and decision-making.
 
-Building on this foundation, this project aims to advance the field by developing an autonomous robotic system capable of detecting and localizing hazardous surface features, such as holes or structural weaknesses, within underground environments using mainly RGB-D and LiDAR sensors. The future direction involves deploying the system in structured testbeds and eventually in the real mines, where it will perform safety inspections, map generation, and feature extractions, all while maintaining compatibility with ROS 2 \cite{ros2cite} frameworks and SLAM or exploration systems.
+Building on this foundation, this project aims to advance the field by developing an autonomous robotic system capable of detecting and localizing hazardous surface features, such as holes or structural weaknesses, within underground environments using mainly RGB-D and LiDAR sensors. The future direction involves deploying the system in structured testbeds and eventually in the real mines, where it will perform safety inspections, map generation, and feature extractions, all while maintaining compatibility with ROS2 \cite{ros2cite} frameworks and SLAM or exploration systems.
 
 \section{Sensor Pack}
 \label{sensorpack}
@@ -414,7 +414,7 @@ Rotating 2D LiDAR, often achieved by mounting a standard 2D LiDAR on a motorized
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.6\linewidth]{Literature/fig/rotating2d_sketch.png}
+    \includegraphics[width=0.6\linewidth]{Literature/fig/lidarnewlit.pdf}
     \caption{Brief sketch of the working principle of rotating 2D LiDARs.}
     \label{fig:rot2dlidarsketch}
 \end{figure}
@@ -537,7 +537,7 @@ Navigation and exploration algorithms are fundamental for autonomous robots, ena
 
 Navigation algorithms use a combination of localization, mapping, and path planning to determine the optimal route for a robot \cite{Bende2024ASO}. The process starts with localization, where the robot estimates its position within an environment using SLAM, GPS, or other tracking methods. Once localized, the robot utilizes path planning techniques to calculate a collision-free path to its target \cite{MontanoOlivan2024FromUM}. Obstacle avoidance is a critical component to adjust the robot's trajectory in real time. In dynamic environments, navigation algorithms continuously update their path to adapt to new obstacles or changes in terrain, ensuring reliable movement \cite{MarshallMining}.
 
-The Navigation 2 (Nav2) stack \cite{macenski2023Nav2} is the standard navigation framework for ROS 2 \cite{ros2cite}, designed to enable mobile robots to autonomously plan and execute paths in dynamic environments. It provides a comprehensive set of tools and plugins for tasks such as localization, path planing, and obstacle avoidance. This serves as the foundation for path planning and motion execution, enabling the robot to navigate toward selected frontiers in the environment.
+The Navigation 2 (Nav2) stack \cite{macenski2023Nav2} is the standard navigation framework for ROS2 \cite{ros2cite}, designed to enable mobile robots to autonomously plan and execute paths in dynamic environments. It provides a comprehensive set of tools and plugins for tasks such as localization, path planing, and obstacle avoidance. This serves as the foundation for path planning and motion execution, enabling the robot to navigate toward selected frontiers in the environment.
 
 % Navigation algorithms can be broadly categorized into search-based, probability-based, and AI-based methods. Search-based algorithms guarantee finding an optimal path but can be computationally expensive in large or complex spaces. Probability-based methods trade optimality for efficiency, making them well-suited for high-dimensional and dynamic environments \cite{Huang2023PathPB}. AI-based approaches offer adaptability and efficiency in uncertain and dynamic environments, but require extensive training and computational resources. The choice depends on the complexity of the environment, the amount of potential landmarks, computational constraints, and the need for adaptability in dynamic applications. Table \ref{table:path_planning_comparison} compares various categories for different types of navigation algorithms, and it shows the main reasons why the algorithm was chosen for this research. 
 

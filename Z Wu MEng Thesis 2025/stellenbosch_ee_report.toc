@@ -2,7 +2,7 @@
 \contentsline {chapter}{Plagiarism Declaration}{i}{section*.1}%
 \contentsline {chapter}{Abstract}{ii}{chapter*.2}%
 \babel@toc {afrikaans}{}\relax 
-\contentsline {chapter}{Opsomming}{iv}{chapter*.3}%
+\contentsline {chapter}{Opsomming}{iii}{chapter*.3}%
 \babel@toc {english}{}\relax 
 \contentsline {chapter}{Acknowledgements}{v}{chapter*.4}%
 \contentsline {chapter}{Nomenclature}{ix}{chapter*.7}%
@@ -64,7 +64,7 @@
 \contentsline {section}{\numberline {5.2}3D SLAM}{68}{section.5.2}%
 \contentsline {subsection}{\numberline {5.2.1}3D SLAM Algorithms}{68}{subsection.5.2.1}%
 \contentsline {subsection}{\numberline {5.2.2}3D Mapping Tests}{70}{subsection.5.2.2}%
-\contentsline {section}{\numberline {5.3}Autonomous Exploration}{71}{section.5.3}%
+\contentsline {section}{\numberline {5.3}Autonomous Exploration}{72}{section.5.3}%
 \contentsline {subsection}{\numberline {5.3.1}Frontier-Based Exploration}{72}{subsection.5.3.1}%
 \contentsline {subsubsection}{Frontier Detection}{72}{subsubsection*.77}%
 \contentsline {subsubsection}{Goal Selection}{73}{subsubsection*.78}%
@@ -73,24 +73,24 @@
 \contentsline {subsection}{\numberline {5.3.2}Frontier-based Exploration Tests}{75}{subsection.5.3.2}%
 \contentsline {section}{\numberline {5.4}Summary}{77}{section.5.4}%
 \contentsline {chapter}{\numberline {6}Feature Identification and Inspection}{78}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Blasthole Detection}{78}{section.6.1}%
+\contentsline {section}{\numberline {6.1}Drilled Hole Detection}{78}{section.6.1}%
 \contentsline {subsection}{\numberline {6.1.1}Dataset and Training Data}{79}{subsection.6.1.1}%
-\contentsline {subsection}{\numberline {6.1.2}Overlapping Detection Fusion}{81}{subsection.6.1.2}%
-\contentsline {section}{\numberline {6.2}ArUco Marker Detection}{82}{section.6.2}%
+\contentsline {subsection}{\numberline {6.1.2}Overlapping Detection Fusion}{80}{subsection.6.1.2}%
+\contentsline {section}{\numberline {6.2}ArUco Marker Detection}{81}{section.6.2}%
 \contentsline {section}{\numberline {6.3}Coordinates Transformation}{83}{section.6.3}%
-\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{84}{subsection.6.3.1}%
-\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{86}{subsection.6.3.2}%
-\contentsline {section}{\numberline {6.4}Testing and Results}{86}{section.6.4}%
-\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{86}{subsection.6.4.1}%
-\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{89}{subsection.6.4.2}%
-\contentsline {subsection}{\numberline {6.4.3}3D Map Validation using RTAB-Map}{93}{subsection.6.4.3}%
-\contentsline {subsection}{\numberline {6.4.4}Merging Strategies}{95}{subsection.6.4.4}%
-\contentsline {subsection}{\numberline {6.4.5}Comparative Performance of Different Models}{96}{subsection.6.4.5}%
-\contentsline {subsection}{\numberline {6.4.6}Outputs and Visualization}{97}{subsection.6.4.6}%
-\contentsline {section}{\numberline {6.5}Summary}{98}{section.6.5}%
-\contentsline {chapter}{\numberline {7}Discussion and Recommendations}{99}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Conclusion}{102}{chapter.8}%
-\contentsline {chapter}{Bibliography}{105}{chapter*.104}%
-\contentsline {chapter}{\numberline {A}Project Planning Schedule}{115}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Outcomes Compliance}{116}{appendix.B}%
-\contentsline {chapter}{\numberline {C}Additional Data}{117}{appendix.C}%
+\contentsline {subsection}{\numberline {6.3.1}3D Position Recovery}{83}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Odometry Tracking}{85}{subsection.6.3.2}%
+\contentsline {section}{\numberline {6.4}Testing and Results}{85}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Detection Performance}{85}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Localization Accuracy}{88}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}3D Map Validation using RTAB-Map}{92}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Merging Strategies}{94}{subsection.6.4.4}%
+\contentsline {subsection}{\numberline {6.4.5}Comparative Performance of Different Models}{95}{subsection.6.4.5}%
+\contentsline {subsection}{\numberline {6.4.6}Outputs and Visualization}{96}{subsection.6.4.6}%
+\contentsline {section}{\numberline {6.5}Summary}{97}{section.6.5}%
+\contentsline {chapter}{\numberline {7}Discussion and Recommendations}{98}{chapter.7}%
+\contentsline {chapter}{\numberline {8}Conclusion}{101}{chapter.8}%
+\contentsline {chapter}{Bibliography}{104}{chapter*.104}%
+\contentsline {chapter}{\numberline {A}Project Planning Schedule}{114}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Outcomes Compliance}{115}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Additional Data}{116}{appendix.C}%

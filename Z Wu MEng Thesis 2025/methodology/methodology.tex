@@ -62,7 +62,7 @@ The primary robotic model used in the simulation was an imported Husky robot, wh
 
 \section{Software Architecture}
 
-The robot operates using ROS 2 (Robot Operating System) with Humble distribution \cite{ros2cite}, which provides a robust middleware framework for modular software integration. The system integrates several core functionalities, assigned to a processing node, and runs in parallel to support real-time performance. 
+The robot operates using ROS2 (Robot Operating System) with Humble distribution \cite{ros2cite}, which provides a robust middleware framework for modular software integration. The system integrates several core functionalities, assigned to a processing node, and runs in parallel to support real-time performance. 
 
 % Mapping and exploration were handled using the SLAM toolbox \cite{Macenski2021SLAMTS} and frontier-based exploration algorithms \cite{topiwala2018frontierbasedexplorationautonomous}. Global path planning is achieved through the A* algorithm, whereas local path planning uses pure pursuit. Both paths are further refined and interpolated using the B-spline method to ensure relatively smoother motion, especially in narrow spaces and clustered corridors. 
 
@@ -74,7 +74,7 @@ All core functions, SLAM, exploration, inspection, and localization, are tightly
 
 \section{Simulation Environment}
 
-Before physical testing, the entire system was simulated using Gazebo to test and refine the algorithms in a risk-free, controlled setting. Gazebo was selected for its realistic physics engine and seamless integration with ROS 2, allowing for accurate modeling of sensor data, robot motion, and environmental interactions. 
+Before physical testing, the entire system was simulated using Gazebo to test and refine the algorithms in a risk-free, controlled setting. Gazebo was selected for its realistic physics engine and seamless integration with ROS2, allowing for accurate modeling of sensor data, robot motion, and environmental interactions. 
 
 The simulation map was developed to represent relevant testing conditions. The environment was an underground cave-like simulation, as shown in Figure \ref{fig:subtwholeview} and Figure \ref{fig:subtpreview1}, derived from a Subterranean Challenge dataset map from Open Robotics \cite{SystemsMegacavern}. This map was specifically chosen to replicate the irregular terrain and complex structure commonly encountered in underground environments. It included slopes, narrow passages, and uneven surfaces, all of which tested the system's robustness to localization errors, sensor drift, and exploration performance. 
 
@@ -139,7 +139,7 @@ To evaluate the accuracy of the detection and localization algorithms, the physi
 
 % \section{Project Goals}
 
-% The project's overall goal was to unify the three specific aspects into a single system. Each component, including SLAM, autonomous exploration, and feature inspection, was developed independently but under the same ROS 2 modular framework. The data synchronization was achieved among the shared data topics and the robot transforms using the router between the onboard computers.
+% The project's overall goal was to unify the three specific aspects into a single system. Each component, including SLAM, autonomous exploration, and feature inspection, was developed independently but under the same ROS2 modular framework. The data synchronization was achieved among the shared data topics and the robot transforms using the router between the onboard computers.
 
 % The robot continuously performs 2D SLAM to map using the 2D LiDAR, and 3D SLAM using the depth cameras, while autonomously exploring the areas by selecting new goals to navigate the way forward using the frontier-based exploration. During the exploration, the depth cameras operate continuously to search, identify, and locate features such as holes. These features are localized using a combination of the current depth data, odometry, and the map data. The system can then log and export this data for further analysis.
 

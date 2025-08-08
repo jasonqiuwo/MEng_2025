@@ -3,7 +3,7 @@
 \chapter{Mapping and Autonomous Exploration}
 \label{chap:mapandexplore}
 
-This chapter explores various 2D and 3D SLAM algorithms and the autonomous exploration techniques. The SLAM methods are compared based on factors such as their compatibility with ROS2, computational efficiency, and their ability to detect and correct loop closure. The chapter also explores various exploration strategies, including frontier-based and sampling-based methods, focusing on their effectiveness in path planning and maximizing environment coverage. Initial testing was conducted in Gazebo using simulated SubT-like environments \cite{Tranzatto2022CERBERUSAL}, followed by physical validation through indoor testing within the research lab (ESL). The goal was to assess the map accuracy, exploration efficiency, and system feedback under different conditions.
+This chapter explores various 2D and 3D SLAM algorithms and the autonomous exploration techniques. The SLAM methods are compared based on factors such as their compatibility with ROS2, computational efficiency, and their ability to detect and correct loop closure. The chapter also explores various exploration strategies, including frontier-based and sampling-based methods, focusing on their effectiveness in path planning and maximizing environment coverage. Initial testing was conducted in Gazebo using simulated subterranean environments \cite{Tranzatto2022CERBERUSAL}, followed by physical validation through indoor testing within the research lab (ESL). The goal was to assess the map accuracy, exploration efficiency, and system feedback under different conditions.
 
 The autonomous exploration in this system was built directly on top of the 2D SLAM framework, which provides real-time localization and an up-to-date occupancy grid of the environment. This 2D map served as the foundation for frontier detection, path planning, and navigation, enabling the robot to explore the unknown spaces. While 2D mapping is critical for navigation and decision-making during exploration, 3D mapping operates in parallel to better the robot's understanding of the surrounding features, it is also useful for any management overlooking what the robot is doing. These 3D maps are not used directly for navigation but are essential for subsequent tasks such as feature identification and localization, which will be discussed further in Chapter \ref{chap:inspection}.
 
@@ -14,6 +14,7 @@ The autonomous exploration in this system was built directly on top of the 2D SL
 2D SLAM algorithms utilize LiDAR sensors to create real-time maps and provide accurate localization in planar environments, making them particularly effective in tunnel-like or underground settings where navigation primarily occurs on flat surfaces. Among the most widely used open-source 2D SLAM solutions are SLAM Toolbox \cite{Macenski2021SLAMTS}, Cartographer \cite{Varanasi2024RoboticNU}, and GMapping \cite{Reda2024ExperimentalAO}. A key feature of advanced mapping algorithms is loop closure, which plays a vital role in correcting accumulated localization and mapping errors. As a robot explores, small drifts build up over time, gradually distorting the map. Loop closure addresses this by recognizing when the robot revisits a previously mapped location, comparing the current sensor data with past observations. When a match is found, the algorithm updates the pose graph and adjusts the trajectory and map to minimize error. This process significantly enhances global accuracy and map consistency, especially in large-scale or looped environments.
 
 \subsection{2D SLAM Algorithms}
+\label{2dslamalgorithms}
 
 SLAM Toolbox is a ROS2-compatible SLAM algorithm that provides mapping and real-time localization. It extends traditional SLAM capabilities by supporting loop closure, multi-session mapping, and pose graph optimization. This makes it a great choice for long-term in dynamic environments where maps may need continuous updates in navigation \cite{Macenski2021SLAMTS}. It is well-optimized for ROS2, offering better integration with modern platforms compared to older ROS1-based SLAM methods. The SLAM toolbox generates better maps in smaller spaces, and better updates and more reliable rates. Figure \ref{fig:2dslamtoolboxeg} shows an example map created using SLAM Toolbox by teleoperating the simulated robot from starting point to half way through the tunnel. 
 
@@ -25,15 +26,15 @@ SLAM Toolbox is a ROS2-compatible SLAM algorithm that provides mapping and real-
     \begin{minipage}[b]{0.53\textwidth}
         \includegraphics[width=\textwidth]{Mapping/fig/subenvironment2.png}
     \end{minipage}
-    \caption{2D map created with SLAM Toolbox visualized in Rviz2 (left) in SubT environment in Gazebo fortress (right).}
+    \caption{2D map created with SLAM Toolbox visualized in RViz2 (left) in SubT environment in Gazebo fortress (right).}
     \label{fig:2dslamtoolboxeg}
 \end{figure}
 
-Cartographer \cite{Varanasi2024RoboticNU}, developed by Google, is a graph-based SLAM algorithm known for producing highly accurate 2D and 3D maps. It employs real-time scan matching, loop closure detection, and a pose graph optimization approach to enhance mapping precision \cite{Varanasi2024RoboticNU}. However, this accuracy comes at a computational cost. Compared to lighter alternatives such as SLAM Toolbox, Cartographer typically consumes 2-3 times more CPU resources and 2-5 times more memory, averaging around 200\% CPU and 1-2 GB RAM, whereas SLAM Toolbox usually runs at 75\% CPU and 200-400 MB RAM \cite{Macenski2021SLAMTS}. Due to its intensive optimization routines, particularly the continuous global loop closure and use of the Ceres Solver for non-linear optimization, Cartographer is best suited for robots equipped with high-performance CPU and GPU \cite{cartogoriginal}. Without adequate processing support, the quality and consistency of the generated maps can significantly degrade. 
+Cartographer \cite{Varanasi2024RoboticNU}, developed by Google, is a graph-based SLAM algorithm known for producing highly accurate 2D and 3D maps. It employs real-time scan matching, loop closure detection, and a pose graph optimization approach to enhance mapping precision \cite{Varanasi2024RoboticNU}. However, this accuracy comes at a computational cost. Compared to lighter alternatives such as SLAM Toolbox, Cartographer typically consumes twice more CPU resources and three times more memory, averaging around two CPU cores and 2 GB of RAM. In contrast, SLAM Toolbox generally operates on a single CPU core with 400 MB of RAM \cite{Macenski2021SLAMTS}. Due to its intensive optimization routines, particularly the continuous global loop closure and use of the Ceres Solver for non-linear optimization, Cartographer is best suited for robots equipped with high-performance CPU and GPU \cite{cartogoriginal}. Without adequate processing support, the quality and consistency of the generated maps can significantly degrade. 
 
-While Cartographer does not necessarily require a GPU, its CPU demands often restrict it to more capable hardware platforms. Nevertheless, it remains compatible with both ROS1 and ROS2, making it accessible across a range of robotic systems. With weak CPU with insufficient RAM, the algorithm led to dropped sensor data, delayed processing, little to no loop closure, and result in distorted or blurry maps. These issues are not resolved by adding a GPU but instead require a high-performance multi-core CPU and sufficient RAM to maintain real-time processing and accurate mapping performance \cite{cartogoriginal}. Figure \ref{fig:2dcartoandgmap} shows an example 2D map generated using Cartographer on a PC with 12 GB RAM and without GPU acceleration. It has less features due to some discarded sensor data, and shows in a relatively more blurry format due to delayed processing. 
+While Cartographer does not necessarily require a GPU, its CPU demands often restrict it to more capable hardware platforms. Nevertheless, it remains compatible with both ROS1 and ROS2, making it accessible across a range of robotic systems. On systems with limited CPU performance and insufficient RAM, the algorithm experienced dropped sensor data, delayed processing, minimal or absent loop closure, and produced distorted or blurred maps. These issues are not resolved by adding a GPU but instead require a high-performance multi-core CPU and sufficient RAM to maintain real-time processing and accurate mapping performance \cite{cartogoriginal}. Figure \ref{fig:2dcartoandgmap} shows an example 2D map generated using Cartographer on a PC with 12 GB RAM and without GPU acceleration. It has less features due to some discarded sensor data, and shows in a relatively more blurry format due to delayed processing. 
 
-One of the earliest and most widely used 2D SLAM techniques in ROS1 is GMapping. It provides real-time mapping and localization with relatively low computational requirements and is based on grid-based SLAM. Although it has been recently ported to ROS2, GMapping struggles with loop closure and large-scale mapping \cite{Reda2024ExperimentalAO}. Nonetheless, it remains a popular choice for robots with limited computing power. Figure \ref{fig:2dcartoandgmap} shows an example map created using GMapping, where the robot was teleoperated from the center starting point to the entrance of a tunnel. While GMapping typically runs efficiently on a single CPU core, the resulting map shows overlapping areas with no attempt at loop closure, leading to inaccuracies caused by drift, especially over extended trajectories or time.
+Futhermore, one of the earliest and most widely used 2D SLAM techniques in ROS1 is GMapping. It provides real-time mapping and localization with relatively low computational requirements and is based on grid-based SLAM. Although it has been recently ported to ROS2, GMapping struggles with loop closure and large-scale mapping \cite{Reda2024ExperimentalAO}. Nonetheless, it remains a popular choice for robots with limited computing power. Figure \ref{fig:2dcartoandgmap} shows an example map created using GMapping, where the robot was teleoperated from the center starting point to the entrance of a tunnel. While GMapping typically runs efficiently on a single CPU core, the resulting map shows overlapping areas with no attempt at loop closure, leading to inaccuracies caused by drift, especially over extended trajectories or time.
 
 \begin{figure}[H]
     \centering
@@ -43,7 +44,7 @@ One of the earliest and most widely used 2D SLAM techniques in ROS1 is GMapping.
     \begin{minipage}[b]{0.476\textwidth}
         \includegraphics[width=\textwidth]{Mapping/fig/GMapping.png}
     \end{minipage}
-    \caption{2D map created with Cartographer (left) and GMapping (right) visualized in Rviz2 in the same SubT environment.}
+    \caption{2D map created with Cartographer (left) and GMapping (right) visualized in RViz2 in the same SubT environment.}
     \label{fig:2dcartoandgmap}
 \end{figure}
 
@@ -68,7 +69,7 @@ Among the various 2D SLAM algorithms, SLAM Toolbox would be the most suitable ch
 
 \subsection{2D Mapping Tests}
 
-The initial phase of physical testing was conducted within the lab environment using teleoperation to guide the robot with the 2D algorithm implemented being the SLAM toolbox, as detailed in Section \ref{2dslam}. The robot began at one end of the lab and was manually driven along the drivable paths, covering as much of the area as possible to generate a complete 2D map using the SLAM toolbox. 
+The initial phase of physical testing was conducted within the lab environment using teleoperation to guide the robot with the SLAM toolbox algorithm implemented to map the lab in 2D, as detailed in Section \ref{2dslamalgorithms}. The robot began at one end of the lab and was manually driven along the drivable paths, covering as much of the area as possible to generate a complete 2D map using the SLAM toolbox. 
 
 To assess the accuracy of the generated map, several key dimensions of the lab environment, such as the lengths and widths of hallways and walkable spaces, were measured using a tape measure. These real-world measurements served as the baseline or `ground truth' references for comparison purposes, as shown in Figure \ref{fig:mapmeasures}. Corresponding measurements were then extracted from the 2D map by analyzing and interpolating the LiDAR scans and the map data saved in the ROS bags, as shown in Figure \ref{fig:2dslamtoolbox}. The results showed a high level of consistency, with the mapped distances closely matching the physical measurements, achieving an accuracy of over 95\% in most linear sections of the lab. 
 
@@ -127,11 +128,11 @@ While the discussed algorithms in this section focus on 2D SLAM using LiDAR, 3D 
 
 \subsection{3D SLAM Algorithms}
 
-ORB-SLAM is a popular 3D SLAM algorithm that uses a feature-based approach to build a map and track the robot's position simultaneously \cite{Campos2020ORBSLAM3AA}. As shown in Figure \ref{fig:orbslamexample}, it uses various specific points from each frame in these input images as “features” to match between frames, which helps the robot understand where it is and what the environment looks like. ORB-SLAM 1 works with only one camera. It can make a map and track position, but it doesn't know the real scale of the environment, which makes it very inaccurate. ORB-SLAM 2 adds support for stereo and RGB-D cameras. These cameras can measure depth, so the map becomes more accurate with a real-world scale. It is also more stable than ORB-SLAM 1 and works better in real environments. ORB-SLAM 3 is the latest version, and it supports all types of cameras and also works with IMU sensors to handle fast movements and rough terrain \cite{Campos2020ORBSLAM3AA}. It is also available for both ROS1 and ROS2, making it suitable for modern robots.
+ORB-SLAM is a popular 3D SLAM algorithm that uses a feature-based approach to build a map and track the robot's position simultaneously \cite{Campos2020ORBSLAM3AA}. As shown in Figure \ref{fig:orbslamexample}, it uses various specific points from each frame in these input images as `features' to match between frames, which helps the robot understand where it is and what the environment looks like. ORB-SLAM 1 works with only one camera. It can make a map and track position, but it doesn't know the real scale of the environment, which makes it very inaccurate. ORB-SLAM 2 adds support for stereo and RGB-D cameras. These cameras can measure depth, so the map becomes more accurate with a real-world scale. It is also more stable than ORB-SLAM 1 and works better in real environments. ORB-SLAM 3 is the latest version, and it supports all types of cameras and also works with IMU sensors to handle fast movements and rough terrain \cite{Campos2020ORBSLAM3AA}. It is also available for both ROS1 and ROS2, making it suitable for modern robots.
 
 \begin{figure}[h]
     \centering
-    \includegraphics[width=0.5\linewidth]{Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png}
+    \includegraphics[width=0.45\linewidth]{Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png}
     \caption{Example of ORB SLAM with a RGB-D camera \cite{Campos2020ORBSLAM3AA}.}
     \label{fig:orbslamexample}
 \end{figure}
@@ -141,7 +142,7 @@ RTAB-Map \cite{Labb2018RTABMapAA} is another 3D SLAM algorithm that is particula
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.85\linewidth]{Mapping/fig/rtabmapexample.jpeg}
-    \caption{Example of RTAB-Map with a RGB-D camera.}
+    \caption{Results generated by implementing RTAB-Map with a RGB-D camera as a part of E1005 in the lab (shown in Figure \ref{fig:2dslamtoolbox}).}
     \label{fig:rtabmapexample}
 \end{figure}
 
@@ -164,11 +165,11 @@ Overall, while ORB-SLAM provides strong feature tracking, RTAB-Map is more modul
 
 \subsection{3D Mapping Tests}
 
-Following the 2D mapping tests, the same lab environment was used to perform 3D mapping using an RGB-D camera and the RTAB-Map, as summarized in Section \ref{3dslam}. Similar to the 2D mapping test, the robot was initially teleoperated throughout the lab to build a 3D point cloud of the space, as seen in Figure \ref{fig:3dlabrtabmap}. This system relies on visual SLAM, which matches visual features between frames and attempts to recognize previously visited locations, which is usually known as loop closure.
+Following the 2D mapping tests, the same lab environment was used to perform 3D mapping using an RGB-D camera and RTAB-Map, as summarized in Section \ref{3dslam}. Similar to the 2D mapping test, the robot was initially teleoperated throughout the lab to build a 3D point cloud of the space, as shown in Figure \ref{fig:3dlabrtabmap}. In this phase, the rotating LiDAR was not employed primarily because it had not yet been validated for operation on a moving platform, where substantial post-processing would be required to correct for motion distortion and ensure accurate point cloud registration. Additionally, RGB-D cameras were readily available, required minimal setup, and integrated seamlessly with existing SLAM frameworks such as RTAB-Map. Their ability to provide dense depth information in real time, combined with the ease of deployment and lower computational post-processing demands, made them a practical choice for rapid testing and proof-of-concept mapping in this environment.
 
 However, due to the absence of an IMU, the system was unable to detect and compensate for orientation changes that were not captured by wheel odometry. This limitation, combined with the wheel drift during turns and slippage, led to some misalignment in the 3D map. In RTAB-Map, loop closure relies primarily on visual feature matching from the RGB-D camera. Without additional inertial data to correct for drift or estimate motion during textureless frames like white walls, this visual-only loop closure was often insufficient. As a result, the loop closure was sometimes uneven, leading to distortions in the 3D reconstruction.
 
-To evaluate the accuracy of the 3D map, similar measurements and comparisons were carried out as in the 2D mapping tests. Distances between known reference points in the lab were interpolated from the camera point cloud data and compared to corresponding real-world measurements. While several sections of the 3D map showed good alignment with the ground truth, more noticeable discrepancies were observed in areas near the ends of hallways and around corners. These deviations, largely due to accumulated drift and the absence of an IMU, resulted in errors ranging from approximately 6\% or within 0.2 meters in some regions. This inaccuracy is likely due to the system's reliance on fused RGB-D camera's visual odometry and the Husky's wheel odometry, which, while effective for basic pose estimation, is less robust than setups incorporating an IMU. Without the IMU data, the system is more prone to drift during sharp turns or in visually repetitive areas, leading to less reliable loop closures and increased distortions in the 3D map. 
+To evaluate the accuracy of the 3D map, similar measurements and comparisons were carried out as in the 2D mapping tests. Distances between known reference points in the lab were interpolated from the camera point cloud data and compared to corresponding real-world measurements. While several sections of the 3D map showed good alignment with the ground truth, more noticeable discrepancies were observed in areas near the ends of hallways and around corners. These deviations, largely due to accumulated drift and the absence of an IMU, resulted in errors ranging from approximately 6\% or within 0.2 meters in some regions. This inaccuracy is likely due to the system's reliance on fused RGB-D camera's visual odometry and the Husky's wheel odometry, which, while effective for basic pose estimation, is less robust than setups incorporating an IMU. Without IMU data, the system is more susceptible to drift during sharp turns or in visually repetitive environments, resulting in less reliable loop closures and greater distortions in the 3D map. An IMU has since been acquired, and the task of integrating it into the system has been assigned to Mr Buchanan.
 
 \begin{figure}[H]
     \centering
@@ -199,7 +200,7 @@ After the 2D maps were created using the SLAM algorithms and the 2D LiDAR sensor
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.9\linewidth]{Mapping/fig/occupancygrids.png}
+    \includegraphics[width=0.8\linewidth]{Mapping/fig/occupancygrids.png}
     \caption{Different types of cells marked in the occupancy grid.}
     \label{fig:occupancygrids}
 \end{figure}
@@ -210,7 +211,7 @@ The main approach of the frontier-based exploration is guiding the robot to the 
 
 \subsubsection{Goal Selection}
 
-Once potential frontiers are detected, a filtering process is applied to eliminate invalid or unfeasible candidates. Frontiers that are too small, or located in unreachable areas, or areas that have already been visited, or lie outside the known bounds of the costmap, are removed. The remaining frontiers are then evaluated, and a score is calculated for each frontier. Once filtered, the remaining frontiers are scored based on a cost function that evaluates several key criteria as follows: 
+Once potential frontiers are detected from the costmap, a filtering process is applied within the exploration node running on the PC to remove invalid or unfeasible candidates. This includes the frontiers that are too small, or located in unreachable areas, or areas that have already been visited, or lie outside the known bounds of the costmap. The remaining frontiers are then evaluated, and a score is calculated for each frontier. Once filtered, the remaining frontiers are scored based on a cost function that evaluates several key criteria as follows: 
 
 \begin{itemize}
     \item \textbf{Distance (\(D\))}: The Euclidean distance between the current position of the robot and the frontier is returned. A shorter distance means the robot would be able to reach the frontier faster with less travel time and computational cost. 
@@ -221,7 +222,7 @@ Once potential frontiers are detected, a filtering process is applied to elimina
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.6\linewidth]{Mapping/fig/frontierdetected.png} 
+    \includegraphics[width=0.5\linewidth]{Mapping/fig/frontierdetected.png} 
     \caption{Frontiers detected on the 2D map.}
     \label{fig:detectedfrontiers}
 \end{figure}
@@ -247,6 +248,8 @@ With a valid exploration goal selected, the system sends it to the Nav2 stack \c
 The entire frontier detection, filtering, selection, and navigation process operates in a continuous loop. As the robot explores and updates its local and global costmaps, new frontiers are dynamically discovered, and previously unreachable ones may become accessible. This iterative process continues until no viable frontiers remain, indicating that the map has been sufficiently explored. At this point, the robot will return to the location where the robot first started.
 
 Although the exploration algorithm is designed to commit to a single frontier goal at a time, sometimes the robot also re-routes during navigation. This behavior occurs due to continuous updates in the occupancy grid and re-evaluation of reachable frontiers. As new frontiers are detected or existing goals become invalid due to obstacles or reflections, the robot may abandon its current path and replan toward a more feasible frontier. While this is not intentional, this behavior happens due to map updates, localization feedback, and dynamic frontier detection.
+
+To limit or override dynamic re-routing, specific parameters in the exploration and navigation stack can be adjusted. These include goal tolerance and goal patience, which control how strictly the robot commits to a goal, and replanning frequency, which affects how often paths are recalculated. Adjusting the exploration node's frontier acceptance thresholds can reduce frequent goal changes. Additionally, other parameters, such as transform tolerance, robot radius, velocities, and goal tolerances, have been carefully tuned to optimize behavior. These can be freely adjusted to achieve more robust or customized performance according to specific operational requirements.
 
 % \subsection{Other Exploration Algorithms}
 % \label{otherexp}
@@ -274,7 +277,7 @@ Although the exploration algorithm is designed to commit to a single frontier go
 
 \subsection{Frontier-based Exploration Tests}
 
-To evaluate the autonomous navigation and mapping capabilities of the system, ten separate tests were conducted using frontier-based exploration within the lab environment. For each run, the Husky robot was placed at a different starting position to assess how effectively the exploration algorithm could cover the drivable space. On average, the robot completed each exploration in approximately 9.4 minutes, with a standard deviation of 2.4 minutes. Although a few of the time recordings may have included minor human errors, any discrepancy is estimated to be within 20 seconds and does not significantly affect the overall results. In all trials, the robot successfully explored around 90\% of the lab environment, demonstrating its ability to incrementally build a map while autonomously navigating through previously unknown areas, as illustrated in Figure \ref{fig:autoexplorelab1}. 
+To evaluate the autonomous navigation and mapping capabilities of the system, ten separate tests were conducted using frontier-based exploration within the lab environment. For each run, the Husky robot was placed at a different starting position to assess how effectively the exploration algorithm could cover the drivable space. On average, the robot completed each exploration in approximately 9.4 minutes, with a standard deviation of 2.4 minutes. Although a few of the time recordings may have included minor human errors, any discrepancy is estimated to be within 20 seconds and does not significantly affect the overall results. In all trials, the robot successfully explored around 89\% of the lab environment, demonstrating its ability to incrementally build a map while autonomously navigating through previously unknown areas, as illustrated in Figure \ref{fig:autoexplorelab1}. 
 
 \begin{figure}[H]
     \centering
@@ -291,12 +294,12 @@ Throughout the tests, the exploration node continuously selected frontiers betwe
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.9\linewidth]{Mapping/fig/misintepretedpath.png} 
+    \includegraphics[width=0.8\linewidth]{Mapping/fig/misintepretedpath.png} 
     \caption{Path planned with misinterpreted frontiers beyond the glass doors in the lab.}
     \label{fig:misinterpretedpath}
 \end{figure}
 
-As the robot continued exploring and revisiting previously mapped regions, SLAM corrections helped refine the map through loop closure, although minor distortions were still observed in some areas due to limited odometry accuracy and the absence of an IMU. At times, the robot paused near the glass doors or the windows, likely caused by confusion in detecting valid frontiers or misinterpreting sensor data as unexpected obstacles. Due to these misinterpretations, the exploration was never completed with 100\%, as the robot began targeting frontiers detected outside the lab. This also contributed to longer completion times in some runs, leading to a slightly higher standard deviation across the test results. When attempting to plan paths to these technically ``unreachable" locations, the robot eventually aborted the paths due to the computation time being too long. Unfortunately, these false frontiers were sometimes given priority over unmapped corners and side areas within the actual lab, affecting overall exploration efficiency. 
+As the robot continued exploring and revisiting previously mapped regions, SLAM corrections helped refine the map through loop closure, although minor distortions were still observed in some areas due to limited odometry accuracy and the absence of an IMU. At times, the robot paused near the glass doors or the windows, likely caused by confusion in detecting valid frontiers or misinterpreting sensor data as unexpected obstacles. Due to these misinterpretations, the exploration was never completed with 100\%, as the robot began targeting frontiers detected outside the lab. This also contributed to longer completion times in some runs, leading to a slightly higher standard deviation across the test results. When attempting to plan paths to these technically `unreachable' locations, the robot eventually aborted the paths due to the computation time being too long. Unfortunately, these false frontiers were sometimes given priority over unmapped corners and side areas within the actual lab, affecting overall exploration efficiency. 
 
 Dynamic path planning and obstacle avoidance were also tested during the experiments. In several cases, people intentionally walked near or stood in front of the robot to interfere with the Husky's planned path. The robot was able to stop, re-plan, and eventually navigate around them, which showed that it could plan effectively from the local map feedback with global exploration goals. This feedback was important in confirming the robot's ability to operate in relatively dynamic environments where human presence or sudden obstacles may interfere with predefined paths.
 
@@ -304,4 +307,4 @@ To reduce potential distortions in SLAM and minimize drift, the robot's maximum 
 
 \section{Summary}
 
-This chapter detailed the implementation and testing of 2D and 3D SLAM using teleoperation, as well as autonomous frontier-based exploration, within a controlled lab environment. The robot successfully generated respective maps showing generally accurate results despite some distortions caused by wheel drift, reflective structures, and the initial absence of an IMU. Frontier-based exploration tests showed enough area coverage, with the robot autonomously navigating around 90\% of the lab space under 10 minutes, avoiding dynamic obstacles and adapting to changes in real time. While reflective structures occasionally caused false frontiers and inefficient planning, all algorithms were tested multiple times and delivered relatively reliable performance with good mapping accuracy and exploration completeness, establishing a strong foundation for future testing in more complex environments. 
+This chapter detailed the implementation and testing of 2D and 3D SLAM using teleoperation, as well as autonomous frontier-based exploration, within a controlled lab environment. The robot successfully generated respective maps showing generally accurate results despite some distortions caused by wheel drift, reflective structures, and the initial absence of an IMU. Frontier-based exploration tests showed enough area coverage, with the robot autonomously navigating around 89\% of the lab space under 10 minutes, avoiding dynamic obstacles and adapting to changes in real time. Despite occasional false frontiers caused by reflective surfaces, the algorithms consistently delivered reliable mapping accuracy and exploration completeness, forming a solid basis for future testing in more complex environments.
