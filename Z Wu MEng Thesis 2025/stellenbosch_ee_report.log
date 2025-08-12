@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2025.7.21)  8 AUG 2025 17:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2025.7.21)  12 AUG 2025 13:09
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -978,57 +978,58 @@ Package microtype Info: Loading generic protrusion settings for font family
 LaTeX Font Info:    Font shape `T1/Caladea-TLF/m/it' will be
 (Font)              scaled to size 11.52008pt on input line 1.
  [4]
-<frontmatter/fig/ESL_logo.png, id=400, 752.8125pt x 316.18124pt>
+<frontmatter/fig/ESL_logo.png, id=400, 731.73375pt x 337.26pt>
 File: frontmatter/fig/ESL_logo.png Graphic file (type png)
 <use frontmatter/fig/ESL_logo.png>
 Package pdftex.def Info: frontmatter/fig/ESL_logo.png  used on input line 22.
-(pdftex.def)             Requested size: 204.85846pt x 86.04068pt.
-<frontmatter/fig/Enaex-Africa.jpg, id=402, 1027.84pt x 487.8225pt>
-File: frontmatter/fig/Enaex-Africa.jpg Graphic file (type jpg)
-<use frontmatter/fig/Enaex-Africa.jpg>
-Package pdftex.def Info: frontmatter/fig/Enaex-Africa.jpg  used on input line 25.
-(pdftex.def)             Requested size: 204.85846pt x 97.2278pt.
-) [5
-
- <./frontmatter/fig/ESL_logo.png> <./frontmatter/fig/Enaex-Africa.jpg>] (./stellenbosch_ee_report.toc
-LaTeX Font Info:    Font shape `T1/Carlito-LF/b/n' will be
-(Font)              scaled to size 11.52008pt on input line 2.
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 10.
+(pdftex.def)             Requested size: 182.09486pt x 83.92882pt.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 23.
  (/usr/share/texmf/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2009/10/30 v1.6 Font defs for Latin Modern
 ) (/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 10.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 23.
  (/usr/share/texmf/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2009/10/30 v1.6 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 10.
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 23.
  (/usr/share/texmf/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2009/10/30 v1.6 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 10.
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 23.
  (/usr/share/texmf/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2009/10/30 v1.6 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 10.
+(Font)              <12> on input line 23.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 10.
+(Font)              <8> on input line 23.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 10.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 10.
+(Font)              <6> on input line 23.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 23.
  (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 ) (/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 10.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 23.
  (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ) (/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
-) [6
+)
+<frontmatter/fig/enaexlogo.png, id=402, 309.0747pt x 95.6373pt>
+File: frontmatter/fig/enaexlogo.png Graphic file (type png)
+<use frontmatter/fig/enaexlogo.png>
+Package pdftex.def Info: frontmatter/fig/enaexlogo.png  used on input line 26.
+(pdftex.def)             Requested size: 182.09486pt x 56.3467pt.
+) [5
+
+ <./frontmatter/fig/ESL_logo.png> <./frontmatter/fig/enaexlogo.png>] (./stellenbosch_ee_report.toc
+LaTeX Font Info:    Font shape `T1/Carlito-LF/b/n' will be
+(Font)              scaled to size 11.52008pt on input line 2.
+ [6
 
 ] [7])
 \tf@toc=\write5
@@ -1056,7 +1057,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 39--131
 
 [10] (./introduction/introduction.tex
 Chapter 1.
-<introduction/fig/NRE.png, id=611, 1254.6875pt x 722.7pt>
+<introduction/fig/NRE.png, id=612, 1254.6875pt x 722.7pt>
 File: introduction/fig/NRE.png Graphic file (type png)
 <use introduction/fig/NRE.png>
 Package pdftex.def Info: introduction/fig/NRE.png  used on input line 10.
@@ -1083,19 +1084,19 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
  [2] [3]
-<introduction/fig/thesis_layout_new.png, id=653, 891.33pt x 320.19624pt>
+<introduction/fig/thesis_layout_new.png, id=654, 891.33pt x 320.19624pt>
 File: introduction/fig/thesis_layout_new.png Graphic file (type png)
 <use introduction/fig/thesis_layout_new.png>
 Package pdftex.def Info: introduction/fig/thesis_layout_new.png  used on input line 60.
 (pdftex.def)             Requested size: 432.48051pt x 155.36339pt.
 ) (./Literature/literature.tex [4 <./introduction/fig/thesis_layout_new.png>]
 Chapter 2.
-<Literature/fig/openpitblast.jpeg, id=661, 3083.52pt x 2312.64pt>
+<Literature/fig/openpitblast.jpeg, id=662, 3083.52pt x 2312.64pt>
 File: Literature/fig/openpitblast.jpeg Graphic file (type jpg)
 <use Literature/fig/openpitblast.jpeg>
 Package pdftex.def Info: Literature/fig/openpitblast.jpeg  used on input line 11.
 (pdftex.def)             Requested size: 187.56174pt x 140.65796pt.
-<Literature/fig/undermining.png, id=662, 810.02625pt x 455.7025pt>
+<Literature/fig/undermining.png, id=663, 810.02625pt x 455.7025pt>
 File: Literature/fig/undermining.png Graphic file (type png)
 <use Literature/fig/undermining.png>
 Package pdftex.def Info: Literature/fig/undermining.png  used on input line 14.
@@ -1105,49 +1106,49 @@ Package pdftex.def Info: Literature/fig/undermining.png  used on input line 14.
  <./Literature/fig/openpitblast.jpeg> <./Literature/fig/undermining.png>]
 LaTeX Font Info:    Font shape `T1/Carlito-LF/b/n' will be
 (Font)              scaled to size 13.82408pt on input line 29.
-<Literature/fig/gold-mine-underground-tunnel.png, id=696, 602.25pt x 401.5pt>
+<Literature/fig/gold-mine-underground-tunnel.png, id=697, 602.25pt x 401.5pt>
 File: Literature/fig/gold-mine-underground-tunnel.png Graphic file (type png)
 <use Literature/fig/gold-mine-underground-tunnel.png>
 Package pdftex.def Info: Literature/fig/gold-mine-underground-tunnel.png  used on input line 49.
 (pdftex.def)             Requested size: 318.66948pt x 212.4509pt.
  [6] [7 <./Literature/fig/gold-mine-underground-tunnel.png>] [8]
-<Literature/fig/BMMC-Ed-Mining-main-option-4.png, id=728, 1284.8pt x 745.78625pt>
+<Literature/fig/BMMC-Ed-Mining-main-option-4.png, id=729, 1284.8pt x 745.78625pt>
 File: Literature/fig/BMMC-Ed-Mining-main-option-4.png Graphic file (type png)
 <use Literature/fig/BMMC-Ed-Mining-main-option-4.png>
 Package pdftex.def Info: Literature/fig/BMMC-Ed-Mining-main-option-4.png  used on input line 73.
 (pdftex.def)             Requested size: 364.19667pt x 211.40193pt.
  [9 <./Literature/fig/BMMC-Ed-Mining-main-option-4.png>] [10] [11]
-<Literature/fig/different_mobile_robots.png, id=763, 1392.20125pt x 486.81876pt>
+<Literature/fig/different_mobile_robots.png, id=764, 1392.20125pt x 486.81876pt>
 File: Literature/fig/different_mobile_robots.png Graphic file (type png)
 <use Literature/fig/different_mobile_robots.png>
 Package pdftex.def Info: Literature/fig/different_mobile_robots.png  used on input line 113.
 (pdftex.def)             Requested size: 446.13727pt x 156.0006pt.
  [12 <./Literature/fig/different_mobile_robots.png>]
-<Literature/fig/wheeledrobot.jpg, id=788, 770.88pt x 514.17094pt>
+<Literature/fig/wheeledrobot.jpg, id=789, 770.88pt x 514.17094pt>
 File: Literature/fig/wheeledrobot.jpg Graphic file (type jpg)
 <use Literature/fig/wheeledrobot.jpg>
 Package pdftex.def Info: Literature/fig/wheeledrobot.jpg  used on input line 137.
 (pdftex.def)             Requested size: 295.90588pt x 197.36407pt.
  [13]
-<Literature/fig/clearpathplats.png, id=798, 1183.42125pt x 382.42876pt>
+<Literature/fig/clearpathplats.png, id=799, 1183.42125pt x 382.42876pt>
 File: Literature/fig/clearpathplats.png Graphic file (type png)
 <use Literature/fig/clearpathplats.png>
 Package pdftex.def Info: Literature/fig/clearpathplats.png  used on input line 149.
 (pdftex.def)             Requested size: 432.48051pt x 139.75748pt.
  [14 <./Literature/fig/wheeledrobot.jpg> <./Literature/fig/clearpathplats.png>]
-<Literature/fig/Lynx.png, id=815, 1408.26125pt x 1055.945pt>
+<Literature/fig/Lynx.png, id=816, 1408.26125pt x 1055.945pt>
 File: Literature/fig/Lynx.png Graphic file (type png)
 <use Literature/fig/Lynx.png>
 Package pdftex.def Info: Literature/fig/Lynx.png  used on input line 162.
 (pdftex.def)             Requested size: 227.62206pt x 170.66257pt.
  [15 <./Literature/fig/Lynx.png>]
-<Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg, id=829, 650.43pt x 490.7133pt>
+<Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg, id=830, 650.43pt x 490.7133pt>
 File: Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg Graphic file (type jpg)
 <use Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg>
 Package pdftex.def Info: Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg  used on input line 180.
 (pdftex.def)             Requested size: 341.43307pt x 257.59839pt.
  [16 <./Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg>] [17]
-<Literature/fig/sensor_list.png, id=851, 1259.70625pt x 830.10126pt>
+<Literature/fig/sensor_list.png, id=852, 1259.70625pt x 830.10126pt>
 File: Literature/fig/sensor_list.png Graphic file (type png)
 <use Literature/fig/sensor_list.png>
 Package pdftex.def Info: Literature/fig/sensor_list.png  used on input line 212.
@@ -1157,13 +1158,13 @@ Overfull \hbox (2.75923pt too wide) in paragraph at lines 257--265
  [][] 
  []
 
-<Literature/fig/Toshiba RGB-Z 1606_01_2.jpg, id=871, 589.20125pt x 278.03876pt>
+<Literature/fig/Toshiba RGB-Z 1606_01_2.jpg, id=872, 589.20125pt x 278.03876pt>
 File: Literature/fig/Toshiba RGB-Z 1606_01_2.jpg Graphic file (type jpg)
 <use Literature/fig/Toshiba RGB-Z 1606_01_2.jpg>
 Package pdftex.def Info: Literature/fig/Toshiba RGB-Z 1606_01_2.jpg  used on input line 273.
 (pdftex.def)             Requested size: 386.96027pt x 182.60672pt.
 [20 <./Literature/fig/Toshiba RGB-Z 1606_01_2.jpg>]
-<Literature/fig/ImuConfig.png, id=888, 1280.785pt x 527.9725pt>
+<Literature/fig/ImuConfig.png, id=889, 1280.785pt x 527.9725pt>
 File: Literature/fig/ImuConfig.png Graphic file (type png)
 <use Literature/fig/ImuConfig.png>
 Package pdftex.def Info: Literature/fig/ImuConfig.png  used on input line 293.
@@ -1172,7 +1173,7 @@ Package pdftex.def Info: Literature/fig/ImuConfig.png  used on input line 293.
 LaTeX Font Info:    Font shape `TS1/Caladea-TLF/b/n' will be
 (Font)              scaled to size 11.52008pt on input line 306.
  [22] [23]
-<Literature/fig/2dvs3d.png, id=929, 1469.49pt x 715.67375pt>
+<Literature/fig/2dvs3d.png, id=930, 1469.49pt x 715.67375pt>
 File: Literature/fig/2dvs3d.png Graphic file (type png)
 <use Literature/fig/2dvs3d.png>
 Package pdftex.def Info: Literature/fig/2dvs3d.png  used on input line 386.
@@ -1180,18 +1181,18 @@ Package pdftex.def Info: Literature/fig/2dvs3d.png  used on input line 386.
  [24 <./Literature/fig/2dvs3d.png>]
 
 pdfTeX warning: pdflatex (file ./Literature/fig/lidarnewlit.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<Literature/fig/lidarnewlit.pdf, id=944, 301.125pt x 181.6386pt>
+<Literature/fig/lidarnewlit.pdf, id=945, 301.125pt x 181.6386pt>
 File: Literature/fig/lidarnewlit.pdf Graphic file (type pdf)
 <use Literature/fig/lidarnewlit.pdf>
 Package pdftex.def Info: Literature/fig/lidarnewlit.pdf  used on input line 417.
 (pdftex.def)             Requested size: 273.14923pt x 164.77863pt.
 [25 <./Literature/fig/lidarnewlit.pdf>] [26] [27]
-<Literature/fig/VSLAMExp.png, id=1000, 853.1875pt x 513.92pt>
+<Literature/fig/VSLAMExp.png, id=1001, 853.1875pt x 513.92pt>
 File: Literature/fig/VSLAMExp.png Graphic file (type png)
 <use Literature/fig/VSLAMExp.png>
 Package pdftex.def Info: Literature/fig/VSLAMExp.png  used on input line 473.
 (pdftex.def)             Requested size: 218.51521pt x 131.62422pt.
-<Literature/fig/LiDARSLAMEg.jpeg, id=1001, 365.365pt x 223.83624pt>
+<Literature/fig/LiDARSLAMEg.jpeg, id=1002, 365.365pt x 223.83624pt>
 File: Literature/fig/LiDARSLAMEg.jpeg Graphic file (type jpg)
 <use Literature/fig/LiDARSLAMEg.jpeg>
 Package pdftex.def Info: Literature/fig/LiDARSLAMEg.jpeg  used on input line 476.
@@ -1207,31 +1208,31 @@ Underfull \hbox (badness 1540) in paragraph at lines 495--495
  []
 
 [28 <./Literature/fig/VSLAMExp.png> <./Literature/fig/LiDARSLAMEg.jpeg>]
-<Literature/fig/LiDAR-camera-fusion.png, id=1026, 204.765pt x 53.4798pt>
+<Literature/fig/LiDAR-camera-fusion.png, id=1027, 204.765pt x 53.4798pt>
 File: Literature/fig/LiDAR-camera-fusion.png Graphic file (type png)
 <use Literature/fig/LiDAR-camera-fusion.png>
 Package pdftex.def Info: Literature/fig/LiDAR-camera-fusion.png  used on input line 515.
 (pdftex.def)             Requested size: 455.24411pt x 118.90688pt.
  [29 <./Literature/fig/LiDAR-camera-fusion.png>]
-<Literature/fig/vennofslam.png, id=1044, 247.25708pt x 165.95334pt>
+<Literature/fig/vennofslam.png, id=1045, 247.25708pt x 165.95334pt>
 File: Literature/fig/vennofslam.png Graphic file (type png)
 <use Literature/fig/vennofslam.png>
 Package pdftex.def Info: Literature/fig/vennofslam.png  used on input line 533.
 (pdftex.def)             Requested size: 318.66948pt x 213.88823pt.
  [30 <./Literature/fig/vennofslam.png>] [31]
-<Literature/fig/yolo_detection.png, id=1079, 702.625pt x 471.7625pt>
+<Literature/fig/yolo_detection.png, id=1080, 702.625pt x 471.7625pt>
 File: Literature/fig/yolo_detection.png Graphic file (type png)
 <use Literature/fig/yolo_detection.png>
 Package pdftex.def Info: Literature/fig/yolo_detection.png  used on input line 619.
 (pdftex.def)             Requested size: 318.66948pt x 213.9684pt.
  [32 <./Literature/fig/yolo_detection.png (PNG copy)>]) (./methodology/methodology.tex [33]
 Chapter 3.
-<methodology/fig/huskybefore.jpeg, id=1113, 1035.87pt x 776.9025pt>
+<methodology/fig/huskybefore.jpeg, id=1114, 1035.87pt x 776.9025pt>
 File: methodology/fig/huskybefore.jpeg Graphic file (type jpg)
 <use methodology/fig/huskybefore.jpeg>
 Package pdftex.def Info: methodology/fig/huskybefore.jpeg  used on input line 19.
 (pdftex.def)             Requested size: 250.38564pt x 187.78812pt.
-<methodology/fig/huskyafter.jpeg, id=1114, 902.37125pt x 924.45375pt>
+<methodology/fig/huskyafter.jpeg, id=1115, 902.37125pt x 924.45375pt>
 File: methodology/fig/huskyafter.jpeg Graphic file (type jpg)
 <use methodology/fig/huskyafter.jpeg>
 Package pdftex.def Info: methodology/fig/huskyafter.jpeg  used on input line 22.
@@ -1239,13 +1240,13 @@ Package pdftex.def Info: methodology/fig/huskyafter.jpeg  used on input line 22.
 [34
 
 ]
-<methodology/fig/huskysensorafter.png, id=1121, 1054.94125pt x 558.085pt>
+<methodology/fig/huskysensorafter.png, id=1122, 1054.94125pt x 558.085pt>
 File: methodology/fig/huskysensorafter.png Graphic file (type png)
 <use methodology/fig/huskysensorafter.png>
 Package pdftex.def Info: methodology/fig/huskysensorafter.png  used on input line 32.
 (pdftex.def)             Requested size: 446.13727pt x 236.01208pt.
  [35 <./methodology/fig/huskybefore.jpeg> <./methodology/fig/huskyafter.jpeg> <./methodology/fig/huskysensorafter.png>]
-<methodology/fig/huskybatteryconfig.png, id=1129, 1057.9525pt x 636.3775pt>
+<methodology/fig/huskybatteryconfig.png, id=1130, 1057.9525pt x 636.3775pt>
 File: methodology/fig/huskybatteryconfig.png Graphic file (type png)
 <use methodology/fig/huskybatteryconfig.png>
 Package pdftex.def Info: methodology/fig/huskybatteryconfig.png  used on input line 43.
@@ -1253,40 +1254,40 @@ Package pdftex.def Info: methodology/fig/huskybatteryconfig.png  used on input l
  [36 <./methodology/fig/huskybatteryconfig.png>]
 
 pdfTeX warning: pdflatex (file ./methodology/fig/systemintegration.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<methodology/fig/systemintegration.pdf, id=1137, 719.80919pt x 438.67888pt>
+<methodology/fig/systemintegration.pdf, id=1138, 719.80919pt x 438.67888pt>
 File: methodology/fig/systemintegration.pdf Graphic file (type pdf)
 <use methodology/fig/systemintegration.pdf>
 Package pdftex.def Info: methodology/fig/systemintegration.pdf  used on input line 54.
 (pdftex.def)             Requested size: 432.48051pt x 263.5775pt.
 [37 <./methodology/fig/systemintegration.pdf>] [38]
-<methodology/fig/subtwhole.png, id=1171, 978.65625pt x 534.99875pt>
+<methodology/fig/subtwhole.png, id=1172, 978.65625pt x 534.99875pt>
 File: methodology/fig/subtwhole.png Graphic file (type png)
 <use methodology/fig/subtwhole.png>
 Package pdftex.def Info: methodology/fig/subtwhole.png  used on input line 83.
 (pdftex.def)             Requested size: 409.71692pt x 223.97955pt.
-<methodology/fig/subtenvironment.png, id=1172, 1606.0pt x 903.375pt>
+<methodology/fig/subtenvironment.png, id=1173, 1606.0pt x 903.375pt>
 File: methodology/fig/subtenvironment.png Graphic file (type png)
 <use methodology/fig/subtenvironment.png>
 Package pdftex.def Info: methodology/fig/subtenvironment.png  used on input line 90.
 (pdftex.def)             Requested size: 409.71692pt x 230.46095pt.
  [39 <./methodology/fig/subtwhole.png> <./methodology/fig/subtenvironment.png>]
-<methodology/fig/realhusky.jpeg, id=1184, 1284.8pt x 963.6pt>
+<methodology/fig/realhusky.jpeg, id=1185, 1284.8pt x 963.6pt>
 File: methodology/fig/realhusky.jpeg Graphic file (type jpg)
 <use methodology/fig/realhusky.jpeg>
 Package pdftex.def Info: methodology/fig/realhusky.jpeg  used on input line 100.
 (pdftex.def)             Requested size: 191.20169pt x 143.3869pt.
-<methodology/fig/huskyrobotsim.png, id=1185, 763.85374pt x 463.7325pt>
+<methodology/fig/huskyrobotsim.png, id=1186, 763.85374pt x 463.7325pt>
 File: methodology/fig/huskyrobotsim.png Graphic file (type png)
 <use methodology/fig/huskyrobotsim.png>
 Package pdftex.def Info: methodology/fig/huskyrobotsim.png  used on input line 103.
 (pdftex.def)             Requested size: 236.72888pt x 143.71312pt.
  [40 <./methodology/fig/realhusky.jpeg> <./methodology/fig/huskyrobotsim.png>]
-<methodology/fig/labmap2.png, id=1195, 994.71625pt x 630.355pt>
+<methodology/fig/labmap2.png, id=1196, 994.71625pt x 630.355pt>
 File: methodology/fig/labmap2.png Graphic file (type png)
 <use methodology/fig/labmap2.png>
 Package pdftex.def Info: methodology/fig/labmap2.png  used on input line 122.
 (pdftex.def)             Requested size: 409.71692pt x 259.63991pt.
-<methodology/fig/fakerockface1.png, id=1199, 979.66pt x 549.05125pt>
+<methodology/fig/fakerockface1.png, id=1200, 979.66pt x 549.05125pt>
 File: methodology/fig/fakerockface1.png Graphic file (type png)
 <use methodology/fig/fakerockface1.png>
 Package pdftex.def Info: methodology/fig/fakerockface1.png  used on input line 131.
@@ -1302,184 +1303,184 @@ Chapter 4.
 ] [44]
 
 pdfTeX warning: pdflatex (file ./Rotating_2D/fig/lidarxyz.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<Rotating_2D/fig/lidarxyz.pdf, id=1229, 590.205pt x 349.305pt>
+<Rotating_2D/fig/lidarxyz.pdf, id=1230, 590.205pt x 349.305pt>
 File: Rotating_2D/fig/lidarxyz.pdf Graphic file (type pdf)
 <use Rotating_2D/fig/lidarxyz.pdf>
 Package pdftex.def Info: Rotating_2D/fig/lidarxyz.pdf  used on input line 43.
 (pdftex.def)             Requested size: 409.71692pt x 242.49178pt.
 [45 <./Rotating_2D/fig/lidarxyz.pdf>] [46]
-<Rotating_2D/fig/zoomtopts.png, id=1274, 1072.005pt x 827.09pt>
+<Rotating_2D/fig/zoomtopts.png, id=1275, 1072.005pt x 827.09pt>
 File: Rotating_2D/fig/zoomtopts.png Graphic file (type png)
 <use Rotating_2D/fig/zoomtopts.png>
 Package pdftex.def Info: Rotating_2D/fig/zoomtopts.png  used on input line 116.
 (pdftex.def)             Requested size: 318.66948pt x 245.85724pt.
  [47 <./Rotating_2D/fig/zoomtopts.png>]
-<Rotating_2D/fig/15deg60rpmtop.jpg, id=1284, 572.1375pt x 414.54875pt>
+<Rotating_2D/fig/15deg60rpmtop.jpg, id=1285, 572.1375pt x 414.54875pt>
 File: Rotating_2D/fig/15deg60rpmtop.jpg Graphic file (type jpg)
 <use Rotating_2D/fig/15deg60rpmtop.jpg>
 Package pdftex.def Info: Rotating_2D/fig/15deg60rpmtop.jpg  used on input line 127.
 (pdftex.def)             Requested size: 191.20169pt x 138.53468pt.
-<Rotating_2D/fig/15deg60rpm.jpg, id=1285, 572.1375pt x 414.54875pt>
+<Rotating_2D/fig/15deg60rpm.jpg, id=1286, 572.1375pt x 414.54875pt>
 File: Rotating_2D/fig/15deg60rpm.jpg Graphic file (type jpg)
 <use Rotating_2D/fig/15deg60rpm.jpg>
 Package pdftex.def Info: Rotating_2D/fig/15deg60rpm.jpg  used on input line 130.
 (pdftex.def)             Requested size: 191.20169pt x 138.53468pt.
-<Rotating_2D/fig/30deg60rpmtop.png, id=1286, 358.4592pt x 294.8616pt>
+<Rotating_2D/fig/30deg60rpmtop.png, id=1287, 358.4592pt x 294.8616pt>
 File: Rotating_2D/fig/30deg60rpmtop.png Graphic file (type png)
 <use Rotating_2D/fig/30deg60rpmtop.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg60rpmtop.png  used on input line 139.
 (pdftex.def)             Requested size: 182.09486pt x 149.78802pt.
-<Rotating_2D/fig/30deg60rpm.png, id=1287, 320.8788pt x 277.035pt>
+<Rotating_2D/fig/30deg60rpm.png, id=1288, 320.8788pt x 277.035pt>
 File: Rotating_2D/fig/30deg60rpm.png Graphic file (type png)
 <use Rotating_2D/fig/30deg60rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg60rpm.png  used on input line 142.
 (pdftex.def)             Requested size: 182.09486pt x 157.2141pt.
-<Rotating_2D/fig/45deg60rpmtop.png, id=1288, 352.6776pt x 290.5254pt>
+<Rotating_2D/fig/45deg60rpmtop.png, id=1289, 352.6776pt x 290.5254pt>
 File: Rotating_2D/fig/45deg60rpmtop.png Graphic file (type png)
 <use Rotating_2D/fig/45deg60rpmtop.png>
 Package pdftex.def Info: Rotating_2D/fig/45deg60rpmtop.png  used on input line 151.
 (pdftex.def)             Requested size: 182.09486pt x 150.0057pt.
-<Rotating_2D/fig/45deg60rpm.png, id=1289, 301.125pt x 274.1442pt>
+<Rotating_2D/fig/45deg60rpm.png, id=1290, 301.125pt x 274.1442pt>
 File: Rotating_2D/fig/45deg60rpm.png Graphic file (type png)
 <use Rotating_2D/fig/45deg60rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/45deg60rpm.png  used on input line 154.
 (pdftex.def)             Requested size: 182.09486pt x 165.78453pt.
-<Rotating_2D/fig/60deg60rpmtop.png, id=1290, 352.6776pt x 290.5254pt>
+<Rotating_2D/fig/60deg60rpmtop.png, id=1291, 352.6776pt x 290.5254pt>
 File: Rotating_2D/fig/60deg60rpmtop.png Graphic file (type png)
 <use Rotating_2D/fig/60deg60rpmtop.png>
 Package pdftex.def Info: Rotating_2D/fig/60deg60rpmtop.png  used on input line 163.
 (pdftex.def)             Requested size: 191.20169pt x 157.50644pt.
-<Rotating_2D/fig/60deg60rpm.jpg, id=1291, 467.7475pt x 386.44376pt>
+<Rotating_2D/fig/60deg60rpm.jpg, id=1292, 467.7475pt x 386.44376pt>
 File: Rotating_2D/fig/60deg60rpm.jpg Graphic file (type jpg)
 <use Rotating_2D/fig/60deg60rpm.jpg>
 Package pdftex.def Info: Rotating_2D/fig/60deg60rpm.jpg  used on input line 166.
 (pdftex.def)             Requested size: 191.20169pt x 157.96533pt.
  [48 <./Rotating_2D/fig/15deg60rpmtop.jpg> <./Rotating_2D/fig/15deg60rpm.jpg> <./Rotating_2D/fig/30deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/30deg60rpm.png (PNG copy)> <./Rotating_2D/fig/45deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/45deg60rpm.png (PNG copy)>]
-<Rotating_2D/fig/75deg60rpmtop.png, id=1298, 352.6776pt x 290.5254pt>
+<Rotating_2D/fig/75deg60rpmtop.png, id=1299, 352.6776pt x 290.5254pt>
 File: Rotating_2D/fig/75deg60rpmtop.png Graphic file (type png)
 <use Rotating_2D/fig/75deg60rpmtop.png>
 Package pdftex.def Info: Rotating_2D/fig/75deg60rpmtop.png  used on input line 175.
 (pdftex.def)             Requested size: 191.20169pt x 157.50644pt.
-<Rotating_2D/fig/75deg60rpm.png, id=1299, 306.9066pt x 273.1806pt>
+<Rotating_2D/fig/75deg60rpm.png, id=1300, 306.9066pt x 273.1806pt>
 File: Rotating_2D/fig/75deg60rpm.png Graphic file (type png)
 <use Rotating_2D/fig/75deg60rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/75deg60rpm.png  used on input line 178.
 (pdftex.def)             Requested size: 191.20169pt x 170.19554pt.
-<Rotating_2D/fig/90deg60rpmtop.png, id=1300, 352.6776pt x 290.5254pt>
+<Rotating_2D/fig/90deg60rpmtop.png, id=1301, 352.6776pt x 290.5254pt>
 File: Rotating_2D/fig/90deg60rpmtop.png Graphic file (type png)
 <use Rotating_2D/fig/90deg60rpmtop.png>
 Package pdftex.def Info: Rotating_2D/fig/90deg60rpmtop.png  used on input line 187.
 (pdftex.def)             Requested size: 191.20169pt x 157.50644pt.
-<Rotating_2D/fig/90deg60rpm.png, id=1301, 305.4612pt x 274.1442pt>
+<Rotating_2D/fig/90deg60rpm.png, id=1302, 305.4612pt x 274.1442pt>
 File: Rotating_2D/fig/90deg60rpm.png Graphic file (type png)
 <use Rotating_2D/fig/90deg60rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/90deg60rpm.png  used on input line 190.
 (pdftex.def)             Requested size: 191.20169pt x 171.59904pt.
  [49 <./Rotating_2D/fig/60deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/60deg60rpm.jpg> <./Rotating_2D/fig/75deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/75deg60rpm.png (PNG copy)> <./Rotating_2D/fig/90deg60rpmtop.png (PNG copy)> <./Rotating_2D/fig/90deg60rpm.png (PNG copy)>]
-<Rotating_2D/fig/30deg10rpm.png, id=1310, 330.5148pt x 278.4804pt>
+<Rotating_2D/fig/30deg10rpm.png, id=1311, 330.5148pt x 278.4804pt>
 File: Rotating_2D/fig/30deg10rpm.png Graphic file (type png)
 <use Rotating_2D/fig/30deg10rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg10rpm.png  used on input line 205.
 (pdftex.def)             Requested size: 191.20169pt x 161.10655pt.
-<Rotating_2D/fig/30deg30rpm.png, id=1311, 340.6326pt x 277.035pt>
+<Rotating_2D/fig/30deg30rpm.png, id=1312, 340.6326pt x 277.035pt>
 File: Rotating_2D/fig/30deg30rpm.png Graphic file (type png)
 <use Rotating_2D/fig/30deg30rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg30rpm.png  used on input line 208.
 (pdftex.def)             Requested size: 191.20169pt x 155.5063pt.
-<Rotating_2D/fig/30deg120rpm.jpg, id=1312, 562.1pt x 421.575pt>
+<Rotating_2D/fig/30deg120rpm.jpg, id=1313, 562.1pt x 421.575pt>
 File: Rotating_2D/fig/30deg120rpm.jpg Graphic file (type jpg)
 <use Rotating_2D/fig/30deg120rpm.jpg>
 Package pdftex.def Info: Rotating_2D/fig/30deg120rpm.jpg  used on input line 217.
 (pdftex.def)             Requested size: 191.20169pt x 143.39792pt.
-<Rotating_2D/fig/30deg500rpm.png, id=1313, 340.6326pt x 277.035pt>
+<Rotating_2D/fig/30deg500rpm.png, id=1314, 340.6326pt x 277.035pt>
 File: Rotating_2D/fig/30deg500rpm.png Graphic file (type png)
 <use Rotating_2D/fig/30deg500rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg500rpm.png  used on input line 220.
 (pdftex.def)             Requested size: 191.20169pt x 155.5063pt.
  [50 <./Rotating_2D/fig/30deg10rpm.png (PNG copy)> <./Rotating_2D/fig/30deg30rpm.png (PNG copy)> <./Rotating_2D/fig/30deg120rpm.jpg> <./Rotating_2D/fig/30deg500rpm.png (PNG copy)>]
-<Rotating_2D/fig/30deg150rpm.png, id=1323, 335.3328pt x 272.6988pt>
+<Rotating_2D/fig/30deg150rpm.png, id=1324, 335.3328pt x 272.6988pt>
 File: Rotating_2D/fig/30deg150rpm.png Graphic file (type png)
 <use Rotating_2D/fig/30deg150rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg150rpm.png  used on input line 235.
 (pdftex.def)             Requested size: 191.20169pt x 155.48985pt.
-<Rotating_2D/fig/30deg300rpm.png, id=1324, 340.6326pt x 277.035pt>
+<Rotating_2D/fig/30deg300rpm.png, id=1325, 340.6326pt x 277.035pt>
 File: Rotating_2D/fig/30deg300rpm.png Graphic file (type png)
 <use Rotating_2D/fig/30deg300rpm.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg300rpm.png  used on input line 238.
 (pdftex.def)             Requested size: 191.20169pt x 155.5063pt.
  [51 <./Rotating_2D/fig/30deg150rpm.png (PNG copy)> <./Rotating_2D/fig/30deg300rpm.png (PNG copy)>]
-<Rotating_2D/fig/30deg10rpm1mps.png, id=1336, 671.50874pt x 461.725pt>
+<Rotating_2D/fig/30deg10rpm1mps.png, id=1337, 671.50874pt x 461.725pt>
 File: Rotating_2D/fig/30deg10rpm1mps.png Graphic file (type png)
 <use Rotating_2D/fig/30deg10rpm1mps.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg10rpm1mps.png  used on input line 255.
 (pdftex.def)             Requested size: 191.20169pt x 131.46617pt.
-<Rotating_2D/fig/30deg100rpm1mps.png, id=1337, 671.50874pt x 459.7175pt>
+<Rotating_2D/fig/30deg100rpm1mps.png, id=1338, 671.50874pt x 459.7175pt>
 File: Rotating_2D/fig/30deg100rpm1mps.png Graphic file (type png)
 <use Rotating_2D/fig/30deg100rpm1mps.png>
 Package pdftex.def Info: Rotating_2D/fig/30deg100rpm1mps.png  used on input line 258.
 (pdftex.def)             Requested size: 191.20169pt x 130.89458pt.
  [52 <./Rotating_2D/fig/30deg10rpm1mps.png> <./Rotating_2D/fig/30deg100rpm1mps.png>] [53]
-<Rotating_2D/fig/slip_ring.png, id=1354, 335.2525pt x 601.24625pt>
+<Rotating_2D/fig/slip_ring.png, id=1355, 335.2525pt x 601.24625pt>
 File: Rotating_2D/fig/slip_ring.png Graphic file (type png)
 <use Rotating_2D/fig/slip_ring.png>
 Package pdftex.def Info: Rotating_2D/fig/slip_ring.png  used on input line 285.
 (pdftex.def)             Requested size: 159.33821pt x 285.76006pt.
-<Rotating_2D/fig/fullbodyactual.jpeg, id=1355, 901.3675pt x 1195.46625pt>
+<Rotating_2D/fig/fullbodyactual.jpeg, id=1356, 901.3675pt x 1195.46625pt>
 File: Rotating_2D/fig/fullbodyactual.jpeg Graphic file (type jpg)
 <use Rotating_2D/fig/fullbodyactual.jpeg>
 Package pdftex.def Info: Rotating_2D/fig/fullbodyactual.jpeg  used on input line 288.
 (pdftex.def)             Requested size: 213.96529pt x 283.76201pt.
  [54 <./Rotating_2D/fig/slip_ring.png> <./Rotating_2D/fig/fullbodyactual.jpeg>]
-<Rotating_2D/fig/FinalDesignLidarSystem.jpeg, id=1362, 462.22687pt x 577.40718pt>
+<Rotating_2D/fig/FinalDesignLidarSystem.jpeg, id=1363, 462.22687pt x 577.40718pt>
 File: Rotating_2D/fig/FinalDesignLidarSystem.jpeg Graphic file (type jpg)
 <use Rotating_2D/fig/FinalDesignLidarSystem.jpeg>
 Package pdftex.def Info: Rotating_2D/fig/FinalDesignLidarSystem.jpeg  used on input line 301.
 (pdftex.def)             Requested size: 204.85846pt x 255.90134pt.
-<Rotating_2D/fig/lidarnewreal.jpeg, id=1363, 329.23pt x 564.1075pt>
+<Rotating_2D/fig/lidarnewreal.jpeg, id=1364, 329.23pt x 564.1075pt>
 File: Rotating_2D/fig/lidarnewreal.jpeg Graphic file (type jpg)
 <use Rotating_2D/fig/lidarnewreal.jpeg>
 Package pdftex.def Info: Rotating_2D/fig/lidarnewreal.jpeg  used on input line 304.
 (pdftex.def)             Requested size: 163.88815pt x 280.81355pt.
  [55 <./Rotating_2D/fig/FinalDesignLidarSystem.jpeg> <./Rotating_2D/fig/lidarnewreal.jpeg>]
-<Rotating_2D/fig/lidarelectrical.png, id=1372, 626.34pt x 696.6025pt>
+<Rotating_2D/fig/lidarelectrical.png, id=1373, 626.34pt x 696.6025pt>
 File: Rotating_2D/fig/lidarelectrical.png Graphic file (type png)
 <use Rotating_2D/fig/lidarelectrical.png>
 Package pdftex.def Info: Rotating_2D/fig/lidarelectrical.png  used on input line 321.
 (pdftex.def)             Requested size: 273.14923pt x 303.79558pt.
  [56 <./Rotating_2D/fig/lidarelectrical.png>] [57]
-<Rotating_2D/fig/oscillate.png, id=1387, 480.79625pt x 504.88625pt>
+<Rotating_2D/fig/oscillate.png, id=1388, 480.79625pt x 504.88625pt>
 File: Rotating_2D/fig/oscillate.png Graphic file (type png)
 <use Rotating_2D/fig/oscillate.png>
 Package pdftex.def Info: Rotating_2D/fig/oscillate.png  used on input line 354.
 (pdftex.def)             Requested size: 191.20169pt x 200.7799pt.
-<Rotating_2D/fig/2D.png, id=1388, 511.9125pt x 537.00626pt>
+<Rotating_2D/fig/2D.png, id=1389, 511.9125pt x 537.00626pt>
 File: Rotating_2D/fig/2D.png Graphic file (type png)
 <use Rotating_2D/fig/2D.png>
 Package pdftex.def Info: Rotating_2D/fig/2D.png  used on input line 357.
 (pdftex.def)             Requested size: 191.20169pt x 200.57384pt.
  [58 <./Rotating_2D/fig/oscillate.png> <./Rotating_2D/fig/2D.png>]
-<Rotating_2D/fig/matlab1.jpg, id=1399, 572.1375pt x 414.54875pt>
+<Rotating_2D/fig/matlab1.jpg, id=1400, 572.1375pt x 414.54875pt>
 File: Rotating_2D/fig/matlab1.jpg Graphic file (type jpg)
 <use Rotating_2D/fig/matlab1.jpg>
 Package pdftex.def Info: Rotating_2D/fig/matlab1.jpg  used on input line 372.
 (pdftex.def)             Requested size: 273.14749pt x 197.91212pt.
-<Rotating_2D/fig/kitchenreal.jpeg, id=1402, 1128.215pt x 903.375pt>
+<Rotating_2D/fig/kitchenreal.jpeg, id=1403, 1128.215pt x 903.375pt>
 File: Rotating_2D/fig/kitchenreal.jpeg Graphic file (type jpg)
 <use Rotating_2D/fig/kitchenreal.jpeg>
 Package pdftex.def Info: Rotating_2D/fig/kitchenreal.jpeg  used on input line 383.
 (pdftex.def)             Requested size: 204.85846pt x 164.02026pt.
-<Rotating_2D/fig/kitchenpts.jpeg, id=1403, 758.835pt x 594.22pt>
+<Rotating_2D/fig/kitchenpts.jpeg, id=1404, 758.835pt x 594.22pt>
 File: Rotating_2D/fig/kitchenpts.jpeg Graphic file (type jpg)
 <use Rotating_2D/fig/kitchenpts.jpeg>
 Package pdftex.def Info: Rotating_2D/fig/kitchenpts.jpeg  used on input line 386.
 (pdftex.def)             Requested size: 209.41534pt x 163.98676pt.
  [59 <./Rotating_2D/fig/matlab1.jpg> <./Rotating_2D/fig/kitchenreal.jpeg> <./Rotating_2D/fig/kitchenpts.jpeg>]
-<Rotating_2D/fig/hallwayreal.png, id=1411, 880.28876pt x 661.47125pt>
+<Rotating_2D/fig/hallwayreal.png, id=1412, 880.28876pt x 661.47125pt>
 File: Rotating_2D/fig/hallwayreal.png Graphic file (type png)
 <use Rotating_2D/fig/hallwayreal.png>
 Package pdftex.def Info: Rotating_2D/fig/hallwayreal.png  used on input line 397.
 (pdftex.def)             Requested size: 206.67844pt x 155.29436pt.
-<Rotating_2D/fig/hallwaypts.jpeg, id=1412, 861.2175pt x 641.39626pt>
+<Rotating_2D/fig/hallwaypts.jpeg, id=1413, 861.2175pt x 641.39626pt>
 File: Rotating_2D/fig/hallwaypts.jpeg Graphic file (type jpg)
 <use Rotating_2D/fig/hallwaypts.jpeg>
 Package pdftex.def Info: Rotating_2D/fig/hallwaypts.jpeg  used on input line 400.
@@ -1489,96 +1490,96 @@ Chapter 5.
 [62
 
 ]
-<Mapping/fig/toolbox.png, id=1434, 280.04625pt x 250.9375pt>
+<Mapping/fig/toolbox.png, id=1435, 280.04625pt x 250.9375pt>
 File: Mapping/fig/toolbox.png Graphic file (type png)
 <use Mapping/fig/toolbox.png>
 Package pdftex.def Info: Mapping/fig/toolbox.png  used on input line 24.
 (pdftex.def)             Requested size: 195.75163pt x 175.40999pt.
-<Mapping/fig/subenvironment2.png, id=1435, 864.22874pt x 634.37pt>
+<Mapping/fig/subenvironment2.png, id=1436, 864.22874pt x 634.37pt>
 File: Mapping/fig/subenvironment2.png Graphic file (type png)
 <use Mapping/fig/subenvironment2.png>
 Package pdftex.def Info: Mapping/fig/subenvironment2.png  used on input line 27.
 (pdftex.def)             Requested size: 241.27881pt x 177.09967pt.
  [63 <./Mapping/fig/toolbox.png> <./Mapping/fig/subenvironment2.png>]
-<Mapping/fig/cartographer.png, id=1452, 804.00375pt x 818.05624pt>
+<Mapping/fig/cartographer.png, id=1453, 804.00375pt x 818.05624pt>
 File: Mapping/fig/cartographer.png Graphic file (type png)
 <use Mapping/fig/cartographer.png>
 Package pdftex.def Info: Mapping/fig/cartographer.png  used on input line 42.
 (pdftex.def)             Requested size: 186.65175pt x 189.90901pt.
-<Mapping/fig/GMapping.png, id=1453, 753.5653pt x 657.95813pt>
+<Mapping/fig/GMapping.png, id=1454, 753.5653pt x 657.95813pt>
 File: Mapping/fig/GMapping.png Graphic file (type png)
 <use Mapping/fig/GMapping.png>
 Package pdftex.def Info: Mapping/fig/GMapping.png  used on input line 45.
 (pdftex.def)             Requested size: 216.69525pt x 189.19662pt.
  [64 <./Mapping/fig/cartographer.png> <./Mapping/fig/gmapping.png>] [65]
-<Mapping/fig/mapmeasures.png, id=1472, 1063.975pt x 665.48625pt>
+<Mapping/fig/mapmeasures.png, id=1473, 1063.975pt x 665.48625pt>
 File: Mapping/fig/mapmeasures.png Graphic file (type png)
 <use Mapping/fig/mapmeasures.png>
 Package pdftex.def Info: Mapping/fig/mapmeasures.png  used on input line 78.
 (pdftex.def)             Requested size: 446.13727pt x 279.04536pt.
-<Mapping/fig/slamtoolboxmeasured.png, id=1473, 1072.005pt x 634.37pt>
+<Mapping/fig/slamtoolboxmeasured.png, id=1474, 1072.005pt x 634.37pt>
 File: Mapping/fig/slamtoolboxmeasured.png Graphic file (type png)
 <use Mapping/fig/slamtoolboxmeasured.png>
 Package pdftex.def Info: Mapping/fig/slamtoolboxmeasured.png  used on input line 85.
 (pdftex.def)             Requested size: 409.71692pt x 242.4473pt.
  [66 <./Mapping/fig/mapmeasures.png> <./Mapping/fig/slamtoolboxmeasured.png>]
-<Mapping/fig/eslfrontdoor.jpeg, id=1484, 912.40875pt x 689.57625pt>
+<Mapping/fig/eslfrontdoor.jpeg, id=1485, 912.40875pt x 689.57625pt>
 File: Mapping/fig/eslfrontdoor.jpeg Graphic file (type jpg)
 <use Mapping/fig/eslfrontdoor.jpeg>
 Package pdftex.def Info: Mapping/fig/eslfrontdoor.jpeg  used on input line 97.
 (pdftex.def)             Requested size: 239.45883pt x 180.96912pt.
-<Mapping/fig/hallwayreal.jpeg, id=1485, 901.3675pt x 1002.74625pt>
+<Mapping/fig/hallwayreal.jpeg, id=1486, 901.3675pt x 1002.74625pt>
 File: Mapping/fig/hallwayreal.jpeg Graphic file (type jpg)
 <use Mapping/fig/hallwayreal.jpeg>
 Package pdftex.def Info: Mapping/fig/hallwayreal.jpeg  used on input line 100.
 (pdftex.def)             Requested size: 163.88815pt x 182.30731pt.
-<Mapping/fig/workshopentrance.jpeg, id=1486, 1043.9pt x 903.375pt>
+<Mapping/fig/workshopentrance.jpeg, id=1487, 1043.9pt x 903.375pt>
 File: Mapping/fig/workshopentrance.jpeg Graphic file (type jpg)
 <use Mapping/fig/workshopentrance.jpeg>
 Package pdftex.def Info: Mapping/fig/workshopentrance.jpeg  used on input line 109.
 (pdftex.def)             Requested size: 213.96529pt x 185.15172pt.
-<Mapping/fig/emergencyexit.jpeg, id=1487, 916.42375pt x 886.31125pt>
+<Mapping/fig/emergencyexit.jpeg, id=1488, 916.42375pt x 886.31125pt>
 File: Mapping/fig/emergencyexit.jpeg Graphic file (type jpg)
 <use Mapping/fig/emergencyexit.jpeg>
 Package pdftex.def Info: Mapping/fig/emergencyexit.jpeg  used on input line 112.
 (pdftex.def)             Requested size: 191.20169pt x 184.9137pt.
  [67 <./Mapping/fig/eslfrontdoor.jpeg> <./Mapping/fig/hallwayreal.jpeg> <./Mapping/fig/workshopentrance.jpeg> <./Mapping/fig/emergencyexit.jpeg>] [68]
-<Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png, id=1505, 199.2243pt x 173.448pt>
+<Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png, id=1506, 199.2243pt x 173.448pt>
 File: Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png Graphic file (type png)
 <use Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png>
 Package pdftex.def Info: Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png  used on input line 135.
 (pdftex.def)             Requested size: 204.85846pt x 178.35701pt.
-<Mapping/fig/rtabmapexample.jpeg, id=1511, 1157.07281pt x 586.44093pt>
+<Mapping/fig/rtabmapexample.jpeg, id=1512, 1157.07281pt x 586.44093pt>
 File: Mapping/fig/rtabmapexample.jpeg Graphic file (type jpg)
 <use Mapping/fig/rtabmapexample.jpeg>
 Package pdftex.def Info: Mapping/fig/rtabmapexample.jpeg  used on input line 144.
 (pdftex.def)             Requested size: 386.96027pt x 196.12112pt.
  [69 <./Mapping/fig/Result-of-tracking-based-on-RGB-D-camera.png> <./Mapping/fig/rtabmapexample.jpeg>] [70]
-<Mapping/fig/3dlabrtabmap1.png, id=1531, 1181.41376pt x 661.47125pt>
+<Mapping/fig/3dlabrtabmap1.png, id=1532, 1181.41376pt x 661.47125pt>
 File: Mapping/fig/3dlabrtabmap1.png Graphic file (type png)
 <use Mapping/fig/3dlabrtabmap1.png>
 Package pdftex.def Info: Mapping/fig/3dlabrtabmap1.png  used on input line 176.
 (pdftex.def)             Requested size: 446.13727pt x 249.78714pt.
  [71 <./Mapping/fig/3dlabrtabmap1.png>]
-<Mapping/fig/occupancygrids.png, id=1542, 956.57375pt x 490.83376pt>
+<Mapping/fig/occupancygrids.png, id=1543, 956.57375pt x 490.83376pt>
 File: Mapping/fig/occupancygrids.png Graphic file (type png)
 <use Mapping/fig/occupancygrids.png>
 Package pdftex.def Info: Mapping/fig/occupancygrids.png  used on input line 203.
 (pdftex.def)             Requested size: 364.19667pt x 186.87076pt.
  [72 <./Mapping/fig/occupancygrids.png>]
-<Mapping/fig/frontierdetected.png, id=1554, 660.4675pt x 619.31375pt>
+<Mapping/fig/frontierdetected.png, id=1555, 660.4675pt x 619.31375pt>
 File: Mapping/fig/frontierdetected.png Graphic file (type png)
 <use Mapping/fig/frontierdetected.png>
 Package pdftex.def Info: Mapping/fig/frontierdetected.png  used on input line 225.
 (pdftex.def)             Requested size: 227.62206pt x 213.43668pt.
  [73 <./Mapping/fig/frontierdetected.png>] [74]
-<Mapping/fig/autoexplorelab1.png, id=1572, 1262.7175pt x 797.98125pt>
+<Mapping/fig/autoexplorelab1.png, id=1573, 1262.7175pt x 797.98125pt>
 File: Mapping/fig/autoexplorelab1.png Graphic file (type png)
 <use Mapping/fig/autoexplorelab1.png>
 Package pdftex.def Info: Mapping/fig/autoexplorelab1.png  used on input line 284.
 (pdftex.def)             Requested size: 400.61703pt x 253.1675pt.
  [75 <./Mapping/fig/autoexplorelab1.png>]
-<Mapping/fig/misintepretedpath.png, id=1580, 816.04875pt x 574.145pt>
+<Mapping/fig/misintepretedpath.png, id=1581, 816.04875pt x 574.145pt>
 File: Mapping/fig/misintepretedpath.png Graphic file (type png)
 <use Mapping/fig/misintepretedpath.png>
 Package pdftex.def Info: Mapping/fig/misintepretedpath.png  used on input line 297.
@@ -1588,52 +1589,52 @@ Chapter 6.
 [78
 
 ]
-<Inspection/fig/hole_rgbanddepth.jpg, id=1605, 1284.8pt x 481.8pt>
+<Inspection/fig/hole_rgbanddepth.jpg, id=1606, 1284.8pt x 481.8pt>
 File: Inspection/fig/hole_rgbanddepth.jpg Graphic file (type jpg)
 <use Inspection/fig/hole_rgbanddepth.jpg>
 Package pdftex.def Info: Inspection/fig/hole_rgbanddepth.jpg  used on input line 20.
 (pdftex.def)             Requested size: 364.19667pt x 136.5719pt.
-<Inspection/fig/roboflow_1.png, id=1608, 1200.485pt x 786.94pt>
+<Inspection/fig/roboflow_1.png, id=1609, 1200.485pt x 786.94pt>
 File: Inspection/fig/roboflow_1.png Graphic file (type png)
 <use Inspection/fig/roboflow_1.png>
 Package pdftex.def Info: Inspection/fig/roboflow_1.png  used on input line 31.
 (pdftex.def)             Requested size: 364.19667pt x 238.73752pt.
  [79 <./Inspection/fig/hole_rgbanddepth.jpg> <./Inspection/fig/roboflow_1.png>]
-<Inspection/fig/hole_overlap.png, id=1621, 822.07124pt x 377.41pt>
+<Inspection/fig/hole_overlap.png, id=1622, 822.07124pt x 377.41pt>
 File: Inspection/fig/hole_overlap.png Graphic file (type png)
 <use Inspection/fig/hole_overlap.png>
 Package pdftex.def Info: Inspection/fig/hole_overlap.png  used on input line 48.
 (pdftex.def)             Requested size: 318.66948pt x 146.29669pt.
  [80 <./Inspection/fig/hole_overlap.png>] [81]
-<Inspection/fig/marker_example1.jpg, id=1639, 965.10562pt x 530.73282pt>
+<Inspection/fig/marker_example1.jpg, id=1640, 965.10562pt x 530.73282pt>
 File: Inspection/fig/marker_example1.jpg Graphic file (type jpg)
 <use Inspection/fig/marker_example1.jpg>
 Package pdftex.def Info: Inspection/fig/marker_example1.jpg  used on input line 69.
 (pdftex.def)             Requested size: 364.19667pt x 200.27956pt.
  [82 <./Inspection/fig/marker_example1.jpg>]
-<Inspection/fig/robot_axis.png, id=1647, 357.58594pt x 319.94531pt>
+<Inspection/fig/robot_axis.png, id=1648, 357.58594pt x 319.94531pt>
 File: Inspection/fig/robot_axis.png Graphic file (type png)
 <use Inspection/fig/robot_axis.png>
 Package pdftex.def Info: Inspection/fig/robot_axis.png  used on input line 83.
 (pdftex.def)             Requested size: 195.75163pt x 175.1454pt.
-<Inspection/fig/robot_axis_rviz.jpeg, id=1648, 894.34125pt x 880.28876pt>
+<Inspection/fig/robot_axis_rviz.jpeg, id=1649, 894.34125pt x 880.28876pt>
 File: Inspection/fig/robot_axis_rviz.jpeg Graphic file (type jpg)
 <use Inspection/fig/robot_axis_rviz.jpeg>
 Package pdftex.def Info: Inspection/fig/robot_axis_rviz.jpeg  used on input line 86.
 (pdftex.def)             Requested size: 195.75163pt x 192.67015pt.
  [83 <./Inspection/fig/robot_axis.png> <./Inspection/fig/robot_axis_rviz.jpeg>]
-<Inspection/fig/camera_frame.png, id=1658, 564.60938pt x 386.94562pt>
+<Inspection/fig/camera_frame.png, id=1659, 564.60938pt x 386.94562pt>
 File: Inspection/fig/camera_frame.png Graphic file (type png)
 <use Inspection/fig/camera_frame.png>
 Package pdftex.def Info: Inspection/fig/camera_frame.png  used on input line 109.
 (pdftex.def)             Requested size: 273.14923pt x 187.20195pt.
-<Inspection/fig/camera_tf.png, id=1660, 1003.49907pt x 398.99063pt>
+<Inspection/fig/camera_tf.png, id=1661, 1003.49907pt x 398.99063pt>
 File: Inspection/fig/camera_tf.png Graphic file (type png)
 <use Inspection/fig/camera_tf.png>
 Package pdftex.def Info: Inspection/fig/camera_tf.png  used on input line 120.
 (pdftex.def)             Requested size: 432.48051pt x 171.95834pt.
  [84 <./Inspection/fig/camera_frame.png> <./Inspection/fig/camera_tf.png>] [85]
-<Inspection/fig/confmat_real1.png, id=1678, 591.71063pt x 341.02406pt>
+<Inspection/fig/confmat_real1.png, id=1679, 591.71063pt x 341.02406pt>
 File: Inspection/fig/confmat_real1.png Graphic file (type png)
 <use Inspection/fig/confmat_real1.png>
 Package pdftex.def Info: Inspection/fig/confmat_real1.png  used on input line 149.
@@ -1645,7 +1646,7 @@ LaTeX Font Info:    Font shape `T1/Caladea-TLF/m/n' will be
 
 
 pdfTeX warning: pdflatex (file ./Inspection/fig/rgb_v8_confusion_matrix.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<Inspection/fig/rgb_v8_confusion_matrix.pdf, id=1680, 523.9575pt x 457.71pt>
+<Inspection/fig/rgb_v8_confusion_matrix.pdf, id=1681, 523.9575pt x 457.71pt>
 File: Inspection/fig/rgb_v8_confusion_matrix.pdf Graphic file (type pdf)
 <use Inspection/fig/rgb_v8_confusion_matrix.pdf>
 Package pdftex.def Info: Inspection/fig/rgb_v8_confusion_matrix.pdf  used on input line 174.
@@ -1653,80 +1654,80 @@ Package pdftex.def Info: Inspection/fig/rgb_v8_confusion_matrix.pdf  used on inp
 
 
 pdfTeX warning: pdflatex (file ./Inspection/fig/depth_v8_confusion_matrix.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<Inspection/fig/depth_v8_confusion_matrix.pdf, id=1681, 522.03032pt x 453.61469pt>
+<Inspection/fig/depth_v8_confusion_matrix.pdf, id=1682, 522.03032pt x 453.61469pt>
 File: Inspection/fig/depth_v8_confusion_matrix.pdf Graphic file (type pdf)
 <use Inspection/fig/depth_v8_confusion_matrix.pdf>
 Package pdftex.def Info: Inspection/fig/depth_v8_confusion_matrix.pdf  used on input line 177.
 (pdftex.def)             Requested size: 218.51521pt x 189.88008pt.
 [86 <./Inspection/fig/confmat_real1.png>] [87 <./Inspection/fig/rgb_v8_confusion_matrix.pdf> <./Inspection/fig/depth_v8_confusion_matrix.pdf>]
-<Inspection/fig/panel1.png, id=1719, 1043.9pt x 583.17876pt>
+<Inspection/fig/panel1.png, id=1720, 1043.9pt x 583.17876pt>
 File: Inspection/fig/panel1.png Graphic file (type png)
 <use Inspection/fig/panel1.png>
 Package pdftex.def Info: Inspection/fig/panel1.png  used on input line 202.
 (pdftex.def)             Requested size: 218.51521pt x 122.07071pt.
-<Inspection/fig/panel2.png, id=1720, 1043.9pt x 583.17876pt>
+<Inspection/fig/panel2.png, id=1721, 1043.9pt x 583.17876pt>
 File: Inspection/fig/panel2.png Graphic file (type png)
 <use Inspection/fig/panel2.png>
 Package pdftex.def Info: Inspection/fig/panel2.png  used on input line 205.
 (pdftex.def)             Requested size: 218.51521pt x 122.07071pt.
-<Inspection/fig/panel3.png, id=1721, 1043.9pt x 583.17876pt>
+<Inspection/fig/panel3.png, id=1722, 1043.9pt x 583.17876pt>
 File: Inspection/fig/panel3.png Graphic file (type png)
 <use Inspection/fig/panel3.png>
 Package pdftex.def Info: Inspection/fig/panel3.png  used on input line 211.
 (pdftex.def)             Requested size: 218.51521pt x 122.07071pt.
-<Inspection/fig/panel4.png, id=1722, 1043.9pt x 583.17876pt>
+<Inspection/fig/panel4.png, id=1723, 1043.9pt x 583.17876pt>
 File: Inspection/fig/panel4.png Graphic file (type png)
 <use Inspection/fig/panel4.png>
 Package pdftex.def Info: Inspection/fig/panel4.png  used on input line 214.
 (pdftex.def)             Requested size: 218.51521pt x 122.07071pt.
-<Inspection/fig/panel5.png, id=1723, 1041.8925pt x 587.19376pt>
+<Inspection/fig/panel5.png, id=1724, 1041.8925pt x 587.19376pt>
 File: Inspection/fig/panel5.png Graphic file (type png)
 <use Inspection/fig/panel5.png>
 Package pdftex.def Info: Inspection/fig/panel5.png  used on input line 222.
 (pdftex.def)             Requested size: 250.38564pt x 141.10857pt.
  [88 <./Inspection/fig/panel1.png> <./Inspection/fig/panel2.png> <./Inspection/fig/panel3.png> <./Inspection/fig/panel4.png>]
-<Inspection/fig/hole_marker_fr2.png, id=1735, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr2.png, id=1736, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr2.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr2.png>
 Package pdftex.def Info: Inspection/fig/hole_marker_fr2.png  used on input line 234.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr1.png, id=1736, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr1.png, id=1737, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr1.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr1.png>
 Package pdftex.def Info: Inspection/fig/hole_marker_fr1.png  used on input line 237.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr3.png, id=1737, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr3.png, id=1738, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr3.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr3.png>
 Package pdftex.def Info: Inspection/fig/hole_marker_fr3.png  used on input line 243.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr4.png, id=1738, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr4.png, id=1739, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr4.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr4.png>
 Package pdftex.def Info: Inspection/fig/hole_marker_fr4.png  used on input line 246.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr5.png, id=1739, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr5.png, id=1740, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr5.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr5.png>
 Package pdftex.def Info: Inspection/fig/hole_marker_fr5.png  used on input line 253.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
-<Inspection/fig/hole_marker_fr6.png, id=1740, 1284.8pt x 722.7pt>
+<Inspection/fig/hole_marker_fr6.png, id=1741, 1284.8pt x 722.7pt>
 File: Inspection/fig/hole_marker_fr6.png Graphic file (type png)
 <use Inspection/fig/hole_marker_fr6.png>
 Package pdftex.def Info: Inspection/fig/hole_marker_fr6.png  used on input line 257.
 (pdftex.def)             Requested size: 218.51521pt x 122.9125pt.
  [89 <./Inspection/fig/panel5.png> <./Inspection/fig/hole_marker_fr2.png (PNG copy)> <./Inspection/fig/hole_marker_fr1.png (PNG copy)> <./Inspection/fig/hole_marker_fr3.png (PNG copy)> <./Inspection/fig/hole_marker_fr4.png (PNG copy)> <./Inspection/fig/hole_marker_fr5.png (PNG copy)> <./Inspection/fig/hole_marker_fr6.png (PNG copy)>]
-<Inspection/fig/hallwaymap2.png, id=1748, 531.9875pt x 861.2175pt>
+<Inspection/fig/hallwaymap2.png, id=1749, 531.9875pt x 861.2175pt>
 File: Inspection/fig/hallwaymap2.png Graphic file (type png)
 <use Inspection/fig/hallwaymap2.png>
 Package pdftex.def Info: Inspection/fig/hallwaymap2.png  used on input line 271.
 (pdftex.def)             Requested size: 150.23138pt x 243.20241pt.
-<Inspection/fig/realhallway2.png, id=1749, 508.90125pt x 819.06pt>
+<Inspection/fig/realhallway2.png, id=1750, 508.90125pt x 819.06pt>
 File: Inspection/fig/realhallway2.png Graphic file (type png)
 <use Inspection/fig/realhallway2.png>
 Package pdftex.def Info: Inspection/fig/realhallway2.png  used on input line 274.
 (pdftex.def)             Requested size: 150.23138pt x 241.79558pt.
-<Inspection/fig/odompaths.jpg, id=1750, 533.995pt x 917.4275pt>
+<Inspection/fig/odompaths.jpg, id=1751, 533.995pt x 917.4275pt>
 File: Inspection/fig/odompaths.jpg Graphic file (type jpg)
 <use Inspection/fig/odompaths.jpg>
 Package pdftex.def Info: Inspection/fig/odompaths.jpg  used on input line 277.
@@ -1737,93 +1738,785 @@ Overfull \hbox (4.06303pt too wide) in paragraph at lines 313--331
  []
 
 [91] [92]
-<Inspection/fig/testmarkerrgb.jpeg, id=1773, 1133.23375pt x 718.685pt>
+<Inspection/fig/testmarkerrgb.jpeg, id=1774, 1133.23375pt x 718.685pt>
 File: Inspection/fig/testmarkerrgb.jpeg Graphic file (type jpg)
 <use Inspection/fig/testmarkerrgb.jpeg>
 Package pdftex.def Info: Inspection/fig/testmarkerrgb.jpeg  used on input line 344.
 (pdftex.def)             Requested size: 216.24373pt x 137.13277pt.
-<Inspection/fig/testmarkerrviz.jpeg, id=1774, 831.105pt x 520.94624pt>
+<Inspection/fig/testmarkerrviz.jpeg, id=1775, 831.105pt x 520.94624pt>
 File: Inspection/fig/testmarkerrviz.jpeg Graphic file (type jpg)
 <use Inspection/fig/testmarkerrviz.jpeg>
 Package pdftex.def Info: Inspection/fig/testmarkerrviz.jpeg  used on input line 347.
 (pdftex.def)             Requested size: 220.79367pt x 138.3919pt.
-<Inspection/fig/markersonmap.jpeg, id=1776, 1067.99pt x 500.87125pt>
+<Inspection/fig/markersonmap.jpeg, id=1777, 1067.99pt x 500.87125pt>
 File: Inspection/fig/markersonmap.jpeg Graphic file (type jpg)
 <use Inspection/fig/markersonmap.jpeg>
 Package pdftex.def Info: Inspection/fig/markersonmap.jpeg  used on input line 357.
 (pdftex.def)             Requested size: 341.43307pt x 160.12921pt.
  [93 <./Inspection/fig/testmarkerrgb.jpeg> <./Inspection/fig/testmarkerrviz.jpeg> <./Inspection/fig/markersonmap.jpeg>]
-<Inspection/fig/beforemerge.jpeg, id=1784, 1267.73625pt x 634.37pt>
+<Inspection/fig/beforemerge.jpeg, id=1785, 1267.73625pt x 634.37pt>
 File: Inspection/fig/beforemerge.jpeg Graphic file (type jpg)
 <use Inspection/fig/beforemerge.jpeg>
 Package pdftex.def Info: Inspection/fig/beforemerge.jpeg  used on input line 377.
 (pdftex.def)             Requested size: 223.07211pt x 111.61655pt.
-<Inspection/fig/aftermerge.jpeg, id=1785, 867.24pt x 453.695pt>
+<Inspection/fig/aftermerge.jpeg, id=1786, 867.24pt x 453.695pt>
 File: Inspection/fig/aftermerge.jpeg Graphic file (type jpg)
 <use Inspection/fig/aftermerge.jpeg>
 Package pdftex.def Info: Inspection/fig/aftermerge.jpeg  used on input line 380.
 (pdftex.def)             Requested size: 213.96529pt x 111.93506pt.
  [94 <./Inspection/fig/beforemerge.jpeg> <./Inspection/fig/aftermerge.jpeg>]
-<Inspection/fig/results_depth_v8.png, id=1794, 867.24pt x 433.62pt>
+<Inspection/fig/results_depth_v8.png, id=1795, 867.24pt x 433.62pt>
 File: Inspection/fig/results_depth_v8.png Graphic file (type png)
 <use Inspection/fig/results_depth_v8.png>
 Package pdftex.def Info: Inspection/fig/results_depth_v8.png  used on input line 396.
 (pdftex.def)             Requested size: 432.48051pt x 216.24045pt.
  [95 <./Inspection/fig/results_depth_v8.png>]
-<Inspection/fig/csv_marker1.png, id=1804, 755.82375pt x 424.58624pt>
+<Inspection/fig/csv_marker1.png, id=1805, 755.82375pt x 424.58624pt>
 File: Inspection/fig/csv_marker1.png Graphic file (type png)
 <use Inspection/fig/csv_marker1.png>
 Package pdftex.def Info: Inspection/fig/csv_marker1.png  used on input line 425.
 (pdftex.def)             Requested size: 341.43307pt x 191.8006pt.
- [96 <./Inspection/fig/csv_marker1.png>]) (./discussion/discussion.tex [97]
+ [96 <./Inspection/fig/csv_marker1.png>]) (./conclusion/conclusion.tex [97]
 Chapter 7.
 [98
 
-] [99]) (./conclusion/conclusion.tex [100]
-Chapter 8.
-[101
-
-] [102]) (./stellenbosch_ee_report.bbl [103] [104
+] [99]) (./stellenbosch_ee_report.bbl [100] [101
 
 ]
 Underfull \hbox (badness 2057) in paragraph at lines 153--158
 \T1/Caladea-TLF/m/n/12 (+20) der-ground gold mine in africa's mali,'' 2018, ac-cessed: Mar
  []
 
-[105] [106] [107] [108] [109] [110] [111] [112]) (./appendices/appendices.tex [113]
+[102] [103] [104] [105] [106] [107] [108] [109]) (./appendices/appendices.tex [110]
 Appendix A.
+
+
+pdfTeX warning: pdflatex (file ./appendices/fig/Gantt_Chart.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<appendices/fig/Gantt_Chart.pdf, id=1973, 845.07718pt x 597.55246pt>
+File: appendices/fig/Gantt_Chart.pdf Graphic file (type pdf)
+<use appendices/fig/Gantt_Chart.pdf>
+Package pdftex.def Info: appendices/fig/Gantt_Chart.pdf  used on input line 7.
+(pdftex.def)             Requested size: 845.07512pt x 597.551pt.
+
+
+pdfTeX warning: pdflatex (file ./appendices/fig/Gantt_Chart.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+File: appendices/fig/Gantt_Chart.pdf Graphic file (type pdf)
+<use appendices/fig/Gantt_Chart.pdf>
+Package pdftex.def Info: appendices/fig/Gantt_Chart.pdf  used on input line 7.
+(pdftex.def)             Requested size: 845.07512pt x 597.551pt.
+
+
+pdfTeX warning: pdflatex (file ./appendices/fig/Gantt_Chart.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+
+
+pdfTeX warning: pdflatex (file ./appendices/fig/Gantt_Chart.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<appendices/fig/Gantt_Chart.pdf, id=1976, page=1, 845.07718pt x 597.55246pt>
+File: appendices/fig/Gantt_Chart.pdf Graphic file (type pdf)
+<use appendices/fig/Gantt_Chart.pdf, page 1>
+Package pdftex.def Info: appendices/fig/Gantt_Chart.pdf , page1 used on input line 7.
+(pdftex.def)             Requested size: 845.07512pt x 597.551pt.
+File: appendices/fig/Gantt_Chart.pdf Graphic file (type pdf)
+<use appendices/fig/Gantt_Chart.pdf, page 1>
+Package pdftex.def Info: appendices/fig/Gantt_Chart.pdf , page1 used on input line 7.
+(pdftex.def)             Requested size: 845.1138pt x 597.57834pt.
+[111
+
+]
+File: appendices/fig/Gantt_Chart.pdf Graphic file (type pdf)
+<use appendices/fig/Gantt_Chart.pdf, page 1>
+Package pdftex.def Info: appendices/fig/Gantt_Chart.pdf , page1 used on input line 7.
+(pdftex.def)             Requested size: 845.1138pt x 597.57834pt.
+File: appendices/fig/Gantt_Chart.pdf Graphic file (type pdf)
+<use appendices/fig/Gantt_Chart.pdf, page 1>
+Package pdftex.def Info: appendices/fig/Gantt_Chart.pdf , page1 used on input line 7.
+(pdftex.def)             Requested size: 845.1138pt x 597.57834pt.
+File: appendices/fig/Gantt_Chart.pdf Graphic file (type pdf)
+<use appendices/fig/Gantt_Chart.pdf, page 1>
+Package pdftex.def Info: appendices/fig/Gantt_Chart.pdf , page1 used on input line 7.
+(pdftex.def)             Requested size: 845.1138pt x 597.57834pt.
+ [112 <./appendices/fig/Gantt_Chart.pdf>]
+
+pdfTeX warning: pdflatex (file ./appendices/fig/Gantt_Chart.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<appendices/fig/Gantt_Chart.pdf, id=2004, page=2, 845.07718pt x 597.55246pt>
+File: appendices/fig/Gantt_Chart.pdf Graphic file (type pdf)
+<use appendices/fig/Gantt_Chart.pdf, page 2>
+Package pdftex.def Info: appendices/fig/Gantt_Chart.pdf , page2 used on input line 7.
+(pdftex.def)             Requested size: 845.1138pt x 597.57834pt.
+File: appendices/fig/Gantt_Chart.pdf Graphic file (type pdf)
+<use appendices/fig/Gantt_Chart.pdf, page 2>
+Package pdftex.def Info: appendices/fig/Gantt_Chart.pdf , page2 used on input line 7.
+(pdftex.def)             Requested size: 845.1138pt x 597.57834pt.
+File: appendices/fig/Gantt_Chart.pdf Graphic file (type pdf)
+<use appendices/fig/Gantt_Chart.pdf, page 2>
+Package pdftex.def Info: appendices/fig/Gantt_Chart.pdf , page2 used on input line 7.
+(pdftex.def)             Requested size: 845.1138pt x 597.57834pt.
+[113 <./appendices/fig/Gantt_Chart.pdf>]
+Appendix B.
 [114
 
 ]
-Appendix B.
+Appendix C.
+
+
+pdfTeX warning: pdflatex (file ./appendices/fig/Auto_Explore_Analytics.pdf): PDF inclusion: found PDF version <1.6>, but at most version <1.5> allowed
+<appendices/fig/Auto_Explore_Analytics.pdf, id=2018, 614.295pt x 794.97pt>
+File: appendices/fig/Auto_Explore_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/Auto_Explore_Analytics.pdf>
+Package pdftex.def Info: appendices/fig/Auto_Explore_Analytics.pdf  used on input line 21.
+(pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
+
+
+pdfTeX warning: pdflatex (file ./appendices/fig/Auto_Explore_Analytics.pdf): PDF inclusion: found PDF version <1.6>, but at most version <1.5> allowed
+File: appendices/fig/Auto_Explore_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/Auto_Explore_Analytics.pdf>
+Package pdftex.def Info: appendices/fig/Auto_Explore_Analytics.pdf  used on input line 21.
+(pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
+
+
+pdfTeX warning: pdflatex (file ./appendices/fig/Auto_Explore_Analytics.pdf): PDF inclusion: found PDF version <1.6>, but at most version <1.5> allowed
+
+
+pdfTeX warning: pdflatex (file ./appendices/fig/Auto_Explore_Analytics.pdf): PDF inclusion: found PDF version <1.6>, but at most version <1.5> allowed
+<appendices/fig/Auto_Explore_Analytics.pdf, id=2021, page=1, 614.295pt x 794.97pt>
+File: appendices/fig/Auto_Explore_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/Auto_Explore_Analytics.pdf, page 1>
+Package pdftex.def Info: appendices/fig/Auto_Explore_Analytics.pdf , page1 used on input line 21.
+(pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
+File: appendices/fig/Auto_Explore_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/Auto_Explore_Analytics.pdf, page 1>
+Package pdftex.def Info: appendices/fig/Auto_Explore_Analytics.pdf , page1 used on input line 21.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
 [115
 
 ]
-Appendix C.
-)
+File: appendices/fig/Auto_Explore_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/Auto_Explore_Analytics.pdf, page 1>
+Package pdftex.def Info: appendices/fig/Auto_Explore_Analytics.pdf , page1 used on input line 21.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
+File: appendices/fig/Auto_Explore_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/Auto_Explore_Analytics.pdf, page 1>
+Package pdftex.def Info: appendices/fig/Auto_Explore_Analytics.pdf , page1 used on input line 21.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
+File: appendices/fig/Auto_Explore_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/Auto_Explore_Analytics.pdf, page 1>
+Package pdftex.def Info: appendices/fig/Auto_Explore_Analytics.pdf , page1 used on input line 21.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
+ [116 <./appendices/fig/Auto_Explore_Analytics.pdf>]
 
-Package caption Warning: Unused \captionsetup[algorithm] on input line 104.
-See the caption package documentation for explanation.
+pdfTeX warning: pdflatex (file ./appendices/fig/ArUco_Markers_Analytics.pdf): PDF inclusion: found PDF version <1.6>, but at most version <1.5> allowed
+<appendices/fig/ArUco_Markers_Analytics.pdf, id=2048, 614.295pt x 794.97pt>
+File: appendices/fig/ArUco_Markers_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/ArUco_Markers_Analytics.pdf>
+Package pdftex.def Info: appendices/fig/ArUco_Markers_Analytics.pdf  used on input line 23.
+(pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
 
-[116
 
-] (./stellenbosch_ee_report.aux)
-Package rerunfilecheck Info: File `stellenbosch_ee_report.out' has not changed.
-(rerunfilecheck)             Checksum: 9752A4300C753DAEA09FFE855DC2FEE1;12887.
- ) 
-Here is how much of TeX's memory you used:
- 35435 strings out of 478287
- 724380 string characters out of 5849289
- 974113 words of memory out of 5000000
- 52026 multiletter control sequences out of 15000+600000
- 616054 words of font info for 337 fonts, out of 8000000 for 9000
- 1141 hyphenation exceptions out of 8191
- 99i,17n,117p,1457b,981s stack positions out of 5000i,500n,10000p,200000b,80000s
-{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/caladea/cld_cb3g7n.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/caladea/cld_fjy5hl.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/carlito/crlt_csjzgd.enc}</usr/share/texlive/texmf-dist/fonts/type1/huerta/caladea/Caladea-Bold.pfb></usr/share/texlive/texmf-dist/fonts/type1/huerta/caladea/Caladea-Italic.pfb></usr/share/texlive/texmf-dist/fonts/type1/huerta/caladea/Caladea-Regular.pfb></usr/share/texlive/texmf-dist/fonts/type1/typoland/carlito/Carlito-Bold.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi12.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi8.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb>
-Output written on stellenbosch_ee_report.pdf (127 pages, 38185642 bytes).
-PDF statistics:
- 2141 PDF objects out of 2487 (max. 8388607)
- 1751 compressed objects within 18 object streams
- 422 named destinations out of 1000 (max. 500000)
- 72479 words of extra memory for PDF output out of 74296 (max. 10000000)
+pdfTeX warning: pdflatex (file ./appendices/fig/ArUco_Markers_Analytics.pdf): PDF inclusion: found PDF version <1.6>, but at most version <1.5> allowed
+File: appendices/fig/ArUco_Markers_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/ArUco_Markers_Analytics.pdf>
+Package pdftex.def Info: appendices/fig/ArUco_Markers_Analytics.pdf  used on input line 23.
+(pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
 
+
+pdfTeX warning: pdflatex (file ./appendices/fig/ArUco_Markers_Analytics.pdf): PDF inclusion: found PDF version <1.6>, but at most version <1.5> allowed
+
+
+pdfTeX warning: pdflatex (file ./appendices/fig/ArUco_Markers_Analytics.pdf): PDF inclusion: found PDF version <1.6>, but at most version <1.5> allowed
+<appendices/fig/ArUco_Markers_Analytics.pdf, id=2051, page=1, 614.295pt x 794.97pt>
+File: appendices/fig/ArUco_Markers_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/ArUco_Markers_Analytics.pdf, page 1>
+Package pdftex.def Info: appendices/fig/ArUco_Markers_Analytics.pdf , page1 used on input line 23.
+(pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
+File: appendices/fig/ArUco_Markers_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/ArUco_Markers_Analytics.pdf, page 1>
+Package pdftex.def Info: appendices/fig/ArUco_Markers_Analytics.pdf , page1 used on input line 23.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
+File: appendices/fig/ArUco_Markers_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/ArUco_Markers_Analytics.pdf, page 1>
+Package pdftex.def Info: appendices/fig/ArUco_Markers_Analytics.pdf , page1 used on input line 23.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
+File: appendices/fig/ArUco_Markers_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/ArUco_Markers_Analytics.pdf, page 1>
+Package pdftex.def Info: appendices/fig/ArUco_Markers_Analytics.pdf , page1 used on input line 23.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
+File: appendices/fig/ArUco_Markers_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/ArUco_Markers_Analytics.pdf, page 1>
+Package pdftex.def Info: appendices/fig/ArUco_Markers_Analytics.pdf , page1 used on input line 23.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
+[117 <./appendices/fig/ArUco_Markers_Analytics.pdf>]
+
+pdfTeX warning: pdflatex (file ./appendices/fig/ArUco_Markers_Analytics.pdf): PDF inclusion: found PDF version <1.6>, but at most version <1.5> allowed
+<appendices/fig/ArUco_Markers_Analytics.pdf, id=2068, page=2, 614.295pt x 794.97pt>
+File: appendices/fig/ArUco_Markers_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/ArUco_Markers_Analytics.pdf, page 2>
+Package pdftex.def Info: appendices/fig/ArUco_Markers_Analytics.pdf , page2 used on input line 23.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
+File: appendices/fig/ArUco_Markers_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/ArUco_Markers_Analytics.pdf, page 2>
+Package pdftex.def Info: appendices/fig/ArUco_Markers_Analytics.pdf , page2 used on input line 23.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
+File: appendices/fig/ArUco_Markers_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/ArUco_Markers_Analytics.pdf, page 2>
+Package pdftex.def Info: appendices/fig/ArUco_Markers_Analytics.pdf , page2 used on input line 23.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
+[118 <./appendices/fig/ArUco_Markers_Analytics.pdf>]
+
+pdfTeX warning: pdflatex (file ./appendices/fig/ArUco_Markers_Analytics.pdf): PDF inclusion: found PDF version <1.6>, but at most version <1.5> allowed
+<appendices/fig/ArUco_Markers_Analytics.pdf, id=2074, page=3, 614.295pt x 794.97pt>
+File: appendices/fig/ArUco_Markers_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/ArUco_Markers_Analytics.pdf, page 3>
+Package pdftex.def Info: appendices/fig/ArUco_Markers_Analytics.pdf , page3 used on input line 23.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
+File: appendices/fig/ArUco_Markers_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/ArUco_Markers_Analytics.pdf, page 3>
+Package pdftex.def Info: appendices/fig/ArUco_Markers_Analytics.pdf , page3 used on input line 23.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
+File: appendices/fig/ArUco_Markers_Analytics.pdf Graphic file (type pdf)
+<use appendices/fig/ArUco_Markers_Analytics.pdf, page 3>
+Package pdftex.def Info: appendices/fig/ArUco_Markers_Analytics.pdf , page3 used on input line 23.
+(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
+[119 <./appendices/fig/ArUco_Markers_Analytics.pdf>]
+
+./appendices/appendices.tex:25: Package pdfpages Error: Cannot find file `appendices/fig/Hole_Analytics.pdf'.
+
+See the pdfpages package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+This error message was generated by an \errmessage
+command, so I can't give any explicit help.
+Pretend that you're Hercule Poirot: Examine all clues,
+and deduce the truth by order and method.
+
+
+./appendices/appendices.tex:25: Package pdfpages Error: Cannot find file `-'.
+
+See the pdfpages package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+(That was another \errmessage.)
+
+./appendices/appendices.tex:25: Undefined control sequence.
+\AM@expand@range ...M@i \relax \@tempcntb =\AM@ii 
+                                                  \relax \ifnum \@tempcnta <...
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./appendices/appendices.tex:25: Missing number, treated as zero.
+<to be read again> 
+                   \relax 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+./appendices/appendices.tex:25: Undefined control sequence.
+\AM@checkpagenumber #1->\ifnum #1>\AM@pagecount 
+                                                \relax \ifthenelse {\boolean...
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./appendices/appendices.tex:25: Missing number, treated as zero.
+<to be read again> 
+                   \relax 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+
+./appendices/appendices.tex:25: Package pdfpages Error: Page 1 of `\AM@currentdocname ' does not exist.
+
+See the pdfpages package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+You have set a wrong page number in the `pages' option. Document 
+`\AM@currentdocname ' does not have 1 pages.
+
+./appendices/appendices.tex:25: Undefined control sequence.
+\AM@checkpagenumber #1->\ifnum #1>\AM@pagecount 
+                                                \relax \ifthenelse {\boolean...
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./appendices/appendices.tex:25: Missing number, treated as zero.
+<to be read again> 
+                   \relax 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+
+./appendices/appendices.tex:25: LaTeX Error: File `\AM@currentdocname ' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+./appendices/appendices.tex:25: Arithmetic overflow.
+<recently read> \calc@Acount 
+                             
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+I can't carry out that multiplication or division,
+since the result is out of range.
+
+./appendices/appendices.tex:25: Arithmetic overflow.
+<recently read> \calc@Acount 
+                             
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+I can't carry out that multiplication or division,
+since the result is out of range.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+
+./appendices/appendices.tex:25: LaTeX Error: File `\AM@currentdocname ' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+
+./appendices/appendices.tex:25: LaTeX Error: File `\AM@currentdocname ' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+
+./appendices/appendices.tex:25: LaTeX Error: File `\AM@currentdocname ' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+
+./appendices/appendices.tex:25: LaTeX Error: File `\AM@currentdocname ' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[120]
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+
+./appendices/appendices.tex:25: LaTeX Error: File `\AM@currentdocname ' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+The control sequence marked <to be read again> should
+not appear between \csname and \endcsname.
+
+./appendices/appendices.tex:25: Use of ??? doesn't match its definition.
+<argument> ???  
+                ! LaTeX3 Error: AM@currentdocname invalid in file name. Lost: .
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
+                                                  
+If you say, e.g., `\def\a1{...}', then you must always
+put `1' after `\a', since control sequence names are
+made up of letters only. The macro here has not been
+followed by the required stuff, so I'm ignoring it.
+
+./appendices/appendices.tex:25: Missing endcsname inserted.
+<to be read again> 
+                   AM@currentdocname 
+l.25 ...lain}}]{appendices/fig/Hole_Analytics.pdf}
