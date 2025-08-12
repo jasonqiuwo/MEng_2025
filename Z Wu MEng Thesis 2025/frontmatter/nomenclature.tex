@@ -2,13 +2,23 @@
 \addcontentsline{toc}{chapter}{Nomenclature}
 
 % \vspace*{-3mm}
-\subsubsection*{Variables and functions}
+\subsubsection*{Variables and Functions}
 
 \begingroup
 \renewcommand{\arraystretch}{1.2}
 \renewcommand{\tabularxcolumn}[1]{p{#1}}
 \begin{tabularx}{\textwidth}{@{}p{2.5cm}L}
     % $p(x)$ & Probability density function with respect to variable $x$.\\
+    \(\theta\) & Angle between the scan point and the local axis. \\
+    \(\phi\) & Title angle of the LiDAR. \\ 
+    \(\alpha\) & Rotational angle of the LiDAR. \\ 
+    $D$ & Euclidean distance between the current position and the frontier detected. \\ 
+    $D_w$ & The weight of the distance. \\
+    $G$ & Gain value for the number of connected unknown cells in the area.  \\
+    $G_w$ & The weight of the gain value. \\
+    $c_x, c_y$ & Optical center coordinates of the camera intrisincs. \\
+    $f_x, f_y$ & Focal lengths of the camera intrisincs. \\
+
     % $P(A)$ & Probability of event $A$ occurring.\\
     % $\varepsilon$ & The Bayes error. \\
     % $\varepsilon_u$ & The Bhattacharyya bound. \\
@@ -32,34 +42,50 @@
 
 
 \newpage
-\subsubsection*{Acronyms and abbreviations}
+\subsubsection*{Acronyms and Abbreviations}
 
 \begingroup
 \renewcommand{\arraystretch}{1.2}
 \begin{tabular}{@{}p{2.5cm} l}
+    2D      & 2-Dimensional \\
     3D      & 3-Dimensional \\
     AI      & Artificial Intelligence \\
     AMCL    & Adaptive Monte Carlo Localization \\
+    ArUco   & Augmented Reality University of Cordoba \\
     CERBERUS & Collaborative Entities for Robot Autonomy and Resilience in Underground Settings \\
+    CNC     & Computer Numerical Control \\
     CNN     & Convolution Neural Network \\
     CPU     & Central Processing Unit \\
     CSIR    & Council for Scientific and Industrial Research \\
+    CSV     & Common Separated Value \\
     DARPA   & Defense Advanced Research Projects Agency \\
+    DC      & Direct Current \\
     DOF     & Degree of Freedom \\
     EKF     & Extended Kalman Filter \\
+    ESL     & Electronic Systems Laboratory \\
     FoV     & Field of View \\
     GPS     & Global Positioning System \\
+    ID      & Identification \\
     IMU     & Inertial Measurement Unit \\
+    IoT     & Internet of Things \\
+    IoU     & Intersection over Union \\
     IR      & Infrared \\
     LiDAR   & Light Detection and Ranging \\
     LIO     & LiDAR Inertial Odometry \\
     LTS     & Long-Term Support \\
+    mAP     & Mean Average Position \\
     NUC     & Next Unit of Computing \\
     ORB     & Oriented Fast and Rotated Brief \\
+    PC      & Personal Computer \\
     PRM     & Probabilistic Road Map \\
+\end{tabular}
+
+\begin{tabular}{@{}p{2.5cm} l} 
+    PWM     & Pulse Width Modulation \\
     RGB-D   & Red, Green, Blue - Depth \\
     RL      & Reinforcement Learning \\
     ROS     & Robot Operating System \\
+    RPM     & Revolution Per Minute \\
     RRT     & Rapidly exploring Random Tree \\
     RTAB-Map & Real-Time Appearance-Based Mapping \\
     SLAM    & Simultaneous Localization and Mapping \\ 
