@@ -1,60 +1,63 @@
-This is BibTeX, Version 0.99d (TeX Live 2022/dev/Debian)
+This is BibTeX, Version 0.99d
 Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: stellenbosch_ee_report.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
 The style file: IEEEtran.bst
-Reallocated singl_function (elt_size=4) to 100 items from 50.
-Reallocated singl_function (elt_size=4) to 100 items from 50.
-Reallocated singl_function (elt_size=4) to 100 items from 50.
-Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
-Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocating 'name_of_file' (item size: 1) to 6 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'wiz_functions' (item size: 4) to 6000 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
 Database file #1: mybib.bib
 -- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
 -- http://www.michaelshell.org/tex/ieeetran/bibtex/
 -- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
 Warning--empty author in 2024ComparativeAO
 Warning--empty journal in Horner2016
+Warning--empty journal in wu2025lidar
 Warning--empty booktitle in Gengoccupancygrid
 
 Done.
 You've used 101 entries,
             4087 wiz_defined-function locations,
             1460 strings with 32745 characters,
-and the built_in function-call counts, 70273 in all, are:
+and the built_in function-call counts, 70326 in all, are:
 = -- 5614
 > -- 2091
 < -- 397
 + -- 1118
 - -- 444
-* -- 3447
-:= -- 11108
+* -- 3450
+:= -- 11109
 add.period$ -- 205
 call.type$ -- 101
 change.case$ -- 110
 chr.to.int$ -- 921
-cite$ -- 104
-duplicate$ -- 5075
-empty$ -- 5387
+cite$ -- 105
+duplicate$ -- 5086
+empty$ -- 5397
 format.name$ -- 505
-if$ -- 16123
+if$ -- 16135
 int.to.chr$ -- 0
 int.to.str$ -- 101
-missing$ -- 986
+missing$ -- 987
 newline$ -- 482
 num.names$ -- 100
-pop$ -- 2497
+pop$ -- 2505
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 2
-skip$ -- 5336
+skip$ -- 5340
 stack$ -- 0
 substring$ -- 2381
-swap$ -- 3960
+swap$ -- 3961
 text.length$ -- 90
 text.prefix$ -- 0
 top$ -- 5
 type$ -- 101
-warning$ -- 3
+warning$ -- 4
 while$ -- 237
 width$ -- 104
 write$ -- 1137
-(There were 3 warnings)
+(There were 4 warnings)
