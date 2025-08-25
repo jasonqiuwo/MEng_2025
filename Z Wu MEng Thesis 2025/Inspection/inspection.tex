@@ -91,7 +91,7 @@ While the above detection provides 2D planar locations of features within the im
 
 \subsection{3D Position Recovery}
 
-In this system, 3D coordinates were recovered by combining depth measurements from the RGB-D camera with the known camera intrinsics. Once a hole or marker was detected in image space, its center pixel location $O_3 (u, v)$ was identified from the bounding box or corner average. The corresponding depth value $Z_2$ at that pixel was then extracted from the aligned depth frame. Using the pinhole camera model, the pixel coordinates were projected into the camera coordinate system through Eq. \ref{eq:cam3Dtrans}.
+In this system, 3D coordinates were recovered by combining depth measurements from the RGB-D camera with the known camera intrinsics. Once a hole or marker was detected in image space, its center pixel location $O_3 (u, v)$ was identified from the bounding box or corner average. The corresponding depth value $Z_2$ at that pixel was then extracted from the aligned depth frame. Using the pinhole camera model, the pixel coordinates were projected into the camera coordinate system through Equation \ref{eq:cam3Dtrans}.
 
 \begin{equation}
     \begin{split}
@@ -142,7 +142,7 @@ To evaluate the effectiveness and reliability of the proposed inspection system,
 
 To evaluate the performance of the RGB and depth-based YOLO models, confusion matrices were generated using annotated test sets. A confusion matrix provides a detailed breakdown of a model's classification outcomes, categorizing predictions into four classes: true positives (TP), false positives (FP), false negatives (FN), and true negatives (TN). In the context of hole detection, true positives represent correctly identified holes, while false positives correspond to incorrect detections (e.g., falsely detecting shadows or textures as holes). False negatives indicate missed holes, and true negatives are areas correctly classified as non-holes. 
 
-Figure \ref{fig:confmatrices} shows the typical examples of the hole detections based on the different categories in the confusion matrix. These matrices form the basis for computing key performance metrics such as precision, recall, and F1-score \cite{Wu2022YOLOSLAMAS}. Recall is usually being referred to as the completion rate, indicates the proportion of correctly detected drilled holes relative to the total number of actual drilled holes. The accuracy of the detection models, also known as the accuracy rate, represents the percentage of all samples identified as drilled holes that are indeed true drilled holes \cite{PanShanHoleD}. These values can be calculated using Eq. \ref{eq:precision} and Eq. \ref{eq:recall} respectively.
+Figure \ref{fig:confmatrices} shows the typical examples of the hole detections based on the different categories in the confusion matrix. These matrices form the basis for computing key performance metrics such as precision, recall, and F1-score \cite{Wu2022YOLOSLAMAS}. Recall is usually being referred to as the completion rate, indicates the proportion of correctly detected drilled holes relative to the total number of actual drilled holes. The accuracy of the detection models, also known as the accuracy rate, represents the percentage of all samples identified as drilled holes that are indeed true drilled holes \cite{PanShanHoleD}. These values can be calculated using Equations \ref{eq:precision} and \ref{eq:recall} respectively.
 
 \begin{figure}[H]
     \centering
@@ -180,11 +180,11 @@ To evaluate the trained YOLO models on a per-class basis, confusion matrices wer
     \label{fig:confmatricestraining}
 \end{figure}
 
-For the RGB model, the confusion matrix shows that out of 30 actual holes, 25 were correctly identified (TP), while five were missed and incorrectly predicted as background (FN). Additionally, three background areas were wrongly classified as holes (FP), but 27 were correctly ignored (TN). This results in a precision of 89.3\% and a recall of 83.3\%, indicating the model is highly accurate but still misses a few holes.
+For the RGB model, the confusion matrix shows that out of 30 actual holes, 25 were correctly identified (TP), while five were missed and incorrectly predicted as background (FN). Additionally, three background areas were wrongly classified as holes (FP), but 27 were correctly ignored (TN). By using Equations \ref{eq:precision} and \ref{eq:recall}, this results in a precision of 89.3\% and a recall of 83.3\%, indicating the model is highly accurate but still misses a few holes.
 
 For the depth model, out of 22 actual holes, 20 were correctly detected, with only two false negative. Among the 22 background instances, one was falsely identified as holes, while 21 were correctly rejected. This gives the depth model a precision of 95.5\% and a recall of 90.9\%. These results show the depth model performs slightly better in terms of recall, making it more sensitive to detecting holes, especially when darker or where RGB contrast is poor.
 
-In addition to precision and recall, the F1 score and mean Average Precision (mAP) were used as overall performance indicators. The F1 score is the harmonic mean of precision and recall, providing a balanced measure of the model's accuracy when both false positives and false negatives are considered. By using Eq. \ref{eq:f1}, for the RGB model, the F1 score was approximately 86.2\%, reflecting solid but slightly lower recall. The depth model achieved a higher F1 score of around 93.1\%, indicating better overall detection consistency.
+In addition to precision and recall, the F1 score and mean Average Precision (mAP) were used as overall performance indicators. The F1 score is the harmonic mean of precision and recall, providing a balanced measure of the model's accuracy when both false positives and false negatives are considered. By using Equation \ref{eq:f1}, for the RGB model, the F1 score was approximately 86.2\%, reflecting solid but slightly lower recall. The depth model achieved a higher F1 score of around 93.1\%, indicating better overall detection consistency.
 
 The mAP (mean Average Precision) metric further evaluates detection quality across varying confidence thresholds and Intersection over Union (IoU) values \cite{PanShanHoleD}. The best RGB model achieved an mAP of 0.895, while the best depth model scored 0.963, showing that both models performed well in localizing holes accurately, with the depth model having a slight edge in precision across varying detection thresholds. These results highlight the strength of combining both sources to balance across different environmental conditions.
 
@@ -194,7 +194,7 @@ It is also important to note that the dataset used for training and evaluation w
 
 \subsection{Localization Accuracy}
 
-To evaluate the localization accuracy of the system, controlled tests were conducted in a hallway with five man-made rock faces placed side by side along the wall, as shown in Figure \ref{fig:fakerocksnumbered}. Manually drilled holes and ArUco markers were located on the surfaces at measured positions using a tape measure to serve as ground truth. During each run, the system aimed to detect and record the 3D positions of all visible holes and markers using the RGB-D camera, with global coordinates computed through camera-to-robot and odometry-based transformations. More detailed results are provided in Appendix \ref{appen:derivations_bigramdata}.
+To evaluate the localization accuracy of the system, controlled tests were conducted in a hallway with five man-made rock faces placed side by side along the wall, as shown in Figure \ref{fig:fakerocksnumbered}. Manually drilled holes and ArUco markers were located on the surfaces at measured positions using a tape measure to serve as ground truth. During each run, the system aimed to detect and record the 3D positions of all visible holes and markers using the RGB-D camera, with global coordinates computed through camera-to-robot and odometry-based transformations. 
 
 \begin{figure}[H]
     \centering
@@ -418,7 +418,7 @@ To support visual inspection, spatial verification, and post-processing analytic
 
 In addition to the real-time ROS outputs, the system saved annotated RGB and depth frames to local directories whenever detections occurred. These frames included visual overlays such as bounding boxes, confidence scores, marker IDs, and relative coordinates, making them useful for manual review and dataset refinement. These visual artifacts served both as ground truth documentation and a tool for debugging edge cases, particularly in scenarios involving false positives or inconsistent marker readings.
 
-To preserve the spatial data for offline analysis and potential cross-run comparisons, all 3D coordinates of detected holes and markers were exported as CSV files. Marker data included ID, x, y, and z values, while hole data contained only the 3D coordinates. These files formed the foundation of the accuracy assessments and were structured to support future integration with centralized data storage \cite{Adamek2024MethodFU}. A CSV output from one of the tests is shown in Figure \ref{fig:csvoutputs1}.
+To preserve the spatial data for offline analysis and potential cross-run comparisons, all 3D coordinates of detected holes and markers were exported as CSV files. Marker data included ID, x, y, and z values, while hole data contained only the 3D coordinates. These files formed the foundation of the accuracy assessments and were structured to support future integration with centralized data storage. A CSV output from one of the tests is shown in Figure \ref{fig:csvoutputs1}.
 
 \begin{figure}[H]
     \centering

@@ -8,7 +8,7 @@ Underground environments, such as tunnels, mines, and caves, present significant
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.95\linewidth]{introduction/fig/NRE.png}
-    \caption{Typically underground environment with operating vehicle in the confined space \cite{GYAIntroImage}.}
+    \caption{Typical underground environment with operating vehicle in the confined space. Image from \cite{GYAIntroImage}.}
     \label{fig:introimg}
 \end{figure}
 
@@ -26,14 +26,14 @@ Although progress has been made in navigation and mapping, fewer systems focus o
 
 \section{Aims and Objectives}
 
-This research aimed to design a reliable autonomous robotic system capable of operating in GPS-denied underground environments. Through the integration of multiple sensors and algorithms, the robot was equipped to perform autonomous exploration, mapping, and inspection of features like blast holes and artifacts. The end goal was to combine these functions into a deployable solution that reduces the need for human presence in challenging underground conditions. Some key objectives include:
+This research aimed to design a reliable autonomous robotic system capable of operating in GPS-denied underground environments. Through the integration of multiple sensors and algorithms, the robot was equipped to perform autonomous exploration, mapping, and inspection of features like drilled holes and artifacts. The end goal was to combine these functions into a deployable solution that reduces the need for human presence in challenging underground conditions. Some key objectives include:
 
 \begin{itemize}
     \item \textbf{Mapping}: Implement 2D and 3D mapping capabilities using SLAM techniques, incorporating LiDAR, RGB-D data, and a rotating 2D LiDAR to approximate 3D perception.
 
     \item \textbf{Autonomous Exploration}: Develop frontier-based algorithms to allow the robot to navigate unknown environments without existing maps.
 
-    \item \textbf{Inspection and Localization}: Use computer vision and depth analysis to detect, localize, and log features of interest, such as blast holes and artifacts, to the robot's frame and global reference.
+    \item \textbf{Inspection and Localization}: Use computer vision and depth analysis to detect, localize, and log features of interest, such as drilled holes and artifacts, to the robot's frame and global reference.
 
     \item \textbf{System Integration and Validation}: Unify mapping, exploration, and inspection modules into a single system, and validate its performance through testing in indoor environments.
 \end{itemize}
@@ -41,7 +41,7 @@ This research aimed to design a reliable autonomous robotic system capable of op
 
 \section{Scope and Limitations}
 
-This research focuses on developing an autonomous robotic system for mapping and inspecting underground spaces, particularly identifying features such as blast holes and various artifacts. It is designed to operate in confined, GPS-denied environments using a combination of low-cost 2D LiDARs and RGB-D cameras for localization, mapping, and feature detection. The robot aimed to function with minimal human supervision and deliver information to support safety and operational planning.
+This research focuses on developing an autonomous robotic system for mapping and inspecting underground spaces, particularly identifying features such as drilled holes and various artifacts. It is designed to operate in confined, GPS-denied environments using a combination of low-cost 2D LiDARs and RGB-D cameras for localization, mapping, and feature detection. The robot aimed to function with minimal human supervision and deliver information to support safety and operational planning.
 
 However, there are several limitations to the current implementation. Due to constraints on the site access, physical testing was not conducted in actual underground environments. Instead, tests were performed within the ESL research lab, which does not fully represent the complex conditions found underground. As a result, the system was not evaluated under low-light conditions or on rough, uneven terrain, which would affect robot performance in real underground scenarios. Wheel slippage is also common in underground environments \cite{Corke2008}, and it could negatively impact localization and mapping accuracy, but this behavior was not thoroughly tested.
 
