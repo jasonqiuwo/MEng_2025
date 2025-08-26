@@ -80,19 +80,19 @@ The simulation map was developed to represent relevant testing conditions. The e
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.9\linewidth]{methodology/fig/subtwhole.png}
+    \includegraphics[width=0.95\linewidth]{methodology/fig/subtwhole.png}
     \caption{Underground cave-like simulation derived from SubT dataset.}
     \label{fig:subtwholeview}
 \end{figure}
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.9\linewidth]{methodology/fig/subtenvironment.png}
+    \includegraphics[width=0.95\linewidth]{methodology/fig/subtenvironment.png}
     \caption{Starting point of the simulation environment with Husky.}
     \label{fig:subtpreview1}
 \end{figure}
 
-2D and 3D mapping algorithms and frontier-based exploration techniques were tested across these environments to evaluate the robot's ability to expand its map autonomously. A model of the Clearpath Husky was also imported from Open Robotics \cite{COSTARHUSKYSENSORCONFIG1}. Figure \ref{fig:huskyrealandsim} shows a comparison between the real Husky platform and the model used in the simulation. The cave simulation was beneficial for observing how the robot handled loop closures, unknown spaces, and sudden changes in terrain geometry, all of which closely mirror real-world underground deployment goals. These virtual testing environments provided valuable insight into algorithm robustness, parameter tuning, and potential failure modes, which guided improvements before transitioning to hardware testing.
+Various 2D and 3D mapping algorithms and frontier-based exploration techniques were tested across these environments to evaluate the robot's ability to expand its map autonomously. A model of the Clearpath Husky was also imported from Open Robotics \cite{COSTARHUSKYSENSORCONFIG1}. Figure \ref{fig:huskyrealandsim} shows a comparison between the real Husky platform and the model used in the simulation. The cave simulation was beneficial for observing how the robot handled loop closures, unknown spaces, and sudden changes in terrain geometry, all of which closely mirror real-world underground deployment goals. These virtual testing environments provided valuable insight into algorithm robustness, parameter tuning, and potential failure modes, which guided improvements before transitioning to hardware testing.
 
 \begin{figure}[H]
     \centering
@@ -119,16 +119,16 @@ The indoor testing was conducted within the research lab where the project was d
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.9\linewidth]{methodology/fig/labmap2.png}
+    \includegraphics[width=0.95\linewidth]{methodology/fig/labmap2.png}
     \caption{An overall map of the research lab.}
     \label{fig:labmapedit}
 \end{figure}
 
-Further inspection testing was carried out in a hallway within the same lab as marked in Figure \ref{fig:labmapedit}, which was specifically prepared for this. This hallway included man-made rock faces built from cement and stones, designed to stimulate rather realistic underground surfaces for inspection, as shown in Figure \ref{fig:rockface1}. Drilled holes were added at random locations to test the performance of the hole detection system using the depth cameras, circled in blue in Figure \ref{fig:rockface1}. Additionally, printed ArUco markers were placed throughout the rock faces, as shown within the red circles in the figure below. This is to evaluate the accuracy and robustness of the marker detection and localization algorithms. This mixed testing environment provided a practical and reliable setup for validating the robot's localization as well as the inspection capabilities in real-world environments.
+Further inspection testing was carried out in a hallway within the same lab as indicated in Figure \ref{fig:labmapedit}, which was specifically prepared for this. This hallway included man-made rock faces built from cement and stones, designed to stimulate rather realistic underground surfaces for inspection, as shown in Figure \ref{fig:rockface1}. Drilled holes were added at random locations to test the performance of the hole detection system using the depth cameras, circled in blue in Figure \ref{fig:rockface1}. Additionally, printed ArUco markers were placed throughout the rock faces, as shown within the red circles in the figure below. This is to evaluate the accuracy and robustness of the marker detection and localization algorithms. This mixed testing environment provided a practical and reliable setup for validating the robot's localization as well as the inspection capabilities in real-world environments.
 
 \begin{figure}[h]
     \centering
-    \includegraphics[width=0.9\linewidth]{methodology/fig/fakerockface1.png}
+    \includegraphics[width=0.95\linewidth]{methodology/fig/fakerockface1.png}
     \caption{Man-made rock faces used for inspection testing.}
     \label{fig:rockface1}
 \end{figure}
