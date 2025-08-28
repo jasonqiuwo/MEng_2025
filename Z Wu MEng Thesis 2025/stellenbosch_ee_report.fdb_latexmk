@@ -1,12 +1,12 @@
 # Fdb version 3
-["bibtex stellenbosch_ee_report"] 1756368990 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1756368998
+["bibtex stellenbosch_ee_report"] 1756368990 "stellenbosch_ee_report.aux" "stellenbosch_ee_report.bbl" "stellenbosch_ee_report" 1756373619
   "./IEEEtran.bst" 1747816166 57748 7c8250ecf02814ce6ddc0cdbb63df1dd ""
   "mybib.bib" 1756115406 47350 928726a7e2710d76881de4421b610283 ""
-  "stellenbosch_ee_report.aux" 1756368997 59142 15eed9a67d733c010a2b1e0092601031 "pdflatex"
+  "stellenbosch_ee_report.aux" 1756373618 59142 15eed9a67d733c010a2b1e0092601031 "pdflatex"
   (generated)
   "stellenbosch_ee_report.bbl"
   "stellenbosch_ee_report.blg"
-["pdflatex"] 1756368990 "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1756368998
+["pdflatex"] 1756373610 "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" "stellenbosch_ee_report.pdf" "stellenbosch_ee_report" 1756373619
   "/etc/texmf/web2c/texmf.cnf" 1722846339 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/jasonwoo/Documents/GitHub/MEng_2025/Z Wu MEng Thesis 2025/stellenbosch_ee_report.tex" 1756368964 4587 938305533f7038c4979b0713ac20b987 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/caladea/cld_cb3g7n.enc" 1408564761 3303 fd48c49ada53e2716120e30f37b0a143 ""
@@ -281,7 +281,7 @@
   "Inspection/fig/testmarkerrgb.jpeg" 1751029212 148757 1c1daa0c37e1f0cae5e403f57b8df1d8 ""
   "Inspection/fig/testmarkerrviz.jpeg" 1751029212 53301 3db4b0a7ebe153e299af6ab697f33429 ""
   "Inspection/inspection.tex" 1756368620 53024 27e5540d3a6c627eca0c608cf63ab9f0 ""
-  "Literature/fig/2dvs3d.png" 1756368620 386305 8ed2d4c308148442a4a9a9fde62aca42 ""
+  "Literature/fig/2dvs3d.png" 1756370655 282988 8cf110a9fb868123dafb63e3154e2b6c ""
   "Literature/fig/BMMC-Ed-Mining-main-option-4.png" 1747816166 585835 40b1d2a37b0887580cbbe86514831d2c ""
   "Literature/fig/DARPA_Tunnel_Competition_CERBERUS.jpg" 1747816166 448503 326c92804de121830abf313c4e1d9f6f ""
   "Literature/fig/ImuConfig.png" 1747816166 72687 015f0aa9df681dcfb0277dfa20bdff3b ""
@@ -353,13 +353,13 @@
   "Rotating_2D/fig/oscillate.png" 1747836116 115714 5e1854485aa451fb97131f4d89a87afe ""
   "Rotating_2D/fig/slip_ring.png" 1751294856 47588 318cf83432d67150d0024160821b3ebc ""
   "Rotating_2D/fig/zoomtopts.png" 1747816166 374299 8138ed124e6199e4d60122424259859f ""
-  "Rotating_2D/simulation.tex" 1754649072 43725 f9de529e41333065b5fb48bca581e74e ""
+  "Rotating_2D/simulation.tex" 1756373610 43731 7f6a0ca902cec54a2ccddc3701495695 ""
   "appendices/appendices.tex" 1756111718 1742 2ad912ec1b88d24dcffceb241c58032f ""
   "appendices/fig/4FLab.pdf" 1756109326 142814 30d722900133a0dd4c35827530b643c4 ""
   "appendices/fig/ArUco_Markers_Analytics.pdf" 1754996271 31536 168a758d72ca20de5793786ddf672f6f ""
   "appendices/fig/Auto_Explore_Analytics.pdf" 1754995192 33698 9c5902bc0f2a3bcfcc33f1aeb80f2390 ""
   "appendices/fig/Holes_Analytics.pdf" 1754996926 31338 1d6057f296ba050bec2f02e4a47575ac ""
-  "conclusion/conclusion.tex" 1756121638 15354 d927e502bc9b4fbbe9ee20b98b006006 ""
+  "conclusion/conclusion.tex" 1756370763 15362 14c54c3e1efcd6100fd6fef90ab24de4 ""
   "frontmatter/abstract.tex" 1756113150 6265 597c4e2ab497d5391a1296de7b4ea97d ""
   "frontmatter/acknowledgements.tex" 1754986621 2289 f017381c0e28415df083a3dd02f09e6e ""
   "frontmatter/declaration.tex" 1752506436 3851 d704eeca81ad01c32f6fb3ac15877ed6 ""
@@ -383,12 +383,12 @@
   "methodology/fig/subtenvironment.png" 1756368620 1389438 ef2866d6f7947d5c56276ada146e885e ""
   "methodology/fig/subtwhole.png" 1756368620 156839 c2d7042f5b7a20f2e1701dd4f818e790 ""
   "methodology/fig/systemintegration.pdf" 1754572272 47887 f453183f2eb1d5860837662c80c35380 ""
-  "methodology/methodology.tex" 1756368620 20821 ea2f596d335ea897dcf884e660d2dc5a ""
-  "stellenbosch_ee_report.aux" 1756368997 59142 15eed9a67d733c010a2b1e0092601031 "pdflatex"
+  "methodology/methodology.tex" 1756372745 20819 4d930c9471d0ea86f9d56fc0c3d26c35 ""
+  "stellenbosch_ee_report.aux" 1756373618 59142 15eed9a67d733c010a2b1e0092601031 "pdflatex"
   "stellenbosch_ee_report.bbl" 1756368990 34472 fd98474df7fb4a5c8143d2195fe2138b "bibtex stellenbosch_ee_report"
-  "stellenbosch_ee_report.out" 1756368997 12688 9da98d8cc107fac00c2a31db7ceb3084 "pdflatex"
+  "stellenbosch_ee_report.out" 1756373618 12688 9da98d8cc107fac00c2a31db7ceb3084 "pdflatex"
   "stellenbosch_ee_report.tex" 1756368964 4587 938305533f7038c4979b0713ac20b987 ""
-  "stellenbosch_ee_report.toc" 1756368997 7553 94895dd1408e17f21056629a4113c2dc "pdflatex"
+  "stellenbosch_ee_report.toc" 1756373618 7553 94895dd1408e17f21056629a4113c2dc "pdflatex"
   (generated)
   "stellenbosch_ee_report.aux"
   "stellenbosch_ee_report.log"
