@@ -334,7 +334,7 @@ The electrical system was recently modified by Mr Juan-Luc Muller, a master's st
 
 To enable seamless communication between the embedded hardware and the ROS2 environment, the system integrates Micro-ROS \cite{microroscite} on the Teensy 4.0 microcontroller. Micro-ROS allows the encoder data from both the rotational and tilt motors to be published over serial in real time, providing continuous updates of the angles \(\alpha\) and \(\phi\) at a high frequency (100 Hz). These values are then subscribed to by a ROS node on the host PC, which also receives LiDAR scan data at 15 Hz. The received LiDAR scans are either being matched with the nearest encoder value using the recorded timestamps or interpolated between the two closest timestamps to estimate the precise orientation at the time of each scan.
 
-Using these angle values, each 2D LiDAR scan was processed by applying a transformation to align it within the global coordinate frame. First, each point was corrected for the fixed tilt angle \(\phi\), simulating the vertical slicing of the environment. Then, the full scan was rotated about the $z$-axis using the corresponding rotation angle \(\alpha\) to position it accurately in space, as mentioned in Section \ref{kinematics}. Over time, as the LiDAR continues to rotate, these aligned scans stack to form a complete 3D point cloud. This approach ensures that the generated 3D map reflects the actual orientation and motion of the sensor, rather than assuming a static world or uniform rotation, and was the key to producing accurate, detailed reconstructions.
+Using these angle values, each 2D LiDAR scan was processed by applying a transformation to align it within the global coordinate frame. First, each point was corrected for the fixed tilt angle \(\phi\), simulating the vertical slicing of the environment. Then, the full scan was rotated about the $z$-axis using the corresponding rotation angle \(\alpha\) to position it accurately in space, as mentioned in Section \ref{kinematics}. Over time, as the LiDAR continues to rotate, these aligned scans stack to form a complete 3D point cloud. This approach ensures that the generated 3D map reflects the actual orientation and motion of the sensor, rather than assuming a static world or uniform rotation, and it was the key to produce more accurate, detailed reconstructions.
 
 % \subsection{Further Advancements}
 
@@ -345,8 +345,6 @@ To access the accuracy and the real-world performance of the developed rotating 
 \subsection{Transform Broadcasting}
 
 After matching the LiDAR scans with encoder values, the resulting point clouds suffer from drifts and oscillations due to an offset due to timestamp misalignment, leading to inaccurate point cloud generation. These oscillations in the LiDAR data were reduced by ensuring that the LiDAR frame of reference was consistently updated relative to the base link of the robot, instead of the LiDAR itself. By broadcasting transforms between the LiDAR frame and the robot's base link, the LiDAR was treated as static relative to the robot unless explicitly moved by updated odometry data. The comparison between the scans before and after the broadcast is shown in Figure \ref{fig:lidarscandriftandno}.
-
-The transform broadcaster continuously sends the static relationship between the LiDAR and the base link, reinforcing the assumption that the LiDAR position does not change on its own. This helps avoid spurious movements or drift caused by encoder noise or mechanical errors in the LiDAR's rotating mechanism. By treating the LiDAR as static and only updating its position based on the robot odometry, the system ensures that drifts and oscillations in the raw LiDAR data are minimized, resulting in more consistent scan matching and better alignment between consecutive scans.
 
 \begin{figure}[H]
     \centering
@@ -359,6 +357,8 @@ The transform broadcaster continuously sends the static relationship between the
     \caption{LiDAR scans before (left) and after (after) transform broadcasting.}
     \label{fig:lidarscandriftandno}
 \end{figure}
+
+The transform broadcaster continuously sends the static relationship between the LiDAR and the base link, reinforcing the assumption that the LiDAR position does not change on its own. This helps avoid spurious movements or drift caused by encoder noise or mechanical errors in the LiDAR's rotating mechanism. By treating the LiDAR as static and only updating its position based on the robot odometry, the system ensures that drifts and oscillations in the raw LiDAR data are minimized, resulting in more consistent scan matching and better alignment between consecutive scans.
 
 \subsection{Static Testing}
 

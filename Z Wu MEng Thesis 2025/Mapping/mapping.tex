@@ -194,13 +194,13 @@ Exploration algorithms guide autonomous robots in efficiently covering unknown e
 
 \subsection{Frontier-Based Exploration}
 
-Frontier-based exploration aims to enable the robot to autonomously cover as much of the environment as possible while continuously updating its internal map and maintaining localization. This section describes the exploration framework implemented in this research, which was inspired by the explore\_lite package \cite{Horner2016}, focusing on the core algorithmic components, decision-making process, and integration with mapping and localization systems.
+Frontier-based exploration aims to enable the robot to autonomously cover as much of the environment as possible while continuously updating its internal map and maintaining localization. This section describes the exploration framework implemented in this research, which was inspired by the `explore\_lite' package \cite{Horner2016}, focusing on the core algorithmic components, decision-making process, and integration with mapping and localization systems. This exploration algorithm require no prior maps, as the first LiDAR scan forms the initial global 2D map, which is then continuously adapted and refined with each subsequent scan. 
 
-After the 2D maps were created using the SLAM algorithms and the 2D LiDAR sensor, these maps were sampled into occupancy grids. Each cell in the occupancy grids can be marked as either free, occupied, or unknown, as shown in Figure \ref{fig:occupancygrids} \cite{Gengoccupancygrid}. By navigating toward these frontiers along the way, the robot expands the map with SLAM while avoiding certain areas that have already been explored. There are four stages of the frontier-based exploration: frontier detection, goal selection, navigation execution, and iterative exploration.
+After the 2D maps were created using the SLAM algorithms and the 2D LiDAR sensor, these maps were sampled into occupancy grids. Each cell in the occupancy grids can be marked as either free, occupied, or unknown, as shown in Figure \ref{fig:occupancygrids}. By navigating toward these frontiers along the way, the robot expands the map with SLAM while avoiding certain areas that have already been explored \cite{Gengoccupancygrid}. There are four stages of the frontier-based exploration: frontier detection, goal selection, navigation execution, and iterative exploration.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.8\linewidth]{Mapping/fig/occupancygrids.png}
+    \includegraphics[width=0.7\linewidth]{Mapping/fig/occupancygrids.png}
     \caption{Different types of cells marked in the occupancy grid.}
     \label{fig:occupancygrids}
 \end{figure}
@@ -286,7 +286,7 @@ To evaluate the autonomous navigation and mapping capabilities of the system, te
     \label{fig:autoexplorelab1}
 \end{figure}
 
-The average map completion rate of 89.38\% was calculated by analyzing the occupancy grids saved at the end of each test run. The number of mapped grid cells, which are all the pixels in the occupancy grid that were not marked as unknown (value 255) was extracted from the 2D saved maps. With a map resolution of 0.02 meter (from the SLAM configuration), this corresponds to an average explored area of 245.73 \(m^2\) across all 10 tests, with a standard deviation of 8 \(m^2\). This average value was then compared to the estimated mappable area of the lab, which is around 275 \(m^2\). This estimation excludes certain sections of the facility, such as closed rooms and areas that were not accessible during testing, whereas the total physical area of the lab being roughly 460 \(m^2\).
+The average map completion rate of 89.38\% was calculated by analyzing the occupancy grids saved at the end of each test run. Polygon masks were applied to mark unwanted areas, like the 'Outside Foyer', as ``occupied" space. From the resulting 2D maps, the number of mapped grid cells was then extracted by counting all pixels in the occupancy grid that were not marked as unknown (value 255). With a map resolution of 0.02 meters, this corresponds to an average explored area of 245.73 \(m^2\) across all 10 tests, with a standard deviation of 8 \(m^2\). This average value was then compared to the estimated mappable area of the lab, which is around 275 \(m^2\). This estimation excludes certain sections of the facility, such as closed rooms and inaccessible areas during testing, whereas the total physical area of the lab being roughly 460 \(m^2\).
 
 The resulting ratio between the explored area and the accessible area was computed for each of the ten test runs, and the values were averaged to obtain the final completion percentage. The calculations deliberately excluded regions that were intentionally unmapped, such as locked areas, to ensure a fair assessment of exploration coverage. While every effort was made to measure the lab area accurately using tape measures and floorplans, some degree of human error is expected. In addition, certain physical factors, such as wall thicknesses, occlusions caused by immovable obstacles, and limitations in the robot's ability to perceive narrow gaps, were not accounted. 
 
