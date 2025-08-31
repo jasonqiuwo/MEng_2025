@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.5.21)  29 AUG 2025 18:43
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.5.21)  31 AUG 2025 14:41
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1991,7 +1991,7 @@ Package pdftex.def Info: Inspection/fig/results_depth_v8.png  used on input line
 File: Inspection/fig/csv_marker1.png Graphic file (type png)
 <use Inspection/fig/csv_marker1.png>
 Package pdftex.def Info: Inspection/fig/csv_marker1.png  used on input line 425.
-(pdftex.def)             Requested size: 341.43307pt x 191.8006pt.
+(pdftex.def)             Requested size: 364.19667pt x 204.58948pt.
 
 
 [96 <./Inspection/fig/csv_marker1.png>]) (conclusion/conclusion.tex
@@ -2302,15 +2302,15 @@ Package rerunfilecheck Info: File `stellenbosch_ee_report.out' has not changed.
 (rerunfilecheck)             Checksum: 9DA98D8CC107FAC00C2A31DB7CEB3084;12688.
  ) 
 Here is how much of TeX's memory you used:
- 36907 strings out of 469941
- 772211 string characters out of 5469430
- 1101713 words of memory out of 5000000
+ 36913 strings out of 469941
+ 772352 string characters out of 5469430
+ 1101737 words of memory out of 5000000
  62257 multiletter control sequences out of 15000+600000
- 772060 words of font info for 340 fonts, out of 8000000 for 9000
+ 772786 words of font info for 344 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  116i,17n,121p,1435b,1259s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/huerta/caladea/Caladea-Bold.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/huerta/caladea/Caladea-Italic.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/huerta/caladea/Caladea-Regular.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/google/carlito/Crlt-Bold.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi12.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/jason/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb>
-Output written on stellenbosch_ee_report.pdf (132 pages, 39014987 bytes).
+Output written on stellenbosch_ee_report.pdf (132 pages, 39015014 bytes).
 PDF statistics:
  2215 PDF objects out of 2487 (max. 8388607)
  427 named destinations out of 1000 (max. 500000)
